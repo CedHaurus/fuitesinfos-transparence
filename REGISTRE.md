@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**677** entrées ajoutées · **7** retirées · **851** corrections individuelles · **13** révisions groupées (945 fiches)
+**682** entrées ajoutées · **7** retirées · **851** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `97dd0ba53e6c5c5e2a85ccaf58e18bf90d1ccab3c52541296919cce3f498bdcc`
+Empreinte de tête : `c90b590627833141fb9fc953e537ddf2846a4c2d54649ae35518b56aa53521e7`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,9 +15,14 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Novembre 2026
 
+- `2026-11-29` — **Staycation** (fiche du 2026-11-29) · **entrée ajoutée**
+- `2026-11-29` — **Pourquoi Docteur** (fiche du 2026-11-28) · **entrée ajoutée**
+- `2026-11-29` — **Frichti** (fiche du 2026-11-29) · **entrée ajoutée**
+- `2026-11-29` — **Bébé 9** (fiche du 2026-11-28) · **entrée ajoutée**
 - `2026-11-29` — **lePERMISLIBRE** (fiche du 2026-11-29) · **entrée ajoutée**
 - `2026-11-29` — **Robotis.fr** (fiche du 2026-11-28) · **entrée ajoutée**
 - `2026-11-29` — **CominGaïa** (fiche du 2026-11-28) · **entrée ajoutée**
+- `2026-11-28` — **MEETT** (fiche du 2026-11-28) · **entrée ajoutée**
 - `2026-11-28 (constaté)` — **Interservices** (fiche du 2026-11-16) · Statut : Revendiquée → Confirmée
 - `2026-11-28 (constaté)` — **Interservices** (fiche du 2026-11-16) · Description publique réécrite — texte non reproduit (empreinte c83fcc7c6c2e89a3 → b0b52df6c351f97a)
 - `2026-11-28 (constaté)` — **Interservices** (fiche du 2026-11-16) · Nature des données : ajouté Documents
