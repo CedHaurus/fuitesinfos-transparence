@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**687** entrées ajoutées · **7** retirées · **852** corrections individuelles · **13** révisions groupées (945 fiches)
+**690** entrées ajoutées · **7** retirées · **852** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `33ce40dbbc4c080fa6213736cf52674a93eafcd8c4169f9c5c9de524e9be342c`
+Empreinte de tête : `a0521d30ba7b4eaf71b42f4031210eb877ba1b0226bc28858ad006b7da6361f7`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Novembre 2026
 
+- `2026-11-30` — **Kubii** (fiche du 2026-11-30) · **entrée ajoutée**
+- `2026-11-30` — **GRETA CFA Hôtellerie Restauration Alimentation** (fiche du 2026-11-29) · **entrée ajoutée**
+- `2026-11-30` — **Bouillettes Pas Cher** (fiche du 2026-11-29) · **entrée ajoutée**
 - `2026-11-30` — **CHU de Bordeaux** (fiche du 2026-11-30) · **entrée ajoutée**
 - `2026-11-30 (constaté)` — **Pagès** (fiche du 2026-11-27) · Description publique réécrite — texte non reproduit (empreinte 4029054157fc37e7 → 84eb78a29a729660)
 - `2026-11-30` — **Eurexpo Lyon** (fiche du 2026-11-30) · **entrée ajoutée**
