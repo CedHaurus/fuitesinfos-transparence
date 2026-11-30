@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**685** entrées ajoutées · **7** retirées · **851** corrections individuelles · **13** révisions groupées (945 fiches)
+**686** entrées ajoutées · **7** retirées · **851** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `e03738636f7673c30d4c3a443083102da0a53281d82de0398770794ad1a44eea`
+Empreinte de tête : `dde3d40903b55645ccb62c739907cab0b2ea53582eb886e1a4bc536f6e75d889`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Novembre 2026
 
+- `2026-11-30` — **Eurexpo Lyon** (fiche du 2026-11-30) · **entrée ajoutée**
 - `2026-11-30` — **Entoria** (fiche du 2026-11-30) · **entrée ajoutée**
 - `2026-11-30` — **Arobases** (fiche du 2026-11-29) · **entrée ajoutée**
 - `2026-11-30` — **Comité Champagne** (fiche du 2026-11-30) · **entrée ajoutée**
