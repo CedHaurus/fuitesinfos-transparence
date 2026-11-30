@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**683** entrées ajoutées · **7** retirées · **851** corrections individuelles · **13** révisions groupées (945 fiches)
+**684** entrées ajoutées · **7** retirées · **851** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `418558766a6fa21a4c0b8fe5b6221667a2d850c6f7b255434f74c77823f91f4b`
+Empreinte de tête : `616aeb2c1bfac58dff67b33a5169454161c61279e1e8e462f2131810ab2b801a`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Novembre 2026
 
+- `2026-11-30` — **Arobases** (fiche du 2026-11-29) · **entrée ajoutée**
 - `2026-11-30` — **Comité Champagne** (fiche du 2026-11-30) · **entrée ajoutée**
 - `2026-11-29` — **Staycation** (fiche du 2026-11-29) · **entrée ajoutée**
 - `2026-11-29` — **Pourquoi Docteur** (fiche du 2026-11-28) · **entrée ajoutée**
