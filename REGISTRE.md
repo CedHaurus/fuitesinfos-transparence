@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**699** entrées ajoutées · **7** retirées · **854** corrections individuelles · **13** révisions groupées (945 fiches)
+**700** entrées ajoutées · **7** retirées · **854** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `4385e1a210fee9288bc316e3c363cb781699e0f0001348df1f0a398e22b28b18`
+Empreinte de tête : `f427f2c8ce6bf2a624169fac1288ee2d5940bb594b81b4a8375a493fe6847a64`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-01` — **Gold Nord** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-01` — **Socram Banque** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-01` — **Smile** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-01` — **Racines** (fiche du 2026-12-01) · **entrée ajoutée**
