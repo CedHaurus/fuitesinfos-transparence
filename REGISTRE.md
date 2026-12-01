@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**692** entrées ajoutées · **7** retirées · **854** corrections individuelles · **13** révisions groupées (945 fiches)
+**699** entrées ajoutées · **7** retirées · **854** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `347e33a92ef7e92ce3112aafe31facd664aaeaf746170c7fca70e5c2e4258c33`
+Empreinte de tête : `4385e1a210fee9288bc316e3c363cb781699e0f0001348df1f0a398e22b28b18`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,13 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-01` — **Socram Banque** (fiche du 2026-12-01) · **entrée ajoutée**
+- `2026-12-01` — **Smile** (fiche du 2026-12-01) · **entrée ajoutée**
+- `2026-12-01` — **Racines** (fiche du 2026-12-01) · **entrée ajoutée**
+- `2026-12-01` — **MG International** (fiche du 2026-11-30) · **entrée ajoutée**
+- `2026-12-01` — **Crystal** (fiche du 2026-11-30) · **entrée ajoutée**
+- `2026-12-01` — **COM Network** (fiche du 2026-12-01) · **entrée ajoutée**
+- `2026-12-01` — **Antibes** (fiche du 2026-11-18) · **entrée ajoutée**
 - `2026-12-01 (constaté)` — **Comité Champagne** (fiche du 2026-11-30) · Statut : Revendiquée → Confirmée
 - `2026-12-01 (constaté)` — **Comité Champagne** (fiche du 2026-11-30) · Description publique réécrite — texte non reproduit (empreinte e097d7c13da30b50 → 561dd30fa83ed717)
 - `2026-12-01` — **Abokine** (fiche du 2026-12-01) · **entrée ajoutée**
