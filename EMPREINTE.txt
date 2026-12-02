@@ -1,5 +1,5 @@
 registre fuitesinfos
-evenements: 1587
+evenements: 1588
 base: 580
 dernier_constat: 2026-12-02
-empreinte_tete: e030940bb31138ccfccb0ed5a9993bcd2f6c5b85228e8e2c937e76073233a652
+empreinte_tete: 2a7a00c62161a6073beca065a7e46b70c6b4541cf8d4ce6edb4f48dc4f1ac700
