@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**711** entrées ajoutées · **7** retirées · **855** corrections individuelles · **13** révisions groupées (945 fiches)
+**712** entrées ajoutées · **7** retirées · **855** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `49db45dcb78f82b196de1cf06c8320ecf9428fbada4514f342e42677eeb927e9`
+Empreinte de tête : `e030940bb31138ccfccb0ed5a9993bcd2f6c5b85228e8e2c937e76073233a652`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-02` — **Espace Produits Bio** (fiche du 2026-12-02) · **entrée ajoutée**
 - `2026-12-02` — **pCloud Pass** (fiche du 2026-11-27) · **entrée ajoutée**
 - `2026-12-02` — **Constructys** (fiche du 2026-11-27) · **entrée ajoutée**
 - `2026-12-02` — **ClubVET Shop** (fiche du 2026-12-02) · **entrée ajoutée**
