@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**703** entrées ajoutées · **7** retirées · **854** corrections individuelles · **13** révisions groupées (945 fiches)
+**707** entrées ajoutées · **7** retirées · **855** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `e6ad0970d2797f47545f66da247ffa252b3ba273ebbf7a1e1f860582a7bb38e1`
+Empreinte de tête : `44e814f62a02b278bf599c3cf92dea2e2b9d04d2f7f39dfe625cd286b73ee09c`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,11 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-02 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte f5155e1f9207e2cb → 1cd403b1e544eacc)
+- `2026-12-02` — **Pharmacie Rolland** (fiche du 2026-12-01) · **entrée ajoutée**
+- `2026-12-02` — **Holly Party** (fiche du 2026-12-01) · **entrée ajoutée**
+- `2026-12-02` — **Famille de Dingue** (fiche du 2026-12-01) · **entrée ajoutée**
+- `2026-12-02` — **Biotyfull Box** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-02` — **Numérian** (fiche du 2026-11-14) · **entrée ajoutée**
 - `2026-12-01` — **SOS Oxygène** (fiche du 2026-11-28) · **entrée ajoutée**
 - `2026-12-01` — **Le Monde de l'Observation** (fiche du 2026-12-01) · **entrée ajoutée**
