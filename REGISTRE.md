@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**702** entrées ajoutées · **7** retirées · **854** corrections individuelles · **13** révisions groupées (945 fiches)
+**703** entrées ajoutées · **7** retirées · **854** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `9ffc5a6545a9a3f463076129c6c3707202fc5b78f58f2cf7095c50ec14d66e3a`
+Empreinte de tête : `e6ad0970d2797f47545f66da247ffa252b3ba273ebbf7a1e1f860582a7bb38e1`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-02` — **Numérian** (fiche du 2026-11-14) · **entrée ajoutée**
 - `2026-12-01` — **SOS Oxygène** (fiche du 2026-11-28) · **entrée ajoutée**
 - `2026-12-01` — **Le Monde de l'Observation** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-01` — **Gold Nord** (fiche du 2026-12-01) · **entrée ajoutée**
