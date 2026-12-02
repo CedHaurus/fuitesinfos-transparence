@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**707** entrées ajoutées · **7** retirées · **855** corrections individuelles · **13** révisions groupées (945 fiches)
+**708** entrées ajoutées · **7** retirées · **855** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `44e814f62a02b278bf599c3cf92dea2e2b9d04d2f7f39dfe625cd286b73ee09c`
+Empreinte de tête : `27dc3058352c31c1b13c0b001773525ae64ae1667d6ba476b154c1f98f8ede72`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-02` — **BRED Banque Populaire** (fiche du 2026-12-02) · **entrée ajoutée**
 - `2026-12-02 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte f5155e1f9207e2cb → 1cd403b1e544eacc)
 - `2026-12-02` — **Pharmacie Rolland** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-02` — **Holly Party** (fiche du 2026-12-01) · **entrée ajoutée**
