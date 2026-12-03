@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**714** entrées ajoutées · **7** retirées · **855** corrections individuelles · **13** révisions groupées (945 fiches)
+**715** entrées ajoutées · **7** retirées · **856** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `e6fa75af48d7a6874685c4bfcf901c0c7ce2535816d5de30b5b663e4cb3d2229`
+Empreinte de tête : `ccf32cc06f02e4cbdb3fa679de80f0ff5ba58ad6592a880b12ecd1221d4c29c4`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-03 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 1cd403b1e544eacc → dca45162319e1881)
+- `2026-12-03` — **Naoli** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-03` — **L'Opcommerce** (fiche du 2026-11-26) · **entrée ajoutée**
 - `2026-12-02` — **MaCompta.fr** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-02` — **Espace Produits Bio** (fiche du 2026-12-02) · **entrée ajoutée**
