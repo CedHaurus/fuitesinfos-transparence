@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**716** entrées ajoutées · **7** retirées · **859** corrections individuelles · **13** révisions groupées (945 fiches)
+**716** entrées ajoutées · **7** retirées · **860** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `6e01c0b6155e7f5ed3558ce5384ccd5c9d3684c1e372d98afe22797881c1a739`
+Empreinte de tête : `8a59c5ea5b70f5236866f6d5409fb67c2766818834e9335af1cfdf8a306c6aec`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-03 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 5d88e2a8a3908062 → f2b1450325a94e03)
 - `2026-12-03 (constaté)` — **COM Network** (fiche du 2026-12-01) · Statut : Revendiquée → Confirmée
 - `2026-12-03 (constaté)` — **COM Network** (fiche du 2026-12-01) · Description publique réécrite — texte non reproduit (empreinte 937089d3b4662bbe → 81f33b2af4d7a4ce)
 - `2026-12-03` — **Lodgify** (fiche du 2026-12-03) · **entrée ajoutée**
