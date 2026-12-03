@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**716** entrées ajoutées · **7** retirées · **857** corrections individuelles · **13** révisions groupées (945 fiches)
+**716** entrées ajoutées · **7** retirées · **859** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `f5d3022364e5efd3600017c0bcd8a2dabe24f78ea32a54a382e948b7ef49c4b8`
+Empreinte de tête : `6e01c0b6155e7f5ed3558ce5384ccd5c9d3684c1e372d98afe22797881c1a739`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-03 (constaté)` — **COM Network** (fiche du 2026-12-01) · Statut : Revendiquée → Confirmée
+- `2026-12-03 (constaté)` — **COM Network** (fiche du 2026-12-01) · Description publique réécrite — texte non reproduit (empreinte 937089d3b4662bbe → 81f33b2af4d7a4ce)
 - `2026-12-03` — **Lodgify** (fiche du 2026-12-03) · **entrée ajoutée**
 - `2026-12-03 (constaté)` — **Socram Banque** (fiche du 2026-12-01) · Description publique réécrite — texte non reproduit (empreinte 520e0467f80eee41 → c22c71ac3255d8bb)
 - `2026-12-03 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 1cd403b1e544eacc → dca45162319e1881)
