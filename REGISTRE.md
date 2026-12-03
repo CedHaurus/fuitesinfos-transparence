@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**713** entrées ajoutées · **7** retirées · **855** corrections individuelles · **13** révisions groupées (945 fiches)
+**714** entrées ajoutées · **7** retirées · **855** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `2a7a00c62161a6073beca065a7e46b70c6b4541cf8d4ce6edb4f48dc4f1ac700`
+Empreinte de tête : `e6fa75af48d7a6874685c4bfcf901c0c7ce2535816d5de30b5b663e4cb3d2229`
 
 > **7 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 3 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-03` — **L'Opcommerce** (fiche du 2026-11-26) · **entrée ajoutée**
 - `2026-12-02` — **MaCompta.fr** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-02` — **Espace Produits Bio** (fiche du 2026-12-02) · **entrée ajoutée**
 - `2026-12-02` — **pCloud Pass** (fiche du 2026-11-27) · **entrée ajoutée**
