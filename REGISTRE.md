@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**724** entrées ajoutées · **12** retirées · **869** corrections individuelles · **13** révisions groupées (945 fiches)
+**725** entrées ajoutées · **12** retirées · **869** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `a276f53b9c2a1dffa236d8087e86e1792ee249197daf9683441de651971cc138`
+Empreinte de tête : `249f1fbe845b5c10d181f161f972e7cbba6d75c38040554316af5dc1a8509240`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-04` — **Rosedeals** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04` — **Opaline Santé** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04` — **Néroliane** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04` — **Gironde Numérique** (fiche du 2026-12-04) · **entrée ajoutée**
