@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**719** entrées ajoutées · **12** retirées · **866** corrections individuelles · **13** révisions groupées (945 fiches)
+**720** entrées ajoutées · **12** retirées · **866** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `d8421af675c55616a7986220f0d1b2b884faecd262b428eadad0781008ab29b6`
+Empreinte de tête : `9914a0073632a8827c3f5b7d1aa56cb47b50dd73ca7ac6e726c199672f430fa2`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-04` — **Thule** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04` — **FC Nantes** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04 (constaté)` — **Pix** (fiche du 2026-01-18) · Statut : Revendiquée → Confirmée
 - `2026-12-04 (constaté)` — **Pix** (fiche du 2026-01-18) · Description publique réécrite — texte non reproduit (empreinte 7f8e6e84f3075cff → e8aec0388a4d2b7f)
