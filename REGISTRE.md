@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**718** entrées ajoutées · **12** retirées · **864** corrections individuelles · **13** révisions groupées (945 fiches)
+**718** entrées ajoutées · **12** retirées · **866** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `134c20a6af813ff4ead17dddf50471c5bed146711692d122b84d18928eb43a18`
+Empreinte de tête : `c58ec7225ec9dadd18ed9887230a059a2109e73ee6df12830f9adb6c0a9b58eb`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-04 (constaté)` — **Pix** (fiche du 2026-01-18) · Statut : Revendiquée → Confirmée
+- `2026-12-04 (constaté)` — **Pix** (fiche du 2026-01-18) · Description publique réécrite — texte non reproduit (empreinte 7f8e6e84f3075cff → e8aec0388a4d2b7f)
 - `2026-12-04 (constaté)` — **Trynet** (fiche du 2026-11-15) · Description publique réécrite — texte non reproduit (empreinte 74eb84859ae4b9fd → c0f5e5bbf5bdf520)
 - `2026-12-04` — **Rigpa** (fiche du 2026-12-03) · **entrée ajoutée**
 - `2026-12-04` — **LovSuit** (fiche du 2026-12-03) · **entrée ajoutée**
