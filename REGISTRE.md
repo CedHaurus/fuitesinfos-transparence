@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**716** entrées ajoutées · **12** retirées · **862** corrections individuelles · **13** révisions groupées (945 fiches)
+**716** entrées ajoutées · **12** retirées · **863** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `e39f82187facfd06442b0c7198bc18e012b19223dfecbbe194c559ce898f8fab`
+Empreinte de tête : `42745755f055c659da79637661e4ca9008b018cb8cdd9de30b93a56e183b3f0d`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-04 (constaté)` — **MaCompta.fr** (fiche du 2026-12-01) · Description publique réécrite — texte non reproduit (empreinte da406ad0dad35a55 → ad8dcb8c7d1735ca)
 - `2026-12-03 (constaté)` — **Izilo** (fiche du 2026-11-17) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait une fiche propre pour la communication de Izilo sur l'incident de sécurité de Maileva, son prestataire d'envoi de courriers, à côté de maileva-2026-10-09, qui rapporte l'incident lui-même. Neuf organisations clientes de Maileva ayant communiqué sur le même incident, elles sont désormais regroupées le 3 décembre 2026 sur la fiche de Maileva, qui les cite nommément. Le contenu de celle-ci (communication rapportée le 17 novembre 2026, catégories de données déclarées, exclusions, notifications, captures, sources) a été reporté dans la fiche de Maileva, qui reste publique et confirmée ; celle-ci sort du catalogue et son article renvoie vers celui de la fiche qui reste. Aucune information n'est démentie : c'est un regroupement, pas une rétractation.)
 - `2026-12-03 (constaté)` — **Inovie** (fiche du 2026-11-02) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait une fiche propre pour la communication de Inovie sur l'incident de sécurité de Maileva, son prestataire d'envoi de courriers, à côté de maileva-2026-10-09, qui rapporte l'incident lui-même. Neuf organisations clientes de Maileva ayant communiqué sur le même incident, elles sont désormais regroupées le 3 décembre 2026 sur la fiche de Maileva, qui les cite nommément. Le contenu de celle-ci (avis du 2 novembre 2026, catégories de données déclarées, exclusions, notifications, captures, sources) a été reporté dans la fiche de Maileva, qui reste publique et confirmée ; celle-ci sort du catalogue et son article renvoie vers celui de la fiche qui reste. Aucune information n'est démentie : c'est un regroupement, pas une rétractation.)
 - `2026-12-03 (constaté)` — **Hôpital Foch** (fiche du 2026-11-06) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait une fiche propre pour la communication de l'Hôpital Foch sur l'incident de sécurité de Maileva, son prestataire d'envoi de courriers, à côté de maileva-2026-10-09, qui rapporte l'incident lui-même. Neuf organisations clientes de Maileva ayant communiqué sur le même incident, elles sont désormais regroupées le 3 décembre 2026 sur la fiche de Maileva, qui les cite nommément. Le contenu de celle-ci (note du 6 novembre 2026, catégories de données déclarées, exclusions, notifications, captures, sources) a été reporté dans la fiche de Maileva, qui reste publique et confirmée ; celle-ci sort du catalogue et son article renvoie vers celui de la fiche qui reste. Aucune information n'est démentie : c'est un regroupement, pas une rétractation.)
