@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**720** entrées ajoutées · **12** retirées · **866** corrections individuelles · **13** révisions groupées (945 fiches)
+**721** entrées ajoutées · **12** retirées · **869** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `9914a0073632a8827c3f5b7d1aa56cb47b50dd73ca7ac6e726c199672f430fa2`
+Empreinte de tête : `88a0ca3e6a1f3fc87831d3993d896403a90cd987e92b39a94e670c80340910a2`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,10 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-04 (constaté)` — **Les Écologistes** (fiche du 2026-10-31) · Statut : Revendiquée → Confirmée
+- `2026-12-04 (constaté)` — **Les Écologistes** (fiche du 2026-10-31) · Description publique réécrite — texte non reproduit (empreinte b031c06582660c69 → 7b6173c981aeae25)
+- `2026-12-04 (constaté)` — **FC Nantes** (fiche du 2026-12-04) · Description publique réécrite — texte non reproduit (empreinte 550b2d13db7c98c7 → 0bb6cfc8b4677cd3)
+- `2026-12-04` — **APF France handicap** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04` — **Thule** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04` — **FC Nantes** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04 (constaté)` — **Pix** (fiche du 2026-01-18) · Statut : Revendiquée → Confirmée
