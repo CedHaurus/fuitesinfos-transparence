@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**718** entrées ajoutées · **12** retirées · **863** corrections individuelles · **13** révisions groupées (945 fiches)
+**718** entrées ajoutées · **12** retirées · **864** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `a8895c7e7a881f293bf0d259565759db40c4514bb8fc230e61a53d7a0a36ea6a`
+Empreinte de tête : `134c20a6af813ff4ead17dddf50471c5bed146711692d122b84d18928eb43a18`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-04 (constaté)` — **Trynet** (fiche du 2026-11-15) · Description publique réécrite — texte non reproduit (empreinte 74eb84859ae4b9fd → c0f5e5bbf5bdf520)
 - `2026-12-04` — **Rigpa** (fiche du 2026-12-03) · **entrée ajoutée**
 - `2026-12-04` — **LovSuit** (fiche du 2026-12-03) · **entrée ajoutée**
 - `2026-12-04 (constaté)` — **MaCompta.fr** (fiche du 2026-12-01) · Description publique réécrite — texte non reproduit (empreinte da406ad0dad35a55 → ad8dcb8c7d1735ca)
