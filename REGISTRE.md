@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**727** entrées ajoutées · **12** retirées · **869** corrections individuelles · **13** révisions groupées (945 fiches)
+**728** entrées ajoutées · **12** retirées · **869** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `f0ff513218211091ba37eab9f6acecad57f8e0d8fb005b581cd80ef73221d965`
+Empreinte de tête : `acd564bda6cf496295a8ae39e208a05eb2f675f1c98c48ac3c9701d8e4e5dfde`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-05` — **Infomaniak** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04` — **Yazio** (fiche du 2026-12-02) · **entrée ajoutée**
 - `2026-12-04` — **Naolib** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04` — **Rosedeals** (fiche du 2026-12-04) · **entrée ajoutée**
