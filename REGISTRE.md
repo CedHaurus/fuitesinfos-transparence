@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**728** entrées ajoutées · **12** retirées · **869** corrections individuelles · **13** révisions groupées (945 fiches)
+**734** entrées ajoutées · **12** retirées · **870** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `acd564bda6cf496295a8ae39e208a05eb2f675f1c98c48ac3c9701d8e4e5dfde`
+Empreinte de tête : `88675f03f9cdb852d4d03b87f382c06a76cae6d264ad1effdf49f21c097f7ac7`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,13 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-05 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte dca45162319e1881 → f6e15baaeca980a8)
+- `2026-12-05` — **Un Jour Un Homme** (fiche du 2026-12-05) · **entrée ajoutée**
+- `2026-12-05` — **Toys Shopping** (fiche du 2026-12-05) · **entrée ajoutée**
+- `2026-12-05` — **Technique Extrême** (fiche du 2026-12-05) · **entrée ajoutée**
+- `2026-12-05` — **La Boîte à Pizza** (fiche du 2026-12-05) · **entrée ajoutée**
+- `2026-12-05` — **Kha Home Design** (fiche du 2026-12-05) · **entrée ajoutée**
+- `2026-12-05` — **Containers du Monde** (fiche du 2026-12-05) · **entrée ajoutée**
 - `2026-12-05` — **Infomaniak** (fiche du 2026-12-04) · **entrée ajoutée**
 - `2026-12-04` — **Yazio** (fiche du 2026-12-02) · **entrée ajoutée**
 - `2026-12-04` — **Naolib** (fiche du 2026-12-04) · **entrée ajoutée**
