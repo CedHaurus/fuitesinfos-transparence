@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**734** entrées ajoutées · **12** retirées · **870** corrections individuelles · **13** révisions groupées (945 fiches)
+**738** entrées ajoutées · **12** retirées · **871** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `88675f03f9cdb852d4d03b87f382c06a76cae6d264ad1effdf49f21c097f7ac7`
+Empreinte de tête : `8c8fea5968567abb64b09fb607175337fdbfef328fffc1c16009c6eca6d7b475`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,11 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-06` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte f6e15baaeca980a8 → 74ce72af452eb0ae)
+- `2026-12-06` — **Les Produits Naturels** (fiche du 2026-12-05) · **entrée ajoutée**
+- `2026-12-06` — **D-Edge** (fiche du 2026-11-26) · **entrée ajoutée**
+- `2026-12-06` — **D-Edge** (fiche du 2026-11-21) · **entrée ajoutée**
+- `2026-12-06` — **123-Magnet** (fiche du 2026-12-05) · **entrée ajoutée**
 - `2026-12-05 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte dca45162319e1881 → f6e15baaeca980a8)
 - `2026-12-05` — **Un Jour Un Homme** (fiche du 2026-12-05) · **entrée ajoutée**
 - `2026-12-05` — **Toys Shopping** (fiche du 2026-12-05) · **entrée ajoutée**
