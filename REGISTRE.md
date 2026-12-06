@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**739** entrées ajoutées · **12** retirées · **872** corrections individuelles · **13** révisions groupées (945 fiches)
+**740** entrées ajoutées · **12** retirées · **872** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `c9cf1e14a06fd536ac10b5889cee4d13b5d8054218790001366f3512be1a25a9`
+Empreinte de tête : `9d6babc68de185feb66c52091e3fa6ac50b6f874d1fc2c817881aae85012f8ba`
 
 > **12 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-06` — **WeHunt** (fiche du 2026-11-26) · **entrée ajoutée**
 - `2026-12-06` — **Avatacar** (fiche du 2026-12-06) · **entrée ajoutée**
 - `2026-12-06 (constaté)` — **Maileva** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte 5baf0134fdb80254 → ebcb834c2057fe02)
 - `2026-12-06` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte f6e15baaeca980a8 → 74ce72af452eb0ae)
