@@ -2,12 +2,12 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**740** entrées ajoutées · **12** retirées · **872** corrections individuelles · **13** révisions groupées (945 fiches)
+**740** entrées ajoutées · **13** retirées · **872** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `9d6babc68de185feb66c52091e3fa6ac50b6f874d1fc2c817881aae85012f8ba`
+Empreinte de tête : `923fd1b3a33d5d416284cfeac81c390e33437dc6adde5a33d77b8d2e1a105473`
 
-> **12 entrée(s) retirée(s) depuis le début de cette période.**
-> Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 1 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
+> **13 entrée(s) retirée(s) depuis le début de cette période.**
+> Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 2 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
 
 Les changements sont classés du plus récent au plus ancien. La portée exacte de ce registre et ses limites sont décrites dans le [README](README.md).
 
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-06 (constaté)` — **WeHunt** (fiche du 2026-11-26) · **ENTRÉE RETIRÉE** — motif : Retrait sur demande, sans erreur constatée (Fiche WeHunt du 26 novembre 2026, publiée le 6 décembre 2026 puis retirée le jour même par choix éditorial : l'incident, annoncé par l'éditeur suédois de l'application de chasse, concerne des utilisateurs situés en Suède, en Finlande et en Norvège, sans lien établi avec la France. Rien n'y était faux ; la fiche et son article sont retirés du catalogue.)
 - `2026-12-06` — **WeHunt** (fiche du 2026-11-26) · **entrée ajoutée**
 - `2026-12-06` — **Avatacar** (fiche du 2026-12-06) · **entrée ajoutée**
 - `2026-12-06 (constaté)` — **Maileva** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte 5baf0134fdb80254 → ebcb834c2057fe02)
