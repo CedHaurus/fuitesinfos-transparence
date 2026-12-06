@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**742** entrées ajoutées · **13** retirées · **872** corrections individuelles · **13** révisions groupées (945 fiches)
+**742** entrées ajoutées · **13** retirées · **874** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `78f50af7d011ed5a77160cc310903e33b06e66ba3b0c383b344a22700965e949`
+Empreinte de tête : `f75d4bfa4d13700ed14614190914d17804a99d183d32b74ec7ba67cd2f203168`
 
 > **13 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 2 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-06 (constaté)` — **Réussir** (fiche du 2026-10-05) · Volume concerné : (vide) → 815 000
+- `2026-12-06 (constaté)` — **Réussir** (fiche du 2026-10-05) · Description publique réécrite — texte non reproduit (empreinte b917625d48abc1ec → ce9478693556ae61)
 - `2026-12-06` — **Ma Cave à Vin** (fiche du 2026-12-06) · **entrée ajoutée**
 - `2026-12-06` — **Educagri** (fiche du 2026-12-06) · **entrée ajoutée**
 - `2026-12-06 (constaté)` — **WeHunt** (fiche du 2026-11-26) · **ENTRÉE RETIRÉE** — motif : Retrait sur demande, sans erreur constatée (Fiche WeHunt du 26 novembre 2026, publiée le 6 décembre 2026 puis retirée le jour même par choix éditorial : l'incident, annoncé par l'éditeur suédois de l'application de chasse, concerne des utilisateurs situés en Suède, en Finlande et en Norvège, sans lien établi avec la France. Rien n'y était faux ; la fiche et son article sont retirés du catalogue.)
