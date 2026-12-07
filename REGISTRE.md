@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**750** entrées ajoutées · **13** retirées · **877** corrections individuelles · **13** révisions groupées (945 fiches)
+**750** entrées ajoutées · **13** retirées · **879** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `0eaa6016eee99f2639978fd645303552eb7835b5d1818ffd0daab7aebbfd1708`
+Empreinte de tête : `b300fcf066ba23d1124b6242c7e36d8b3cd2b4ed2528fc78838eced6b12488d7`
 
 > **13 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 2 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-07 (constaté)` — **Entoria** (fiche du 2026-11-30) · Nature des données : ajouté Données professionnelles
+- `2026-12-07 (constaté)` — **Alexandre de Paris** (fiche du 2026-11-25) · Nature des données : ajouté Facture, Montant
+- `2026-12-07 (constaté)` — **Révision groupée** · champ « Description publique » : 62 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
 - `2026-12-07` — **Coupon Network** (fiche du 2026-12-07) · **entrée ajoutée**
 - `2026-12-07` — **Change Vivienne** (fiche du 2026-12-07) · **entrée ajoutée**
 - `2026-12-07 (constaté)` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · Statut : Revendiquée → Confirmée
