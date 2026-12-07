@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**749** entrées ajoutées · **13** retirées · **877** corrections individuelles · **13** révisions groupées (945 fiches)
+**750** entrées ajoutées · **13** retirées · **877** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `430d9341a312449f6d9835c4a14e905be8d486d9078a173202e4eede31997df4`
+Empreinte de tête : `0eaa6016eee99f2639978fd645303552eb7835b5d1818ffd0daab7aebbfd1708`
 
 > **13 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 2 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-07` — **Coupon Network** (fiche du 2026-12-07) · **entrée ajoutée**
 - `2026-12-07` — **Change Vivienne** (fiche du 2026-12-07) · **entrée ajoutée**
 - `2026-12-07 (constaté)` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · Statut : Revendiquée → Confirmée
 - `2026-12-07 (constaté)` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 1e091dab637bbc3f → 76e70148c77517b0)
