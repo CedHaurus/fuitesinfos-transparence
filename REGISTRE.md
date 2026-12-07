@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**745** entrées ajoutées · **13** retirées · **874** corrections individuelles · **13** révisions groupées (945 fiches)
+**746** entrées ajoutées · **13** retirées · **875** corrections individuelles · **13** révisions groupées (945 fiches)
 
-Empreinte de tête : `a983418dc19798d275f72ed2fa9542303275b20e742fba5d083efabf34035c93`
+Empreinte de tête : `bfa4f445d97bb02987c30c97c90804cbb70b0b97c168edba9158f660284db544`
 
 > **13 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 2 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-07 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 74ce72af452eb0ae → 0099c26d04856b18)
+- `2026-12-07` — **Couleur Tropiques** (fiche du 2026-12-07) · **entrée ajoutée**
 - `2026-12-07` — **Université de Bretagne Occidentale** (fiche du 2026-12-07) · **entrée ajoutée**
 - `2026-12-07` — **Oxatis** (fiche du 2026-12-07) · **entrée ajoutée**
 - `2026-12-07` — **BIOPATH Laboratoires** (fiche du 2026-12-07) · **entrée ajoutée**
