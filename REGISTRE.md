@@ -2,12 +2,12 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**750** entrées ajoutées · **13** retirées · **879** corrections individuelles · **14** révisions groupées (1007 fiches)
+**750** entrées ajoutées · **14** retirées · **879** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `b300fcf066ba23d1124b6242c7e36d8b3cd2b4ed2528fc78838eced6b12488d7`
+Empreinte de tête : `4b15a3ed3fb168e372b430ba6f6d1561e717a02983fac7455e4246a4f02df8e7`
 
-> **13 entrée(s) retirée(s) depuis le début de cette période.**
-> Répartition par motif : 8 doublon ou regroupement de fiches · 2 erreur de notre part · 2 retrait sur demande, sans erreur constatée · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
+> **14 entrée(s) retirée(s) depuis le début de cette période.**
+> Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
 
 Les changements sont classés du plus récent au plus ancien. La portée exacte de ce registre et ses limites sont décrites dans le [README](README.md).
 
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-08 (constaté)` — **Intelcia** (fiche du 2026-11-26) · **ENTRÉE RETIRÉE** — motif : Retrait sur demande, sans erreur constatée (Fiche Intelcia du 26 novembre 2026, réservée au tier professionnel le 8 décembre 2026 par choix éditorial : la revendication porte sur l'intranet du groupe au Maroc, et aucun élément ne rattache les comptes exposés à la filiale française. Rien n'y était faux ; la fiche reste au catalogue professionnel.)
 - `2026-12-07 (constaté)` — **Entoria** (fiche du 2026-11-30) · Nature des données : ajouté Données professionnelles
 - `2026-12-07 (constaté)` — **Alexandre de Paris** (fiche du 2026-11-25) · Nature des données : ajouté Facture, Montant
 - `2026-12-07 (constaté)` — **Révision groupée** · champ « Description publique » : 62 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
