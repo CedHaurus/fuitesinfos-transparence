@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**750** entrées ajoutées · **14** retirées · **879** corrections individuelles · **14** révisions groupées (1007 fiches)
+**751** entrées ajoutées · **14** retirées · **879** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `4b15a3ed3fb168e372b430ba6f6d1561e717a02983fac7455e4246a4f02df8e7`
+Empreinte de tête : `734f68b262be2e76503d28fb93a3651795e86a3ae3a37cb384c1dcb5dc20d896`
 
 > **14 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-08` — **MULA** (fiche du 2026-12-07) · **entrée ajoutée**
 - `2026-12-08 (constaté)` — **Intelcia** (fiche du 2026-11-26) · **ENTRÉE RETIRÉE** — motif : Retrait sur demande, sans erreur constatée (Fiche Intelcia du 26 novembre 2026, réservée au tier professionnel le 8 décembre 2026 par choix éditorial : la revendication porte sur l'intranet du groupe au Maroc, et aucun élément ne rattache les comptes exposés à la filiale française. Rien n'y était faux ; la fiche reste au catalogue professionnel.)
 - `2026-12-07 (constaté)` — **Entoria** (fiche du 2026-11-30) · Nature des données : ajouté Données professionnelles
 - `2026-12-07 (constaté)` — **Alexandre de Paris** (fiche du 2026-11-25) · Nature des données : ajouté Facture, Montant
