@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**756** entrées ajoutées · **14** retirées · **881** corrections individuelles · **14** révisions groupées (1007 fiches)
+**757** entrées ajoutées · **14** retirées · **882** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `ceee4589c1e54a7f50d2b314e568846aee1bc7cc448f108bc084a9342ff8b5a8`
+Empreinte de tête : `5a308ba07a34cce30e1324ea0b1557e3cc42c31524f8936923211da0770ff1ad`
 
 > **14 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-09 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte f2b1450325a94e03 → c5bec20de21b99a3)
+- `2026-12-09` — **Imodirect** (fiche du 2026-12-09) · **entrée ajoutée**
 - `2026-12-09` — **Alain Afflelou** (fiche du 2026-10-26) · **entrée ajoutée**
 - `2026-12-09` — **Printemps** (fiche du 2026-12-09) · **entrée ajoutée**
 - `2026-12-09` — **Le Five** (fiche du 2026-12-09) · **entrée ajoutée**
