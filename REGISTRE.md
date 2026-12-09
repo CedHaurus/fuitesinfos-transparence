@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**761** entrées ajoutées · **14** retirées · **882** corrections individuelles · **14** révisions groupées (1007 fiches)
+**762** entrées ajoutées · **14** retirées · **882** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `8a1a114a1297742c2a2f2d3e30b685a9b143354ce4bb49e611b4b059b558f346`
+Empreinte de tête : `c53672c63f21dd479782dd832c547782e4758e1baba5dcc324f2628e683cda78`
 
 > **14 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-09` — **Decántalo** (fiche du 2026-12-09) · **entrée ajoutée**
 - `2026-12-09` — **HEMA** (fiche du 2026-12-01) · **entrée ajoutée**
 - `2026-12-09` — **Addveo** (fiche du 2026-12-09) · **entrée ajoutée**
 - `2026-12-09` — **Soulet** (fiche du 2026-12-09) · **entrée ajoutée**
