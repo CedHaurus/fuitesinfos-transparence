@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**752** entrées ajoutées · **14** retirées · **881** corrections individuelles · **14** révisions groupées (1007 fiches)
+**753** entrées ajoutées · **14** retirées · **881** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `ffdccc019f38d964861e4143397df82931dcc77527cf171b5b65018010db3be9`
+Empreinte de tête : `5ccba94bbd3013dd33fd1ab4660c12e03caef3fe613a668299abd01a57a52eb9`
 
 > **14 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-08` — **FamilyWall** (fiche du 2026-12-08) · **entrée ajoutée**
 - `2026-12-08` — **ZEB** (fiche du 2026-12-07) · **entrée ajoutée**
 - `2026-12-08 (constaté)` — **SOS Oxygène** (fiche du 2026-11-28) · Statut : Revendiquée → Confirmée
 - `2026-12-08 (constaté)` — **SOS Oxygène** (fiche du 2026-11-28) · Description publique réécrite — texte non reproduit (empreinte 808f897b6f635a13 → f27fd7a7859624f6)
