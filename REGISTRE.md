@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**762** entrées ajoutées · **14** retirées · **884** corrections individuelles · **14** révisions groupées (1007 fiches)
+**763** entrées ajoutées · **14** retirées · **884** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `94e156750dae34f78dd4dc90d880209605f1572a83c6569b7bd0b849f817271a`
+Empreinte de tête : `306324686d276e48a3306b35fa9ab4d25dcd9b7699255c1183a881b12079b629`
 
 > **14 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-10` — **Clickoutil** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-10` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte c5bec20de21b99a3 → 8ea3104d0672ea4c)
 - `2026-12-10` — **Flatchr** (fiche du 2026-11-18) · Nature des données : retiré Adresse postale
 - `2026-12-09` — **Decántalo** (fiche du 2026-12-09) · **entrée ajoutée**
