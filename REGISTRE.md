@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**767** entrées ajoutées · **14** retirées · **884** corrections individuelles · **14** révisions groupées (1007 fiches)
+**770** entrées ajoutées · **14** retirées · **889** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `bf93225bb66dc384d763c9f291f926198a262b1b35ca4dcfe871eb0759844427`
+Empreinte de tête : `66c899f3242f7788e36dc24dce978222af152deae196bb81e49ba359b8c11276`
 
 > **14 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,14 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-10 (constaté)` — **Snipes** (fiche du 2026-11-24) · Description publique réécrite — texte non reproduit (empreinte 9f26bce294707a91 → 52671d5fdc22724b)
+- `2026-12-10 (constaté)` — **Oxatis** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 1f62d8e2dbf01ee3 → 1427d067daed3bbc)
+- `2026-12-10 (constaté)` — **Essilor** (fiche du 2026-11-14) · Statut : Revendiquée → Confirmée
+- `2026-12-10 (constaté)` — **Essilor** (fiche du 2026-11-14) · Description publique réécrite — texte non reproduit (empreinte 6cb2ab0b77a629f3 → f7fd187cac80edd2)
+- `2026-12-10 (constaté)` — **BIOPATH Laboratoires** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 36ad668dcff2dfdc → cbad570538917b8d)
+- `2026-12-10` — **Dedoles** (fiche du 2026-11-20) · **entrée ajoutée**
+- `2026-12-10` — **Aqua-Techniques** (fiche du 2026-12-10) · **entrée ajoutée**
+- `2026-12-10` — **Appart'City** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-10` — **Gîtes de France Savoie** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-10` — **Nestlé** (fiche du 2026-12-06) · **entrée ajoutée**
 - `2026-12-10` — **Electro Dépôt** (fiche du 2026-12-10) · **entrée ajoutée**
