@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**764** entrées ajoutées · **14** retirées · **884** corrections individuelles · **14** révisions groupées (1007 fiches)
+**765** entrées ajoutées · **14** retirées · **884** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `897b562ef0282389935c0e33819e8ebb3a3ff7e3d8285f541756a43568b3b03e`
+Empreinte de tête : `56d371f49a6d74820f7d08caf47d49d59f5f09d327bf6a819c465c433ded70ae`
 
 > **14 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-10` — **Electro Dépôt** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-10` — **Clermont Auvergne Métropole** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-10` — **Clickoutil** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-10` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte c5bec20de21b99a3 → 8ea3104d0672ea4c)
