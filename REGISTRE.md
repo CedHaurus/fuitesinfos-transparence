@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**766** entrées ajoutées · **14** retirées · **884** corrections individuelles · **14** révisions groupées (1007 fiches)
+**767** entrées ajoutées · **14** retirées · **884** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `473b30ecd20f4ae20e82a0747af41caa657dca56610fed57c7a3af1e20e3d26c`
+Empreinte de tête : `bf93225bb66dc384d763c9f291f926198a262b1b35ca4dcfe871eb0759844427`
 
 > **14 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-10` — **Gîtes de France Savoie** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-10` — **Nestlé** (fiche du 2026-12-06) · **entrée ajoutée**
 - `2026-12-10` — **Electro Dépôt** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-10` — **Clermont Auvergne Métropole** (fiche du 2026-12-10) · **entrée ajoutée**
