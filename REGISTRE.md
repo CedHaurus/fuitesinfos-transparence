@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**774** entrées ajoutées · **15** retirées · **890** corrections individuelles · **14** révisions groupées (1007 fiches)
+**777** entrées ajoutées · **15** retirées · **890** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `4d186ff00d0ae6f3f6b5b1f658e43886b06dee6b8284471eb1094009b58a5b6f`
+Empreinte de tête : `cbbeb295e9c9db6736126e959ac4ba84c0748fffdcf78a903ea6682fd369b77c`
 
 > **15 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-11` — **Vestiaire Collective** (fiche du 2026-12-11) · **entrée ajoutée**
+- `2026-12-11` — **La Malle Postale** (fiche du 2026-12-11) · **entrée ajoutée**
+- `2026-12-11` — **Cuisine-à-Crocs** (fiche du 2026-12-11) · **entrée ajoutée**
 - `2026-12-11 (constaté)` — **Criteo** (fiche du 2026-12-02) · **ENTRÉE RETIRÉE** — motif : Information devenue inexacte (La fiche rapportait la revendication publiée le 2 décembre 2026 par le groupe N0n contre Criteo, accompagnée d'une archive de trois fichiers d'identifiants publicitaires d'appareils et de clés hachées. Le 11 décembre 2026, Criteo a démenti toute compromission de ses systèmes et toute fuite de ses données, puis a attribué les fichiers à un incident survenu chez Twine, ancien partenaire de données racheté par ID5, qui avait annoncé le 13 novembre 2026 un accès à son stockage concernant des personnes aux États-Unis et au Canada. La revendication est jugée fausse sur sa cible ; la fiche reste au catalogue professionnel.)
 - `2026-12-11` — **Stuart** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-11` — **Paris Université Club** (fiche du 2026-12-11) · **entrée ajoutée**
