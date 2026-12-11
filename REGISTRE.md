@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**778** entrées ajoutées · **16** retirées · **890** corrections individuelles · **14** révisions groupées (1007 fiches)
+**779** entrées ajoutées · **16** retirées · **892** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `64c580340ad761477c75380f1f4d05c8486605b2a8ae969bcfffa021b7d489ee`
+Empreinte de tête : `172fbd5e6a96162a91ea4d800ed9c97a751a3785eacd04e275660cf71d9f1dc1`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-11 (constaté)` — **Immofacile** (fiche du 2026-06-14) · Description publique réécrite — texte non reproduit (empreinte ef08edf4ba411432 → aabdd91cf155d8c7)
+- `2026-12-11 (constaté)` — **Essilor** (fiche du 2026-11-14) · Description publique réécrite — texte non reproduit (empreinte f7fd187cac80edd2 → 3a26fd0eb341bc0e)
+- `2026-12-11` — **Ville de Libercourt** (fiche du 2026-09-15) · **entrée ajoutée**
 - `2026-12-11 (constaté)` — **Paris Université Club** (fiche du 2026-12-11) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait une fiche propre pour la notification du Paris Université Club sur l'incident de sécurité de MonClub, le logiciel de gestion de clubs sportifs qu'il utilise. D'autres clubs clients de MonClub ayant annoncé le même incident, dont La Tour d'Auvergne à Rennes, ils sont désormais regroupés le 11 décembre 2026 sur la fiche de MonClub, qui les cite nommément. Le contenu de celle-ci (notification du club à ses adhérents, catégories de données déclarées, exclusions, mesures annoncées, sources) a été reporté dans la fiche de MonClub, qui reste publique et confirmée ; celle-ci sort du catalogue et son article renvoie vers celui de la fiche qui reste. Aucune information n'est démentie : c'est un regroupement, pas une rétractation.)
 - `2026-12-11` — **MonClub** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-11` — **Vestiaire Collective** (fiche du 2026-12-11) · **entrée ajoutée**
