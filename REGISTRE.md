@@ -2,12 +2,12 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**774** entrées ajoutées · **14** retirées · **890** corrections individuelles · **14** révisions groupées (1007 fiches)
+**774** entrées ajoutées · **15** retirées · **890** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `afd68af38c22ad146ba9b0a4d1f7a677e9fb42985138a5e67be36f6a6523ceb9`
+Empreinte de tête : `4d186ff00d0ae6f3f6b5b1f658e43886b06dee6b8284471eb1094009b58a5b6f`
 
-> **14 entrée(s) retirée(s) depuis le début de cette période.**
-> Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
+> **15 entrée(s) retirée(s) depuis le début de cette période.**
+> Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
 
 Les changements sont classés du plus récent au plus ancien. La portée exacte de ce registre et ses limites sont décrites dans le [README](README.md).
 
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-11 (constaté)` — **Criteo** (fiche du 2026-12-02) · **ENTRÉE RETIRÉE** — motif : Information devenue inexacte (La fiche rapportait la revendication publiée le 2 décembre 2026 par le groupe N0n contre Criteo, accompagnée d'une archive de trois fichiers d'identifiants publicitaires d'appareils et de clés hachées. Le 11 décembre 2026, Criteo a démenti toute compromission de ses systèmes et toute fuite de ses données, puis a attribué les fichiers à un incident survenu chez Twine, ancien partenaire de données racheté par ID5, qui avait annoncé le 13 novembre 2026 un accès à son stockage concernant des personnes aux États-Unis et au Canada. La revendication est jugée fausse sur sa cible ; la fiche reste au catalogue professionnel.)
 - `2026-12-11` — **Stuart** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-11` — **Paris Université Club** (fiche du 2026-12-11) · **entrée ajoutée**
 - `2026-12-11 (constaté)` — **Criteo** (fiche du 2026-12-02) · Description publique réécrite — texte non reproduit (empreinte 7cbea3fc044f3fae → 83362399246be5c1)
