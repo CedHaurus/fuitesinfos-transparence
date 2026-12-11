@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**772** entrées ajoutées · **14** retirées · **889** corrections individuelles · **14** révisions groupées (1007 fiches)
+**772** entrées ajoutées · **14** retirées · **890** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `7e612227cb54d8db5ce69bbd8d12dc4b2bc2fc0b5c87f2e740674b92e7358e34`
+Empreinte de tête : `d404f3b5ff9f782e9f5844ca64a7d5bb2374f8074d5fc8483bd5efbeb9e55072`
 
 > **14 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 8 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 1 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-11 (constaté)` — **Criteo** (fiche du 2026-12-02) · Description publique réécrite — texte non reproduit (empreinte 7cbea3fc044f3fae → 83362399246be5c1)
 - `2026-12-11` — **Euroditel** (fiche du 2026-10-09) · **entrée ajoutée**
 - `2026-12-11` — **Criteo** (fiche du 2026-12-02) · **entrée ajoutée**
 - `2026-12-10 (constaté)` — **Snipes** (fiche du 2026-11-24) · Description publique réécrite — texte non reproduit (empreinte 9f26bce294707a91 → 52671d5fdc22724b)
