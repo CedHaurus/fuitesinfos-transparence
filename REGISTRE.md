@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**779** entrées ajoutées · **16** retirées · **893** corrections individuelles · **14** révisions groupées (1007 fiches)
+**780** entrées ajoutées · **16** retirées · **893** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `9f601931d1ab20a72c99f29d995d67fb60a2ea9df6f7638f1f2a83122f74b46e`
+Empreinte de tête : `fe41c1f3c789c553887f56ffa7c1b987db0986721b14aaf3964583f52671b83c`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-12` — **Charlie Crane** (fiche du 2026-12-12) · **entrée ajoutée**
 - `2026-12-12` — **Maileva** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte ebcb834c2057fe02 → 89fde05240ffe92d)
 - `2026-12-11 (constaté)` — **Immofacile** (fiche du 2026-06-14) · Description publique réécrite — texte non reproduit (empreinte ef08edf4ba411432 → aabdd91cf155d8c7)
 - `2026-12-11 (constaté)` — **Essilor** (fiche du 2026-11-14) · Description publique réécrite — texte non reproduit (empreinte f7fd187cac80edd2 → 3a26fd0eb341bc0e)
