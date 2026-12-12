@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**780** entrées ajoutées · **16** retirées · **893** corrections individuelles · **14** révisions groupées (1007 fiches)
+**781** entrées ajoutées · **16** retirées · **893** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `fe41c1f3c789c553887f56ffa7c1b987db0986721b14aaf3964583f52671b83c`
+Empreinte de tête : `06a1529db5017b3eadff0ad425d78d6579aab9d98f1e92a71d27c5c4c243f51e`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-12` — **RESE** (fiche du 2026-12-11) · **entrée ajoutée**
 - `2026-12-12` — **Charlie Crane** (fiche du 2026-12-12) · **entrée ajoutée**
 - `2026-12-12` — **Maileva** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte ebcb834c2057fe02 → 89fde05240ffe92d)
 - `2026-12-11 (constaté)` — **Immofacile** (fiche du 2026-06-14) · Description publique réécrite — texte non reproduit (empreinte ef08edf4ba411432 → aabdd91cf155d8c7)
