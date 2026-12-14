@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**787** entrées ajoutées · **16** retirées · **895** corrections individuelles · **14** révisions groupées (1007 fiches)
+**788** entrées ajoutées · **16** retirées · **895** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `7ed4a05d593fc84834e4aa423897157ce3cf26783c19744b892e7008dfe50b46`
+Empreinte de tête : `e8f6d6252d5766f8dc1cfc4b32b4ea537a39fca9bb2b0043e287063f5651226d`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-14` — **iLovePDF** (fiche du 2026-12-14) · **entrée ajoutée**
 - `2026-12-14` — **ALLA FRANCE** (fiche du 2026-11-20) · **entrée ajoutée**
 - `2026-12-13` — **YouVape** (fiche du 2026-12-13) · **entrée ajoutée**
 - `2026-12-13` — **Office de tourisme de l'Auxerrois** (fiche du 2026-12-12) · **entrée ajoutée**
