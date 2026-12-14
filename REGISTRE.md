@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**790** entrées ajoutées · **16** retirées · **895** corrections individuelles · **14** révisions groupées (1007 fiches)
+**790** entrées ajoutées · **16** retirées · **898** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `b6f3ebfc302010c5259732ec5fe750c440b7449bb30f69df4ab8ca112979fff3`
+Empreinte de tête : `58f171bd1437a7adfc814d71b17d7ad01bafa403a682996c0b2c81a855275f8c`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-14 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 8ea3104d0672ea4c → 501611b88ce38c31)
+- `2026-12-14 (constaté)` — **Cerballiance** (fiche du 2026-11-10) · Statut : Revendiquée → Confirmée
+- `2026-12-14 (constaté)` — **Cerballiance** (fiche du 2026-11-10) · Description publique réécrite — texte non reproduit (empreinte 77d9e3d485b7ad56 → 1db1a298c5f39e5a)
 - `2026-12-14` — **Alltricks** (fiche du 2026-12-14) · **entrée ajoutée**
 - `2026-12-14` — **DomiFa** (fiche du 2026-12-14) · **entrée ajoutée**
 - `2026-12-14` — **iLovePDF** (fiche du 2026-12-14) · **entrée ajoutée**
