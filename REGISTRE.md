@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**796** entrées ajoutées · **16** retirées · **944** corrections individuelles · **14** révisions groupées (1007 fiches)
+**796** entrées ajoutées · **16** retirées · **946** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `fa10cc8f1257624dddd501584a784989140b1f14de44253aa1471a30a903365c`
+Empreinte de tête : `6f616a2dd8c80c505b6b614d0406aef9f875cf195eb687d2fbe9bd48b851c400`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15 (constaté)` — **Ligue Nationale de Basket** (fiche du 2026-11-25) · Description publique réécrite — texte non reproduit (empreinte 10605102fe6a8de5 → df15eca821bafd07)
+- `2026-12-15 (constaté)` — **Cotral Lab** (fiche du 2026-12-15) · Description publique réécrite — texte non reproduit (empreinte ae007844564171e4 → 06f791eda763ea86)
 - `2026-12-15` — **Sensilab** (fiche du 2026-12-15) · **entrée ajoutée**
 - `2026-12-15` — **FLOA** (fiche du 2026-12-15) · **entrée ajoutée**
 - `2026-12-15` — **Cotral Lab** (fiche du 2026-12-15) · **entrée ajoutée**
