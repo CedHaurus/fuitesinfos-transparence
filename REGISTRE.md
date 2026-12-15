@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**792** entrées ajoutées · **16** retirées · **926** corrections individuelles · **14** révisions groupées (1007 fiches)
+**792** entrées ajoutées · **16** retirées · **937** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `5df0af22173a4ae28893a747129bd58908188f6b88096083a5cb1bc73867fb2d`
+Empreinte de tête : `02e9537d94c83d49f23a7e07f81a4e23d36604130c1a8cb9a358d544901e9930`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,17 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15 (constaté)` — **Voyages Rive Gauche** (fiche du 2026-11-20) · Statut : Revendiquée → Confirmée
+- `2026-12-15 (constaté)` — **Voyages Rive Gauche** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 76abf0a66ddaca8f → 5fa9523427173d71)
+- `2026-12-15 (constaté)` — **Renaissance** (fiche du 2026-10-24) · Description publique réécrite — texte non reproduit (empreinte 8841733b4c01fb22 → 5c22048d77884fbf)
+- `2026-12-15 (constaté)` — **On Air Fitness** (fiche du 2026-02-18) · Statut : Revendiquée → Confirmée
+- `2026-12-15 (constaté)` — **On Air Fitness** (fiche du 2026-02-18) · Description publique réécrite — texte non reproduit (empreinte 33ec7441163742d9 → 748c9b500cca6291)
+- `2026-12-15 (constaté)` — **Mégalis Bretagne** (fiche du 2026-12-07) · Statut : Revendiquée → Confirmée
+- `2026-12-15 (constaté)` — **Mégalis Bretagne** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte a2120515c354a451 → ab4ad4bba75832ea)
+- `2026-12-15 (constaté)` — **Entoria** (fiche du 2026-11-30) · Statut : Revendiquée → Confirmée
+- `2026-12-15 (constaté)` — **Entoria** (fiche du 2026-11-30) · Description publique réécrite — texte non reproduit (empreinte 6db7bcf643049051 → f2d612896db19811)
+- `2026-12-15 (constaté)` — **Alaxione** (fiche du 2026-09-28) · Statut : Revendiquée → Confirmée
+- `2026-12-15 (constaté)` — **Alaxione** (fiche du 2026-09-28) · Description publique réécrite — texte non reproduit (empreinte 66505937737a75b2 → d4b68b287fa0f77f)
 - `2026-12-15 (constaté)` — **Gîtes de France** (fiche du 2026-05-17) · Description publique réécrite — texte non reproduit (empreinte 0f79e52bfb4c09ce → 122556d61d32b28d)
 - `2026-12-15 (constaté)` — **Dedoles** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 1f6171e7f33f0632 → f19b8e297f9ede5a)
 - `2026-12-15 (constaté)` — **ALLA FRANCE** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 52db61fb0f8283b5 → c8a13e8b8cd24d2a)
