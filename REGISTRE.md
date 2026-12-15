@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**790** entrées ajoutées · **16** retirées · **898** corrections individuelles · **14** révisions groupées (1007 fiches)
+**791** entrées ajoutées · **16** retirées · **901** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `58f171bd1437a7adfc814d71b17d7ad01bafa403a682996c0b2c81a855275f8c`
+Empreinte de tête : `f91fa801d4c81019e116753d7e56d47a24eb14293896e314b41a9a24860cd600`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,10 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Statut : Revendiquée → Confirmée
+- `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Description publique réécrite — texte non reproduit (empreinte fb165151bdeb5e25 → a8508eaa6cb959a5)
+- `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Nature des données : ajouté Contenu de messages, Date de naissance
+- `2026-12-15` — **COS Méditerranée** (fiche du 2026-11-20) · **entrée ajoutée**
 - `2026-12-14 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 8ea3104d0672ea4c → 501611b88ce38c31)
 - `2026-12-14 (constaté)` — **Cerballiance** (fiche du 2026-11-10) · Statut : Revendiquée → Confirmée
 - `2026-12-14 (constaté)` — **Cerballiance** (fiche du 2026-11-10) · Description publique réécrite — texte non reproduit (empreinte 77d9e3d485b7ad56 → 1db1a298c5f39e5a)
