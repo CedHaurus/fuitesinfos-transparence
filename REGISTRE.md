@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**792** entrées ajoutées · **16** retirées · **903** corrections individuelles · **14** révisions groupées (1007 fiches)
+**792** entrées ajoutées · **16** retirées · **919** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `f2e51e5b26dd68c82839ab5f1033ddc5562a0e6a6b5d772860d07627830edac9`
+Empreinte de tête : `14b86e40d8e0217d2124d6389f804169263dfbfbe136c441a1807a930299b8f0`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,22 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15 (constaté)` — **ZEB** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte b9cc2da6bd070e14 → 6158f32780122798)
+- `2026-12-15 (constaté)` — **Stuart** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 4566899843748994 → 1b694d4f500c7cda)
+- `2026-12-15 (constaté)` — **RESE** (fiche du 2026-12-11) · Description publique réécrite — texte non reproduit (empreinte 2ed4444895ae9771 → 1db77705b50cb9ef)
+- `2026-12-15 (constaté)` — **Printemps** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte e7b18426228724bf → d09f7cb3f7bebd88)
+- `2026-12-15 (constaté)` — **Monta** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 5db6856c4fd926eb → 9af9326622b2c611)
+- `2026-12-15 (constaté)` — **MonClub** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 247a59b2304b4722 → 4e219151cdea4708)
+- `2026-12-15 (constaté)` — **MULA** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 18942f4003e9b33f → 6d45af5b9456cd9e)
+- `2026-12-15 (constaté)` — **HEMA** (fiche du 2026-12-01) · Description publique réécrite — texte non reproduit (empreinte 3af91437b814bc8d → 31c579fc1080a698)
+- `2026-12-15 (constaté)` — **Gîtes de France Savoie** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 380b7ae38016677c → 2922484811739865)
+- `2026-12-15 (constaté)` — **FamilyWall** (fiche du 2026-12-08) · Description publique réécrite — texte non reproduit (empreinte 84aca0e8e6ac595a → 176000947da35215)
+- `2026-12-15 (constaté)` — **Euroditel** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte 53d2284c99434980 → 0d01ff79f034c11b)
+- `2026-12-15 (constaté)` — **Dedoles** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 93bfdc6000626f96 → 65fe8022174ec3d2)
+- `2026-12-15 (constaté)` — **Clermont Auvergne Métropole** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 87b4900b995e75c6 → a750662228b17f06)
+- `2026-12-15 (constaté)` — **Charlie Crane** (fiche du 2026-12-12) · Description publique réécrite — texte non reproduit (empreinte d9a71d59b0382790 → f6a324a64912ce39)
+- `2026-12-15 (constaté)` — **Alltricks** (fiche du 2026-12-14) · Description publique réécrite — texte non reproduit (empreinte 57522802138846f8 → 4ab28d3fefde0716)
+- `2026-12-15 (constaté)` — **ALLA FRANCE** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte eef8aed19044fe9c → 52db61fb0f8283b5)
 - `2026-12-15 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte 9df8db62b7d2dc5a → 8a8b367e67b8739f)
 - `2026-12-15 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Nature des données : ajouté Données de fidélité
 - `2026-12-15` — **e-Liberty** (fiche du 2026-12-09) · **entrée ajoutée**
