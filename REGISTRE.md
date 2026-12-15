@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**791** entrées ajoutées · **16** retirées · **901** corrections individuelles · **14** révisions groupées (1007 fiches)
+**792** entrées ajoutées · **16** retirées · **901** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `f91fa801d4c81019e116753d7e56d47a24eb14293896e314b41a9a24860cd600`
+Empreinte de tête : `87015b6b870e27e7aee72eedfa4641c0047bb0d5850b6a5a463e2e4012de3246`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15` — **e-Liberty** (fiche du 2026-12-09) · **entrée ajoutée**
 - `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Statut : Revendiquée → Confirmée
 - `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Description publique réécrite — texte non reproduit (empreinte fb165151bdeb5e25 → a8508eaa6cb959a5)
 - `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Nature des données : ajouté Contenu de messages, Date de naissance
