@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**792** entrées ajoutées · **16** retirées · **923** corrections individuelles · **14** révisions groupées (1007 fiches)
+**792** entrées ajoutées · **16** retirées · **926** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `ab4822e19e3423c8b968b7ad5cbaab879713edb70e4c9a7ddc8ea6b4bd5ac34b`
+Empreinte de tête : `5df0af22173a4ae28893a747129bd58908188f6b88096083a5cb1bc73867fb2d`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15 (constaté)` — **Gîtes de France** (fiche du 2026-05-17) · Description publique réécrite — texte non reproduit (empreinte 0f79e52bfb4c09ce → 122556d61d32b28d)
+- `2026-12-15 (constaté)` — **Dedoles** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 1f6171e7f33f0632 → f19b8e297f9ede5a)
+- `2026-12-15 (constaté)` — **ALLA FRANCE** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 52db61fb0f8283b5 → c8a13e8b8cd24d2a)
 - `2026-12-15 (constaté)` — **Gîtes de France** (fiche du 2026-05-17) · Description publique réécrite — texte non reproduit (empreinte 71c386fb897f1254 → 0f79e52bfb4c09ce)
 - `2026-12-15 (constaté)` — **Dedoles** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 65fe8022174ec3d2 → 1f6171e7f33f0632)
 - `2026-12-15 (constaté)` — **Aqua-Techniques** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte fd8c25074e26bb43 → 1b9d8e7434cfafc6)
