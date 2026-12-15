@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**792** entrées ajoutées · **16** retirées · **901** corrections individuelles · **14** révisions groupées (1007 fiches)
+**792** entrées ajoutées · **16** retirées · **903** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `87015b6b870e27e7aee72eedfa4641c0047bb0d5850b6a5a463e2e4012de3246`
+Empreinte de tête : `f2e51e5b26dd68c82839ab5f1033ddc5562a0e6a6b5d772860d07627830edac9`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte 9df8db62b7d2dc5a → 8a8b367e67b8739f)
+- `2026-12-15 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Nature des données : ajouté Données de fidélité
 - `2026-12-15` — **e-Liberty** (fiche du 2026-12-09) · **entrée ajoutée**
 - `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Statut : Revendiquée → Confirmée
 - `2026-12-15` — **123-Magnet** (fiche du 2026-12-05) · Description publique réécrite — texte non reproduit (empreinte fb165151bdeb5e25 → a8508eaa6cb959a5)
