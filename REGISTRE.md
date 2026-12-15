@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**794** entrées ajoutées · **16** retirées · **944** corrections individuelles · **14** révisions groupées (1007 fiches)
+**795** entrées ajoutées · **16** retirées · **944** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `9de907b6d8562e8d3d4857b440764ca2806d6d013254b79ced76baacf5c7a93a`
+Empreinte de tête : `c9a3e8044465a35eb9247c0ccad4a437bb946bda3eb1e61bc59e6cc2acfdce2c`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15` — **FLOA** (fiche du 2026-12-15) · **entrée ajoutée**
 - `2026-12-15` — **Cotral Lab** (fiche du 2026-12-15) · **entrée ajoutée**
 - `2026-12-15 (constaté)` — **Éclaireuses et Éclaireurs de France (EEDF)** (fiche du 2025-03-20) · Description publique réécrite — texte non reproduit (empreinte 6522a66c97316e23 → 201d4689f7123422)
 - `2026-12-15 (constaté)` — **Fédération Française de Twirling Bâton (FFTwirl)** (fiche du 2026-01-06) · Description publique réécrite — texte non reproduit (empreinte f3c4dadf6ed2b150 → 0bf3f5b3f62f76c1)
