@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**792** entrées ajoutées · **16** retirées · **937** corrections individuelles · **14** révisions groupées (1007 fiches)
+**793** entrées ajoutées · **16** retirées · **937** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `02e9537d94c83d49f23a7e07f81a4e23d36604130c1a8cb9a358d544901e9930`
+Empreinte de tête : `c0a110d7ae7bec136d570c50aa3ac3ae14465093406fbfd0ddfc73fb2bce128a`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15` — **Alpine Hearing Protection** (fiche du 2026-12-14) · **entrée ajoutée**
 - `2026-12-15 (constaté)` — **Voyages Rive Gauche** (fiche du 2026-11-20) · Statut : Revendiquée → Confirmée
 - `2026-12-15 (constaté)` — **Voyages Rive Gauche** (fiche du 2026-11-20) · Description publique réécrite — texte non reproduit (empreinte 76abf0a66ddaca8f → 5fa9523427173d71)
 - `2026-12-15 (constaté)` — **Renaissance** (fiche du 2026-10-24) · Description publique réécrite — texte non reproduit (empreinte 8841733b4c01fb22 → 5c22048d77884fbf)
