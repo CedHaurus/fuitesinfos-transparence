@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**798** entrées ajoutées · **16** retirées · **946** corrections individuelles · **14** révisions groupées (1007 fiches)
+**799** entrées ajoutées · **16** retirées · **946** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `b7bb53a775b112ce68d6bd3f9aa62a42e73d0a96d86b430a5ddbd220f09acda7`
+Empreinte de tête : `eca5953965cddc422ea524e69f27d4f9d8d36fb9cfb503756dd14ded73cb9e5a`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15` — **Nurtik** (fiche du 2026-12-14) · **entrée ajoutée**
 - `2026-12-15` — **Darjeeling** (fiche du 2026-12-16) · **entrée ajoutée**
 - `2026-12-15` — **Cdiscount** (fiche du 2026-12-15) · **entrée ajoutée**
 - `2026-12-15 (constaté)` — **Ligue Nationale de Basket** (fiche du 2026-11-25) · Description publique réécrite — texte non reproduit (empreinte 10605102fe6a8de5 → df15eca821bafd07)
