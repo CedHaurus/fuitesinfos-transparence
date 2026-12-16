@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**802** entrées ajoutées · **17** retirées · **947** corrections individuelles · **14** révisions groupées (1007 fiches)
+**803** entrées ajoutées · **17** retirées · **947** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `0843188f0d2dca722da513730c13afdfd6b5309a45d1188461fe7b64df45303f`
+Empreinte de tête : `5723c8b21d209fd1d6da6b52e2198837b7c621d00475166476b346b77942a080`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-16` — **Scalingo** (fiche du 2026-12-14) · **entrée ajoutée**
 - `2026-12-16 (constaté)` — **Office de tourisme de l'Auxerrois** (fiche du 2026-12-12) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait une fiche propre pour la notification de l'Office de tourisme de l'Auxerrois, qui annonçait le 12 décembre 2026 un incident chez le prestataire gérant sa base d'adresses électroniques, sans le nommer. Ce prestataire est rattaché, par un faisceau d'indices, à Nurtik, la plateforme de relation client de Raccourci touchée le 5 décembre 2026 : le formulaire de lettre d'information de l'office est servi par une instance de Nurtik à son nom, et son site par l'infrastructure de Raccourci. Le 16 décembre 2026, l'office est donc regroupé sur la fiche de Nurtik, qui le cite nommément avec les offices du Pays bigouden et de Bénodet. Le contenu de cette fiche (notification de l'office à ses abonnés, adresses récupérées, hameçonnage déclaré, éléments rapportés par France 3, sources) a été reporté dans la fiche de Nurtik, qui reste publique et confirmée ; celle-ci sort du catalogue et son article renvoie vers celui de la fiche qui reste. Aucune information n'est démentie : c'est un regroupement, pas une correction.)
 - `2026-12-16 (constaté)` — **Nurtik** (fiche du 2026-12-14) · Description publique réécrite — texte non reproduit (empreinte 99659b1e6fd95a81 → 1ebee4d198aa8cf1)
 - `2026-12-15` — **Piz'wich** (fiche du 2026-11-19) · **entrée ajoutée**
