@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**799** entrées ajoutées · **16** retirées · **946** corrections individuelles · **14** révisions groupées (1007 fiches)
+**802** entrées ajoutées · **16** retirées · **946** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `eca5953965cddc422ea524e69f27d4f9d8d36fb9cfb503756dd14ded73cb9e5a`
+Empreinte de tête : `b5ee928ca89f7155af7c7cc358de0666815e0e487128fcdde8d0fcaaf026cb36`
 
 > **16 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 9 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-15` — **Piz'wich** (fiche du 2026-11-19) · **entrée ajoutée**
+- `2026-12-15` — **Marbres & Design** (fiche du 2026-12-11) · **entrée ajoutée**
+- `2026-12-15` — **CNEH** (fiche du 2026-09-30) · **entrée ajoutée**
 - `2026-12-15` — **Nurtik** (fiche du 2026-12-14) · **entrée ajoutée**
 - `2026-12-15` — **Darjeeling** (fiche du 2026-12-16) · **entrée ajoutée**
 - `2026-12-15` — **Cdiscount** (fiche du 2026-12-15) · **entrée ajoutée**
