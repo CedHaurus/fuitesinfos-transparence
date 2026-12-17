@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**814** entrées ajoutées · **17** retirées · **948** corrections individuelles · **14** révisions groupées (1007 fiches)
+**814** entrées ajoutées · **17** retirées · **949** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `e5ecdb26367ccada203e8265da9f76120ef4eb49af3e21d70b62f2e09f272e3d`
+Empreinte de tête : `95f5006469bf815689b31e27c4893a417d1e47786336f48a33d6338d1dbdef87`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-17 (constaté)` — **Atida Santédiscount** (fiche du 2026-12-16) · Description publique réécrite — texte non reproduit (empreinte 8b701c3cbef46894 → 6fd23e37bdb127aa)
 - `2026-12-17` — **Akkodis France** (fiche du 2026-12-17) · **entrée ajoutée**
 - `2026-12-17` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 127deb8f3939239a → 62b8a506fa95bf50)
 - `2026-12-17` — **Stade Rennais** (fiche du 2026-12-15) · **entrée ajoutée**
