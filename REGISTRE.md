@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**803** entrées ajoutées · **17** retirées · **947** corrections individuelles · **14** révisions groupées (1007 fiches)
+**813** entrées ajoutées · **17** retirées · **948** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `5723c8b21d209fd1d6da6b52e2198837b7c621d00475166476b346b77942a080`
+Empreinte de tête : `f09f3783da8ee253891fca6ee502b1bc577770a33ce16d90f1a3201937386e1a`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,17 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-17` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 127deb8f3939239a → 62b8a506fa95bf50)
+- `2026-12-17` — **Stade Rennais** (fiche du 2026-12-15) · **entrée ajoutée**
+- `2026-12-17` — **Serrures & Clefs** (fiche du 2026-12-16) · **entrée ajoutée**
+- `2026-12-17` — **Season Paris** (fiche du 2026-12-16) · **entrée ajoutée**
+- `2026-12-17` — **Oh My Cream** (fiche du 2026-12-16) · **entrée ajoutée**
+- `2026-12-17` — **Linxo** (fiche du 2026-12-16) · **entrée ajoutée**
+- `2026-12-17` — **Grappin Annat Como** (fiche du 2026-12-16) · **entrée ajoutée**
+- `2026-12-17` — **Conservatoire d'espaces naturels des Pays de la Loire** (fiche du 2026-12-15) · **entrée ajoutée**
+- `2026-12-17` — **Carrom Online** (fiche du 2026-12-16) · **entrée ajoutée**
+- `2026-12-17` — **CadoMaestro** (fiche du 2026-12-16) · **entrée ajoutée**
+- `2026-12-17` — **Atida Santédiscount** (fiche du 2026-12-16) · **entrée ajoutée**
 - `2026-12-16` — **Scalingo** (fiche du 2026-12-14) · **entrée ajoutée**
 - `2026-12-16 (constaté)` — **Office de tourisme de l'Auxerrois** (fiche du 2026-12-12) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait une fiche propre pour la notification de l'Office de tourisme de l'Auxerrois, qui annonçait le 12 décembre 2026 un incident chez le prestataire gérant sa base d'adresses électroniques, sans le nommer. Ce prestataire est rattaché, par un faisceau d'indices, à Nurtik, la plateforme de relation client de Raccourci touchée le 5 décembre 2026 : le formulaire de lettre d'information de l'office est servi par une instance de Nurtik à son nom, et son site par l'infrastructure de Raccourci. Le 16 décembre 2026, l'office est donc regroupé sur la fiche de Nurtik, qui le cite nommément avec les offices du Pays bigouden et de Bénodet. Le contenu de cette fiche (notification de l'office à ses abonnés, adresses récupérées, hameçonnage déclaré, éléments rapportés par France 3, sources) a été reporté dans la fiche de Nurtik, qui reste publique et confirmée ; celle-ci sort du catalogue et son article renvoie vers celui de la fiche qui reste. Aucune information n'est démentie : c'est un regroupement, pas une correction.)
 - `2026-12-16 (constaté)` — **Nurtik** (fiche du 2026-12-14) · Description publique réécrite — texte non reproduit (empreinte 99659b1e6fd95a81 → 1ebee4d198aa8cf1)
