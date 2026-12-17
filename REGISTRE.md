@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**813** entrées ajoutées · **17** retirées · **948** corrections individuelles · **14** révisions groupées (1007 fiches)
+**814** entrées ajoutées · **17** retirées · **948** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `f09f3783da8ee253891fca6ee502b1bc577770a33ce16d90f1a3201937386e1a`
+Empreinte de tête : `e5ecdb26367ccada203e8265da9f76120ef4eb49af3e21d70b62f2e09f272e3d`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-17` — **Akkodis France** (fiche du 2026-12-17) · **entrée ajoutée**
 - `2026-12-17` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 127deb8f3939239a → 62b8a506fa95bf50)
 - `2026-12-17` — **Stade Rennais** (fiche du 2026-12-15) · **entrée ajoutée**
 - `2026-12-17` — **Serrures & Clefs** (fiche du 2026-12-16) · **entrée ajoutée**
