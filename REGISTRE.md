@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**827** entrées ajoutées · **17** retirées · **950** corrections individuelles · **14** révisions groupées (1007 fiches)
+**827** entrées ajoutées · **17** retirées · **951** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `a8812c9ad3d1cc4733a25d19f70391049b456c6a1805692622f2dbd3a84df8bc`
+Empreinte de tête : `20cb044383a80c957d3c00f8de9e7667c9791ba35a72293d77b7dcd6eec64f23`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-17 (constaté)` — **FLOA** (fiche du 2026-12-15) · Description publique réécrite — texte non reproduit (empreinte af80e1de683d7955 → 074afc3acd2f31a1)
 - `2026-12-17 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 62b8a506fa95bf50 → 12057c08f2222ee3)
 - `2026-12-17` — **TASSIMO** (fiche du 2026-12-17) · **entrée ajoutée**
 - `2026-12-17` — **Soie Royale** (fiche du 2026-12-17) · **entrée ajoutée**
