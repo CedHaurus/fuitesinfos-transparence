@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**814** entrées ajoutées · **17** retirées · **949** corrections individuelles · **14** révisions groupées (1007 fiches)
+**827** entrées ajoutées · **17** retirées · **950** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `95f5006469bf815689b31e27c4893a417d1e47786336f48a33d6338d1dbdef87`
+Empreinte de tête : `a8812c9ad3d1cc4733a25d19f70391049b456c6a1805692622f2dbd3a84df8bc`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,20 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-17 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 62b8a506fa95bf50 → 12057c08f2222ee3)
+- `2026-12-17` — **TASSIMO** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Soie Royale** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Primotexto** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Nuxe** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Moreau Sport** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Mon Aspiration Centrale** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **L'OR Espresso** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Jacquie et Michel** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Grand Orient de France** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Equip'Land** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Coucou Suzette** (fiche du 2026-12-17) · **entrée ajoutée**
+- `2026-12-17` — **Booking.com** (fiche du 2026-12-16) · **entrée ajoutée**
+- `2026-12-17` — **Bigmagie** (fiche du 2026-12-17) · **entrée ajoutée**
 - `2026-12-17 (constaté)` — **Atida Santédiscount** (fiche du 2026-12-16) · Description publique réécrite — texte non reproduit (empreinte 8b701c3cbef46894 → 6fd23e37bdb127aa)
 - `2026-12-17` — **Akkodis France** (fiche du 2026-12-17) · **entrée ajoutée**
 - `2026-12-17` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 127deb8f3939239a → 62b8a506fa95bf50)
