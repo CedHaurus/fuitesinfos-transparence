@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**847** entrées ajoutées · **17** retirées · **956** corrections individuelles · **14** révisions groupées (1007 fiches)
+**848** entrées ajoutées · **17** retirées · **956** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `f26276b371349513a8ba8e6d48dd39653f8b01f6e7eb6be0496231f8f921ba51`
+Empreinte de tête : `ac6ca34fd7468ef93414b5a437c564900408cc47cc2508d7b0e2f35cab6080e7`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-18` — **Lycée Jean Moulin de Béziers** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18` — **Flaconi** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18` — **IKEA** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18` — **Direction générale de la cohésion sociale** (fiche du 2026-12-18) · **entrée ajoutée**
