@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**838** entrées ajoutées · **17** retirées · **953** corrections individuelles · **14** révisions groupées (1007 fiches)
+**839** entrées ajoutées · **17** retirées · **953** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `497f1b80c95f4cf7a09348624544b87de7a61add8b4703f50bc9daeb38169bae`
+Empreinte de tête : `2aade3a3c7763411f7a4c25accf6bcf449ba009ec4982027236482da71ead644`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-18` — **Cabinet d'Ophtalmologie des Jacobins** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18` — **Assurimo** (fiche du 2026-10-08) · Statut : Revendiquée → Confirmée
 - `2026-12-18` — **Assurimo** (fiche du 2026-10-08) · Description publique réécrite — texte non reproduit (empreinte 1adfac82c10f06b6 → 0ab1f369aa90bb13)
 - `2026-12-18` — **Ultra Premium Direct** (fiche du 2026-12-16) · **entrée ajoutée**
