@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**846** entrées ajoutées · **17** retirées · **956** corrections individuelles · **14** révisions groupées (1007 fiches)
+**847** entrées ajoutées · **17** retirées · **956** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `51ef96f1a42f0625ca6f0c25192633c0f57e8631cf7a336bbbbaf1505840595d`
+Empreinte de tête : `f26276b371349513a8ba8e6d48dd39653f8b01f6e7eb6be0496231f8f921ba51`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-18` — **Flaconi** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18` — **IKEA** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18` — **Direction générale de la cohésion sociale** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 12057c08f2222ee3 → 3c4ec5b5d231ca64)
