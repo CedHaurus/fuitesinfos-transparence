@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**854** entrées ajoutées · **17** retirées · **960** corrections individuelles · **14** révisions groupées (1007 fiches)
+**855** entrées ajoutées · **17** retirées · **960** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `ecda14e6cd2fb95f6f8586f1ed6d5ba5ae6253835dcd7f6bd8215922e8507f10`
+Empreinte de tête : `66479488f246ccc556ddb0a7a3376661d97857a7fdc671b6019b15e0cbba91bf`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-19` — **E.Leclerc** (fiche du 2026-12-19) · **entrée ajoutée**
 - `2026-12-19 (constaté)` — **FamilyWall** (fiche du 2026-12-08) · Statut : Revendiquée → Confirmée
 - `2026-12-19 (constaté)` — **FamilyWall** (fiche du 2026-12-08) · Description publique réécrite — texte non reproduit (empreinte 176000947da35215 → a4fece4427bc0844)
 - `2026-12-19` — **GESBAC** (fiche du 2026-12-16) · Description publique réécrite — texte non reproduit (empreinte a502f68aab4b7a5d → 9bbc2d3844233b78)
