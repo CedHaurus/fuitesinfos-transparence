@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**855** entrées ajoutées · **17** retirées · **960** corrections individuelles · **14** révisions groupées (1007 fiches)
+**866** entrées ajoutées · **17** retirées · **962** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `66479488f246ccc556ddb0a7a3376661d97857a7fdc671b6019b15e0cbba91bf`
+Empreinte de tête : `78574acc12023e406eb4e1e8baa352ca7933b1bb9cd2f5e7c5818a88694a1807`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,19 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-19 (constaté)` — **Lycée Jean Moulin de Béziers** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte c8b5ca885cc89cb7 → 96cc7ba7d0caee5a)
+- `2026-12-19 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 3c4ec5b5d231ca64 → 2d7b49a03bb812ac)
+- `2026-12-19` — **Rasoir Expert** (fiche du 2026-12-19) · **entrée ajoutée**
+- `2026-12-19` — **Patagonia** (fiche du 2026-12-19) · **entrée ajoutée**
+- `2026-12-19` — **Numeripharm** (fiche du 2026-12-19) · **entrée ajoutée**
+- `2026-12-19` — **Nation Informatique** (fiche du 2026-12-18) · **entrée ajoutée**
+- `2026-12-19` — **Mairie de Thiverval-Grignon** (fiche du 2026-05-28) · **entrée ajoutée**
+- `2026-12-19` — **Lecyclo** (fiche du 2026-12-18) · **entrée ajoutée**
+- `2026-12-19` — **Equipièce** (fiche du 2026-12-19) · **entrée ajoutée**
+- `2026-12-19` — **Cycletyres** (fiche du 2026-12-19) · **entrée ajoutée**
+- `2026-12-19` — **C-Négoce** (fiche du 2026-12-19) · **entrée ajoutée**
+- `2026-12-19` — **Birkenstock** (fiche du 2026-12-19) · **entrée ajoutée**
+- `2026-12-19` — **Bass Boat Europe** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-19` — **E.Leclerc** (fiche du 2026-12-19) · **entrée ajoutée**
 - `2026-12-19 (constaté)` — **FamilyWall** (fiche du 2026-12-08) · Statut : Revendiquée → Confirmée
 - `2026-12-19 (constaté)` — **FamilyWall** (fiche du 2026-12-08) · Description publique réécrite — texte non reproduit (empreinte 176000947da35215 → a4fece4427bc0844)
