@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**866** entrées ajoutées · **17** retirées · **962** corrections individuelles · **14** révisions groupées (1007 fiches)
+**869** entrées ajoutées · **17** retirées · **963** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `78574acc12023e406eb4e1e8baa352ca7933b1bb9cd2f5e7c5818a88694a1807`
+Empreinte de tête : `870087d9d856dd219e58c3cc3b86272d9766df1effb0aa29695a3cc726b2bb2c`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,10 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-19 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 2d7b49a03bb812ac → 816f75cfdec2661c)
+- `2026-12-19` — **Wylson et Fuchsia Paris** (fiche du 2026-12-19) · **entrée ajoutée**
+- `2026-12-19` — **Challenge Diffusion** (fiche du 2026-12-19) · **entrée ajoutée**
+- `2026-12-19` — **Bijouterie Salam** (fiche du 2026-12-19) · **entrée ajoutée**
 - `2026-12-19 (constaté)` — **Lycée Jean Moulin de Béziers** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte c8b5ca885cc89cb7 → 96cc7ba7d0caee5a)
 - `2026-12-19 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 3c4ec5b5d231ca64 → 2d7b49a03bb812ac)
 - `2026-12-19` — **Rasoir Expert** (fiche du 2026-12-19) · **entrée ajoutée**
