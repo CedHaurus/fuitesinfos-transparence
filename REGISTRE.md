@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**853** entrées ajoutées · **17** retirées · **956** corrections individuelles · **14** révisions groupées (1007 fiches)
+**854** entrées ajoutées · **17** retirées · **958** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `62b0416e29c12cf88c32f9e288f5eff2c43c99a67e467710a21ee038ca528756`
+Empreinte de tête : `59c3d228cdae34def58d2dd0801e2231233e525142d152a97772814a1839ce06`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-19` — **GESBAC** (fiche du 2026-12-16) · Description publique réécrite — texte non reproduit (empreinte a502f68aab4b7a5d → 9bbc2d3844233b78)
+- `2026-12-19` — **GESBAC** (fiche du 2026-12-16) · Nature des données : ajouté Données professionnelles, SIREN, SIRET
+- `2026-12-19` — **Zoomalia** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18` — **TDAH France** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18` — **Paymium** (fiche du 2026-12-18) · **entrée ajoutée**
 - `2026-12-18` — **Passage du Désir** (fiche du 2026-12-18) · **entrée ajoutée**
