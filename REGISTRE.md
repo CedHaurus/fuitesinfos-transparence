@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**869** entrées ajoutées · **17** retirées · **963** corrections individuelles · **14** révisions groupées (1007 fiches)
+**870** entrées ajoutées · **17** retirées · **963** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `870087d9d856dd219e58c3cc3b86272d9766df1effb0aa29695a3cc726b2bb2c`
+Empreinte de tête : `b0e4cfa6a675dcbbf26d189b1a38dfba41b6ff7a23c22c7c44e806981e95ea2b`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-19` — **CONSUEL** (fiche du 2026-12-19) · **entrée ajoutée**
 - `2026-12-19 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 2d7b49a03bb812ac → 816f75cfdec2661c)
 - `2026-12-19` — **Wylson et Fuchsia Paris** (fiche du 2026-12-19) · **entrée ajoutée**
 - `2026-12-19` — **Challenge Diffusion** (fiche du 2026-12-19) · **entrée ajoutée**
