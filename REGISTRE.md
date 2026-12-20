@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**871** entrées ajoutées · **17** retirées · **969** corrections individuelles · **14** révisions groupées (1007 fiches)
+**873** entrées ajoutées · **17** retirées · **980** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `bb7596be0c65ead91abbb1824ceb5897e3ad4109f3cef1ed56eded6ce2072e6b`
+Empreinte de tête : `bf44aed50324d0d3ba837622736cf479207d4f489a191add9c27c948f944fedd`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,19 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-20 (constaté)` — **UTwin** (fiche du 2025-03-05) · Description publique réécrite — texte non reproduit (empreinte 4f4ac66694de3a34 → 7120cf6e05329193)
+- `2026-12-20 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Volume concerné : (vide) → 32 873
+- `2026-12-20 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte 8310fa5720439b7a → 2fc5a5402500f19a)
+- `2026-12-20 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Nature des données : ajouté Documents
+- `2026-12-20 (constaté)` — **Relais Colis** (fiche du 2026-01-15) · Nature des données : retiré Adresse postale
+- `2026-12-20 (constaté)` — **La Centrale du Financement** (fiche du 2025-11-28) · Volume concerné : 85 000 → (vide)
+- `2026-12-20 (constaté)` — **La Centrale du Financement** (fiche du 2025-11-28) · Description publique réécrite — texte non reproduit (empreinte a8cde9d9388f82dd → 10436edb70818340)
+- `2026-12-20 (constaté)` — **La Centrale du Financement** (fiche du 2025-11-28) · Nature des données : ajouté Fiche client ; retiré IBAN, Identifiant fiscal, Montant, Nom complet, Pièce d'identité
+- `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-10-29) · Description publique réécrite — texte non reproduit (empreinte 146709a99527e585 → 04817fdf94e19c0a)
+- `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-10-29) · Nature des données : ajouté Adresse email, Adresse postale, Date de naissance, Identifiant de connexion, Nom complet, Numéro de téléphone
+- `2026-12-20 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 501611b88ce38c31 → 6d4ee4d2276f8d95)
+- `2026-12-20` — **Les Jours** (fiche du 2026-12-20) · **entrée ajoutée**
+- `2026-12-20` — **Eurostar** (fiche du 2026-12-20) · **entrée ajoutée**
 - `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-10-06) · Description publique réécrite — texte non reproduit (empreinte 0f12d66f0e8c4daa → 16a82df1906ff25f)
 - `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-09-25) · Description publique réécrite — texte non reproduit (empreinte 5ce98259e2ab2532 → 9ae0edde02b87a51)
 - `2026-12-20 (constaté)` — **France Travail** (fiche du 2025-10-06) · Nature des données : ajouté Civilité, Données d'aide sociale, Données d'emploi, Identifiant interne ; retiré Adresse postale
