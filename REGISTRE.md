@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**873** entrées ajoutées · **17** retirées · **980** corrections individuelles · **14** révisions groupées (1007 fiches)
+**875** entrées ajoutées · **17** retirées · **980** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `bf44aed50324d0d3ba837622736cf479207d4f489a191add9c27c948f944fedd`
+Empreinte de tête : `21cbac7e49fa6a703ae210032c14ac5f796fddd8708823600bc463dbaa5d47fb`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-20` — **Pour la Science** (fiche du 2026-12-20) · **entrée ajoutée**
+- `2026-12-20` — **Meet5** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-20 (constaté)` — **UTwin** (fiche du 2025-03-05) · Description publique réécrite — texte non reproduit (empreinte 4f4ac66694de3a34 → 7120cf6e05329193)
 - `2026-12-20 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Volume concerné : (vide) → 32 873
 - `2026-12-20 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte 8310fa5720439b7a → 2fc5a5402500f19a)
