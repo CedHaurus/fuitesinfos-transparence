@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**875** entrées ajoutées · **17** retirées · **980** corrections individuelles · **14** révisions groupées (1007 fiches)
+**876** entrées ajoutées · **17** retirées · **980** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `21cbac7e49fa6a703ae210032c14ac5f796fddd8708823600bc463dbaa5d47fb`
+Empreinte de tête : `f782adeec2cea941cdd61e19eb9c5cb9c6e5eca78ae92ac212ecfc048fa382e1`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-21` — **A-JUST** (fiche du 2026-12-20) · **entrée ajoutée**
 - `2026-12-20` — **Pour la Science** (fiche du 2026-12-20) · **entrée ajoutée**
 - `2026-12-20` — **Meet5** (fiche du 2026-12-10) · **entrée ajoutée**
 - `2026-12-20 (constaté)` — **UTwin** (fiche du 2025-03-05) · Description publique réécrite — texte non reproduit (empreinte 4f4ac66694de3a34 → 7120cf6e05329193)
