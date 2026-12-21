@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**891** entrées ajoutées · **17** retirées · **983** corrections individuelles · **14** révisions groupées (1007 fiches)
+**894** entrées ajoutées · **17** retirées · **983** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `83262a526ff08890025612105619be5452bee42c3d35247a6ec8df8db127ce13`
+Empreinte de tête : `dfc5365e4d702b17caccccb460d7b4cdcf4d082af62085024b328deda55c1bac`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-21` — **Star's Music** (fiche du 2026-12-21) · **entrée ajoutée**
+- `2026-12-21` — **Ordre de la Rose-Croix A.M.O.R.C.** (fiche du 2026-12-21) · **entrée ajoutée**
+- `2026-12-21` — **Le Point** (fiche du 2026-12-21) · **entrée ajoutée**
 - `2026-12-21 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Statut : Revendiquée → Confirmée
 - `2026-12-21 (constaté)` — **TDAH France** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte 2fc5a5402500f19a → d44effb1f3c7be77)
 - `2026-12-21 (constaté)` — **Enseignement Catholique** (fiche du 2026-12-17) · Description publique réécrite — texte non reproduit (empreinte 5fcaf2108f698a2b → dde47f7256c79d34)
