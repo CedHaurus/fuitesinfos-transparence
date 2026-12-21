@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**877** entrées ajoutées · **17** retirées · **980** corrections individuelles · **14** révisions groupées (1007 fiches)
+**879** entrées ajoutées · **17** retirées · **980** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `91d0adbe1de6c7e2cbb756b8c16835135d5c5c26cea23d3505ebe8147edbf47a`
+Empreinte de tête : `500810f2f85966bd85b5586987f6e83d9148704937a1b61cf0c5789ac3cf634d`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-21` — **CCIJP** (fiche du 2026-12-21) · **entrée ajoutée**
+- `2026-12-21` — **Auto Contrôle Savoyard** (fiche du 2026-12-20) · **entrée ajoutée**
 - `2026-12-21` — **Darty** (fiche du 2026-12-21) · **entrée ajoutée**
 - `2026-12-21` — **A-JUST** (fiche du 2026-12-20) · **entrée ajoutée**
 - `2026-12-20` — **Pour la Science** (fiche du 2026-12-20) · **entrée ajoutée**
