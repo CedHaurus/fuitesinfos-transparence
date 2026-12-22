@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**900** entrées ajoutées · **17** retirées · **998** corrections individuelles · **15** révisions groupées (1031 fiches)
+**900** entrées ajoutées · **17** retirées · **998** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `ca7da5638bad8fbcd716a8aea3d2624950edc0a9bfbe51c0deb0f4c4592003e4`
+Empreinte de tête : `4fb46ff37eef5a2ed809ace424b58f5dd63df262d4f7b19ab33eee6be2498dc1`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-22 (constaté)` — **Révision groupée** · champ « Description publique » : 82 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
+- `2026-12-22 (constaté)` — **Révision groupée** · champ « Nature des données » : 47 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
 - `2026-12-22 (constaté)` — **Star's Music** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte 0b4bd19bb1bdc30a → f7b927a06b66d991)
 - `2026-12-22 (constaté)` — **IKEA** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte 9860e7c5bcda66c8 → df21d85553672121)
 - `2026-12-22` — **Polylang** (fiche du 2026-12-22) · **entrée ajoutée**
