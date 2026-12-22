@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**894** entrées ajoutées · **17** retirées · **986** corrections individuelles · **14** révisions groupées (1007 fiches)
+**894** entrées ajoutées · **17** retirées · **992** corrections individuelles · **15** révisions groupées (1031 fiches)
 
-Empreinte de tête : `1769f92a2dd0a1c6388dbccf9d22e5d590eebb9524acd7e00b537ae452fb4561`
+Empreinte de tête : `fe90c3685ccf059b98144ba5cbc92ac5202454d00170f16789d74e8d527668d5`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,13 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-22 (constaté)` — **Texinfine** (fiche du 2026-12-18) · Nature des données : ajouté Données professionnelles
+- `2026-12-22 (constaté)` — **Sumeria** (fiche du 2026-12-20) · Nature des données : ajouté Montant ; retiré Coordonnées bancaires
+- `2026-12-22 (constaté)` — **Serrures & Clefs** (fiche du 2026-12-16) · Nature des données : ajouté Données professionnelles
+- `2026-12-22 (constaté)` — **Season Paris** (fiche du 2026-12-16) · Nature des données : ajouté Données professionnelles ; retiré IBAN
+- `2026-12-22 (constaté)` — **Moreau Sport** (fiche du 2026-12-17) · Volume concerné : 12 808 → 11 387
+- `2026-12-22 (constaté)` — **Grappin Annat Como** (fiche du 2026-12-16) · Nature des données : ajouté Données professionnelles
+- `2026-12-22 (constaté)` — **Révision groupée** · champ « Description publique » : 24 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
 - `2026-12-22` — **CominGaïa** (fiche du 2026-11-28) · Statut : Revendiquée → Confirmée
 - `2026-12-22` — **CominGaïa** (fiche du 2026-11-28) · Description publique réécrite — texte non reproduit (empreinte 05199deb30857baa → 1d3af0a1342d0434)
 - `2026-12-22` — **CominGaïa** (fiche du 2026-11-28) · Nature des données : ajouté Carte de paiement, Civilité, Date de naissance, Historique de commandes, Mot de passe (haché), Rôle ou droits d'accès, SIRET
