@@ -2,12 +2,12 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**900** entrées ajoutées · **17** retirées · **1039** corrections individuelles · **17** révisions groupées (1160 fiches)
+**900** entrées ajoutées · **18** retirées · **1050** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `cc7513e782dd79476ed4f45c99840a0341edf53db29062c4a87c403f1c5d3f99`
+Empreinte de tête : `0dcc8a35c9b6c1c4133dcfbad436e8e9139ff09bc9980686272cd9f5d06e7028`
 
-> **17 entrée(s) retirée(s) depuis le début de cette période.**
-> Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
+> **18 entrée(s) retirée(s) depuis le début de cette période.**
+> Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
 
 Les changements sont classés du plus récent au plus ancien. La portée exacte de ce registre et ses limites sont décrites dans le [README](README.md).
 
@@ -15,6 +15,18 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-22 (constaté)` — **Itelis** (fiche du 2025-11-24) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait deux fiches pour la cyberattaque d'Itelis signalée fin novembre 2025 : l'une pour l'ensemble de l'incident, l'autre pour le seul périmètre d'AXA, Malakoff Humanis et AG2R. Le 22 décembre 2026, le contenu de la seconde (estimation non confirmée d'environ 2 millions de personnes, comprise dans le total avancé, population et données concernées) a été reporté dans la fiche d'ensemble, qui reste publique et confirmée. Aucune information n'est démentie : c'est un regroupement, pas une correction.)
+- `2026-12-22 (constaté)` — **Itelis** (fiche du 2025-11-25) · Description publique réécrite — texte non reproduit (empreinte 5d80847960fb2b10 → 143dd1159fa327e8)
+- `2026-12-22 (constaté)` — **Fédération Sportive et Gymnique du Travail (FSGT)** (fiche du 2026-01-08) · Nature des données : retiré Données de mineurs
+- `2026-12-22 (constaté)` — **Fédération Française de Roller et Skateboard (FFRS)** (fiche du 2026-01-07) · Volume concerné : 599 797 → (vide)
+- `2026-12-22 (constaté)` — **Fédération Française de Roller et Skateboard (FFRS)** (fiche du 2026-01-07) · Description publique réécrite — texte non reproduit (empreinte d1229befcbe554b0 → e7b34c003ff889cc)
+- `2026-12-22 (constaté)` — **Fédération Française de Roller et Skateboard (FFRS)** (fiche du 2026-01-07) · Nature des données : retiré Données de mineurs
+- `2026-12-22 (constaté)` — **EasyCash** (fiche du 2025-04-22) · Volume concerné : 26 673 → (vide)
+- `2026-12-22 (constaté)` — **EasyCash** (fiche du 2025-04-22) · Description publique réécrite — texte non reproduit (empreinte f9759c3a75ef5d2c → 04441abf8350816b)
+- `2026-12-22 (constaté)` — **EasyCash** (fiche du 2025-04-22) · Nature des données : retiré Adresse email, Adresse postale, Numéro de téléphone
+- `2026-12-22 (constaté)` — **Easy Cash** (fiche du 2026-05-01) · Description publique réécrite — texte non reproduit (empreinte 4aba89410807014a → 6b464c6cb9e90d84)
+- `2026-12-22 (constaté)` — **Adecco France** (fiche du 2025-12-24) · Description publique réécrite — texte non reproduit (empreinte 4030f657c98a95b1 → 7aee14240337e8d5)
+- `2026-12-22 (constaté)` — **Adecco France** (fiche du 2025-12-24) · Nature des données : ajouté Code postal, Documents, Données scolaires, Langue, Pays, Ville, Âge
 - `2026-12-22 (constaté)` — **Union Nationale du Sport Scolaire (UNSS)** (fiche du 2025-06-28) · Volume concerné : 7 795 940 → (vide)
 - `2026-12-22 (constaté)` — **UFOLEP** (fiche du 2025-12-10) · Volume concerné : 350 000 → (vide)
 - `2026-12-22 (constaté)` — **Sport Découverte** (fiche du 2025-02-17) · Volume concerné : 488 023 → (vide)
