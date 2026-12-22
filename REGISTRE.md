@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**896** entrées ajoutées · **17** retirées · **996** corrections individuelles · **15** révisions groupées (1031 fiches)
+**900** entrées ajoutées · **17** retirées · **998** corrections individuelles · **15** révisions groupées (1031 fiches)
 
-Empreinte de tête : `7a1dd16d3f9909d14aca4de627eea2581610e490e2beac3bdc1545e056d5b35f`
+Empreinte de tête : `ca7da5638bad8fbcd716a8aea3d2624950edc0a9bfbe51c0deb0f4c4592003e4`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,12 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-22 (constaté)` — **Star's Music** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte 0b4bd19bb1bdc30a → f7b927a06b66d991)
+- `2026-12-22 (constaté)` — **IKEA** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte 9860e7c5bcda66c8 → df21d85553672121)
+- `2026-12-22` — **Polylang** (fiche du 2026-12-22) · **entrée ajoutée**
+- `2026-12-22` — **La Revue Dessinée et TOPO** (fiche du 2026-12-22) · **entrée ajoutée**
+- `2026-12-22` — **Interhome** (fiche du 2026-12-22) · **entrée ajoutée**
+- `2026-12-22` — **Clarens Automobiles** (fiche du 2026-12-21) · **entrée ajoutée**
 - `2026-12-22 (constaté)` — **Ministère de la Culture** (fiche du 2026-07-05) · Volume concerné : 45 362 → (vide)
 - `2026-12-22 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 6d4ee4d2276f8d95 → 665a7cafaa7c4e52)
 - `2026-12-22` — **Renault Retail Group** (fiche du 2026-12-22) · **entrée ajoutée**
