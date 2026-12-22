@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**901** entrées ajoutées · **18** retirées · **1050** corrections individuelles · **17** révisions groupées (1160 fiches)
+**902** entrées ajoutées · **18** retirées · **1050** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `fde96c0f4b8c117223b5302471acc46ca87389ef21e97b203ee9c7cb10036140`
+Empreinte de tête : `64270802fa2d91e8fab5a21e6769d258dd63c67c2da13fb29eae61b0b0125bdb`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-22` — **ENEMAT** (fiche du 2026-12-22) · **entrée ajoutée**
 - `2026-12-22` — **Chilowé** (fiche du 2026-12-22) · **entrée ajoutée**
 - `2026-12-22 (constaté)` — **Itelis** (fiche du 2025-11-24) · **ENTRÉE RETIRÉE** — motif : Doublon ou regroupement de fiches (Le catalogue portait deux fiches pour la cyberattaque d'Itelis signalée fin novembre 2025 : l'une pour l'ensemble de l'incident, l'autre pour le seul périmètre d'AXA, Malakoff Humanis et AG2R. Le 22 décembre 2026, le contenu de la seconde (estimation non confirmée d'environ 2 millions de personnes, comprise dans le total avancé, population et données concernées) a été reporté dans la fiche d'ensemble, qui reste publique et confirmée. Aucune information n'est démentie : c'est un regroupement, pas une correction.)
 - `2026-12-22 (constaté)` — **Itelis** (fiche du 2025-11-25) · Description publique réécrite — texte non reproduit (empreinte 5d80847960fb2b10 → 143dd1159fa327e8)
