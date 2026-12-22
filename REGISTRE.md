@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**896** entrées ajoutées · **17** retirées · **995** corrections individuelles · **15** révisions groupées (1031 fiches)
+**896** entrées ajoutées · **17** retirées · **996** corrections individuelles · **15** révisions groupées (1031 fiches)
 
-Empreinte de tête : `af4eaa62b35cd5dbcc75cd825cc0857129eb1eb4faa3416e40fc52c2c1713f28`
+Empreinte de tête : `7a1dd16d3f9909d14aca4de627eea2581610e490e2beac3bdc1545e056d5b35f`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-22 (constaté)` — **Ministère de la Culture** (fiche du 2026-07-05) · Volume concerné : 45 362 → (vide)
 - `2026-12-22 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 6d4ee4d2276f8d95 → 665a7cafaa7c4e52)
 - `2026-12-22` — **Renault Retail Group** (fiche du 2026-12-22) · **entrée ajoutée**
 - `2026-12-22` — **60 Millions de consommateurs** (fiche du 2026-12-21) · **entrée ajoutée**
