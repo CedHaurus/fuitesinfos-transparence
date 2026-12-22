@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**900** entrées ajoutées · **17** retirées · **998** corrections individuelles · **17** révisions groupées (1160 fiches)
+**900** entrées ajoutées · **17** retirées · **1039** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `4fb46ff37eef5a2ed809ace424b58f5dd63df262d4f7b19ab33eee6be2498dc1`
+Empreinte de tête : `cc7513e782dd79476ed4f45c99840a0341edf53db29062c4a87c403f1c5d3f99`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,47 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-22 (constaté)` — **Union Nationale du Sport Scolaire (UNSS)** (fiche du 2025-06-28) · Volume concerné : 7 795 940 → (vide)
+- `2026-12-22 (constaté)` — **UFOLEP** (fiche du 2025-12-10) · Volume concerné : 350 000 → (vide)
+- `2026-12-22 (constaté)` — **Sport Découverte** (fiche du 2025-02-17) · Volume concerné : 488 023 → (vide)
+- `2026-12-22 (constaté)` — **Optic 2000** (fiche du 2025-08-08) · Volume concerné : 1 500 000 → (vide)
+- `2026-12-22 (constaté)` — **Optic 2000** (fiche du 2026-05-23) · Description publique réécrite — texte non reproduit (empreinte 61b54169569b6bfc → 177f860486925097)
+- `2026-12-22 (constaté)` — **Optic 2000** (fiche du 2025-08-08) · Nature des données : retiré Données de santé, Historique de commandes
+- `2026-12-22 (constaté)` — **Olympique de Marseille** (fiche du 2026-02-23) · Description publique réécrite — texte non reproduit (empreinte 2f7eaf7be4330d8d → d0d07324a69cfe13)
+- `2026-12-22 (constaté)` — **Mondial Relay** (fiche du 2025-12-26) · Volume concerné : 250 000 → (vide)
+- `2026-12-22 (constaté)` — **Mondial Relay** (fiche du 2026-02-23) · Description publique réécrite — texte non reproduit (empreinte 54ab5130765e0657 → 84ada8cfac173200)
+- `2026-12-22 (constaté)` — **KeepCool** (fiche du 2026-02-20) · Description publique réécrite — texte non reproduit (empreinte 3336308cd0e1a23f → 9825e0b0a50c2600)
+- `2026-12-22 (constaté)` — **Itelis** (fiche du 2025-11-25) · Volume concerné : 5 000 000 → (vide)
+- `2026-12-22 (constaté)` — **Itelis** (fiche du 2025-11-24) · Volume concerné : 2 000 000 → (vide)
+- `2026-12-22 (constaté)` — **Fédération Française d’ULM (FFPLUM)** (fiche du 2026-01-06) · Volume concerné : 78 133 → (vide)
+- `2026-12-22 (constaté)` — **Fédération Française du Sport Automobile (FFSA)** (fiche du 2026-01-15) · Volume concerné : 356 410 → (vide)
+- `2026-12-22 (constaté)` — **Fédération Française du Sport Automobile (FFSA)** (fiche du 2026-01-15) · Nature des données : retiré Données de mineurs
+- `2026-12-22 (constaté)` — **Fédération Française du Sport Automobile** (fiche du 2026-02-24) · Nature des données : retiré Données de mineurs
+- `2026-12-22 (constaté)` — **Fédération Française de la Randonnée Pédestre** (fiche du 2026-02-05) · Description publique réécrite — texte non reproduit (empreinte 0c0a353acf661241 → 109a6e24a74c8d02)
+- `2026-12-22 (constaté)` — **Fédération Française de Twirling Bâton (FFTwirl)** (fiche du 2026-01-06) · Volume concerné : 52 785 → (vide)
+- `2026-12-22 (constaté)` — **Fédération Française de Twirling Bâton (FFTwirl)** (fiche du 2026-01-06) · Nature des données : retiré Données de mineurs
+- `2026-12-22 (constaté)` — **Fédération Française de Tennis (FFT)** (fiche du 2026-01-12) · Description publique réécrite — texte non reproduit (empreinte 7c4446d7d3770cef → 6edbcf2815a54205)
+- `2026-12-22 (constaté)` — **Fédération Française de Spéléologie (FFS)** (fiche du 2025-12-30) · Description publique réécrite — texte non reproduit (empreinte ab24f391a56276bb → d3076305d00d5f64)
+- `2026-12-22 (constaté)` — **Fédération Française de Spéléologie (FFS)** (fiche du 2025-12-30) · Nature des données : retiré Données de mineurs
+- `2026-12-22 (constaté)` — **Fédération Française de Rugby** (fiche du 2026-03-17) · Description publique réécrite — texte non reproduit (empreinte 13d4b8500fa2153d → d77a3d027d0f2331)
+- `2026-12-22 (constaté)` — **Fédération Française de Kick Boxing (FFKMDA)** (fiche du 2025-12-26) · Description publique réécrite — texte non reproduit (empreinte 9bc2ba4b204423ea → cdf4e57eaf40a519)
+- `2026-12-22 (constaté)` — **Fédération Française de Judo** (fiche du 2026-02-12) · Volume concerné : 2 400 000 → (vide)
+- `2026-12-22 (constaté)` — **Fédération Française de Golf (ffgolf)** (fiche du 2026-01-22) · Description publique réécrite — texte non reproduit (empreinte acdcd782fc7443dd → 9dc8136f1c6504a5)
+- `2026-12-22 (constaté)` — **Fédération Française de Football (FFF)** (fiche du 2025-11-26) · Volume concerné : 1 500 000 → (vide)
+- `2026-12-22 (constaté)` — **Fédération Française de Football (FFF)** (fiche du 2025-11-26) · Nature des données : retiré Données de mineurs
+- `2026-12-22 (constaté)` — **Fédération Française de Danse (FFDanse)** (fiche du 2025-11-25) · Volume concerné : 82 000 → (vide)
+- `2026-12-22 (constaté)` — **Fédération Française de Danse (FFDanse)** (fiche du 2025-11-25) · Nature des données : retiré Données de mineurs
+- `2026-12-22 (constaté)` — **Fédération Française de Cyclisme (FFC)** (fiche du 2025-12-10) · Volume concerné : 120 000 → (vide)
+- `2026-12-22 (constaté)` — **Fédération Française de Cyclisme (FFC)** (fiche du 2025-12-10) · Nature des données : retiré Documents, Données de mineurs, Pièce d'identité
+- `2026-12-22 (constaté)` — **Fédération Française de Badminton** (fiche du 2026-02-22) · Volume concerné : 300 000 → (vide)
+- `2026-12-22 (constaté)` — **France Travail** (fiche du 2025-08-12) · Volume concerné : 500 000 → (vide)
+- `2026-12-22 (constaté)` — **Easy Cash** (fiche du 2026-05-01) · Description publique réécrite — texte non reproduit (empreinte f72b414ea0ca264b → 4aba89410807014a)
+- `2026-12-22 (constaté)` — **DCE Conseil** (fiche du 2026-01-05) · Description publique réécrite — texte non reproduit (empreinte 8f1c97d07d814aae → 6df220382ac2eab0)
+- `2026-12-22 (constaté)` — **Cerballiance** (fiche du 2025-03-25) · Volume concerné : 440 000 → (vide)
+- `2026-12-22 (constaté)` — **Cerballiance** (fiche du 2025-03-25) · Nature des données : retiré Données de santé
+- `2026-12-22 (constaté)` — **Auchan Optique** (fiche du 2026-05-22) · Nature des données : retiré Pièce d'identité
+- `2026-12-22 (constaté)` — **Alltricks** (fiche du 2026-04-09) · Volume concerné : 821 166 → (vide)
+- `2026-12-22 (constaté)` — **Adecco France** (fiche du 2025-12-24) · Volume concerné : 800 000 → (vide)
 - `2026-12-22 (constaté)` — **Révision groupée** · champ « Description publique » : 82 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
 - `2026-12-22 (constaté)` — **Révision groupée** · champ « Nature des données » : 47 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
 - `2026-12-22 (constaté)` — **Star's Music** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte 0b4bd19bb1bdc30a → f7b927a06b66d991)
