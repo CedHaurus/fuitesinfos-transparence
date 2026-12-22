@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**894** entrées ajoutées · **17** retirées · **992** corrections individuelles · **15** révisions groupées (1031 fiches)
+**894** entrées ajoutées · **17** retirées · **994** corrections individuelles · **15** révisions groupées (1031 fiches)
 
-Empreinte de tête : `fe90c3685ccf059b98144ba5cbc92ac5202454d00170f16789d74e8d527668d5`
+Empreinte de tête : `3c64659e8ed42d5c16184c3a07cb8427cf678a1c1ffc617e1d7a8fd37a61531d`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-22 (constaté)` — **Be-bunk** (fiche du 2026-03-03) · Description publique réécrite — texte non reproduit (empreinte ab34c5dc2a343d00 → 8f5ea078f0b4a237)
+- `2026-12-22 (constaté)` — **Be-bunk** (fiche du 2026-03-03) · Nature des données : retiré Documents
 - `2026-12-22 (constaté)` — **Texinfine** (fiche du 2026-12-18) · Nature des données : ajouté Données professionnelles
 - `2026-12-22 (constaté)` — **Sumeria** (fiche du 2026-12-20) · Nature des données : ajouté Montant ; retiré Coordonnées bancaires
 - `2026-12-22 (constaté)` — **Serrures & Clefs** (fiche du 2026-12-16) · Nature des données : ajouté Données professionnelles
