@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**894** entrées ajoutées · **17** retirées · **983** corrections individuelles · **14** révisions groupées (1007 fiches)
+**894** entrées ajoutées · **17** retirées · **986** corrections individuelles · **14** révisions groupées (1007 fiches)
 
-Empreinte de tête : `dfc5365e4d702b17caccccb460d7b4cdcf4d082af62085024b328deda55c1bac`
+Empreinte de tête : `1769f92a2dd0a1c6388dbccf9d22e5d590eebb9524acd7e00b537ae452fb4561`
 
 > **17 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 10 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-22` — **CominGaïa** (fiche du 2026-11-28) · Statut : Revendiquée → Confirmée
+- `2026-12-22` — **CominGaïa** (fiche du 2026-11-28) · Description publique réécrite — texte non reproduit (empreinte 05199deb30857baa → 1d3af0a1342d0434)
+- `2026-12-22` — **CominGaïa** (fiche du 2026-11-28) · Nature des données : ajouté Carte de paiement, Civilité, Date de naissance, Historique de commandes, Mot de passe (haché), Rôle ou droits d'accès, SIRET
 - `2026-12-21` — **Star's Music** (fiche du 2026-12-21) · **entrée ajoutée**
 - `2026-12-21` — **Ordre de la Rose-Croix A.M.O.R.C.** (fiche du 2026-12-21) · **entrée ajoutée**
 - `2026-12-21` — **Le Point** (fiche du 2026-12-21) · **entrée ajoutée**
