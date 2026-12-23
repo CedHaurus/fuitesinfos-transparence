@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**903** entrées ajoutées · **18** retirées · **1053** corrections individuelles · **17** révisions groupées (1160 fiches)
+**907** entrées ajoutées · **18** retirées · **1056** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `899a0185030bd9d55543becefe8ac15ae22250b9432a2de1005347050c0dfaff`
+Empreinte de tête : `4e0e9a94a8dc7ac6c4d6315d59ee218bea9879e19284b841d9ad23b02acb9ee3`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,13 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-23 (constaté)` — **IKEA** (fiche du 2026-12-18) · Volume concerné : (vide) → 1 658 000
+- `2026-12-23 (constaté)` — **IKEA** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte df21d85553672121 → 9e2c839f46f6c04b)
+- `2026-12-23 (constaté)` — **IKEA** (fiche du 2026-12-18) · Nature des données : ajouté Identifiant de connexion, Prénom
+- `2026-12-23` — **Socialter** (fiche du 2026-12-22) · **entrée ajoutée**
+- `2026-12-23` — **Screwfix** (fiche du 2026-12-22) · **entrée ajoutée**
+- `2026-12-23` — **OPH d'Aubervilliers** (fiche du 2026-12-21) · **entrée ajoutée**
+- `2026-12-23` — **Ciel & Espace** (fiche du 2026-12-22) · **entrée ajoutée**
 - `2026-12-23 (constaté)` — **CCIJP** (fiche du 2026-12-21) · Statut : Revendiquée → Confirmée
 - `2026-12-23 (constaté)` — **CCIJP** (fiche du 2026-12-21) · Volume concerné : (vide) → 156 839
 - `2026-12-23 (constaté)` — **CCIJP** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte 62bbe97900ecee5f → 8eecc44d8372b1f0)
