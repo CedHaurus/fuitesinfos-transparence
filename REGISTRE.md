@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**912** entrées ajoutées · **18** retirées · **1057** corrections individuelles · **17** révisions groupées (1160 fiches)
+**921** entrées ajoutées · **18** retirées · **1059** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `395081da5c091753ca084440e4f80c213de1b92812cb640333c76c2e2687e0f3`
+Empreinte de tête : `3794397c2bea043c32af8ecfe83f4dddcbc46da029585498b82c11ee9f70ff99`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,17 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-23 (constaté)` — **MonClub** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 4e219151cdea4708 → 2247f17e090252be)
+- `2026-12-23 (constaté)` — **CCIJP** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte 8eecc44d8372b1f0 → ad7fa9cc85af4d4e)
+- `2026-12-23` — **Ville de Versailles** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-23` — **Speedo** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-23` — **Reporterre** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-23` — **Ohlala Sellerie** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-23` — **Isoskèle** (fiche du 2026-12-22) · **entrée ajoutée**
+- `2026-12-23` — **Extenso Partner** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-23` — **Emma** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-23` — **Département de la Seine-Saint-Denis** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-23` — **Crosscall** (fiche du 2026-12-23) · **entrée ajoutée**
 - `2026-12-23 (constaté)` — **Le Point** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte c92c8e0ba9fbb6de → 7f3b05ef07d07bd9)
 - `2026-12-23` — **Opper** (fiche du 2026-12-22) · **entrée ajoutée**
 - `2026-12-23` — **Ma Garantie Auto** (fiche du 2026-12-23) · **entrée ajoutée**
