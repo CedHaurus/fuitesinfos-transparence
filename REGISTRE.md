@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**907** entrées ajoutées · **18** retirées · **1056** corrections individuelles · **17** révisions groupées (1160 fiches)
+**908** entrées ajoutées · **18** retirées · **1056** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `4e0e9a94a8dc7ac6c4d6315d59ee218bea9879e19284b841d9ad23b02acb9ee3`
+Empreinte de tête : `d9d330cc228dad67f003cb607aac70ee4c9af3dabf0bb5e5487807bc59746e25`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-23` — **MyVariations** (fiche du 2026-12-23) · **entrée ajoutée**
 - `2026-12-23 (constaté)` — **IKEA** (fiche du 2026-12-18) · Volume concerné : (vide) → 1 658 000
 - `2026-12-23 (constaté)` — **IKEA** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte df21d85553672121 → 9e2c839f46f6c04b)
 - `2026-12-23 (constaté)` — **IKEA** (fiche du 2026-12-18) · Nature des données : ajouté Identifiant de connexion, Prénom
