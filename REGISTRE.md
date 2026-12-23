@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**912** entrées ajoutées · **18** retirées · **1056** corrections individuelles · **17** révisions groupées (1160 fiches)
+**912** entrées ajoutées · **18** retirées · **1057** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `77db6a7a71b89d2636447c1ed1a8ef20bd31fba79757d6b33d87611d6c3893bb`
+Empreinte de tête : `395081da5c091753ca084440e4f80c213de1b92812cb640333c76c2e2687e0f3`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-23 (constaté)` — **Le Point** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte c92c8e0ba9fbb6de → 7f3b05ef07d07bd9)
 - `2026-12-23` — **Opper** (fiche du 2026-12-22) · **entrée ajoutée**
 - `2026-12-23` — **Ma Garantie Auto** (fiche du 2026-12-23) · **entrée ajoutée**
 - `2026-12-23` — **Linvosges** (fiche du 2026-12-23) · **entrée ajoutée**
