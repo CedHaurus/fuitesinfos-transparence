@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**925** entrées ajoutées · **18** retirées · **1059** corrections individuelles · **17** révisions groupées (1160 fiches)
+**929** entrées ajoutées · **18** retirées · **1060** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `1d32946d60b1cdd5cb02e0696807951996831abe6cd9c939645e4f74b4ab3429`
+Empreinte de tête : `77696c3feadae2dd50fd13811cd6d23dd31ad4a3e3e0887664420a54f8ec3c86`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,11 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-24 (constaté)` — **Basware** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte 3b7a78cd521cccf6 → bcb2b7ce112c1daf)
+- `2026-12-24` — **Lambin** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-24` — **Heymondo** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-24` — **H.I.S. International Tours France** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-24` — **Ankama Shop** (fiche du 2026-12-24) · **entrée ajoutée**
 - `2026-12-24` — **SKEMA Business School** (fiche du 2026-12-23) · **entrée ajoutée**
 - `2026-12-24` — **MGEN** (fiche du 2026-12-23) · **entrée ajoutée**
 - `2026-12-24` — **Eudonet** (fiche du 2026-12-23) · **entrée ajoutée**
