@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**941** entrées ajoutées · **18** retirées · **1062** corrections individuelles · **17** révisions groupées (1160 fiches)
+**945** entrées ajoutées · **18** retirées · **1063** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `9b34c128fb38dffa4805835eb090978a245a9f06a12e1111c656060a1fd17a2f`
+Empreinte de tête : `3a5184a223d58eab8d9bb51ba25fd00ca1ead9dcf4a3784d1ea0a6d610c8502a`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,11 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-24 (constaté)` — **MaQuestionMedicale** (fiche du 2026-10-13) · Description publique réécrite — texte non reproduit (empreinte 30570115db42b0b5 → fcc5bd65ca76b519)
+- `2026-12-24` — **Groupe Isautier** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-24` — **Emobility Shop** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-24` — **Conservatoire national supérieur de musique et de danse de Lyon** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-24` — **Cegid** (fiche du 2026-12-22) · **entrée ajoutée**
 - `2026-12-24 (constaté)` — **Oxatis** (fiche du 2026-12-07) · Description publique réécrite — texte non reproduit (empreinte 1427d067daed3bbc → 379568faca86ea4f)
 - `2026-12-24` — **NetWalkerStore** (fiche du 2026-12-23) · **entrée ajoutée**
 - `2026-12-24` — **MATY** (fiche du 2026-12-24) · **entrée ajoutée**
