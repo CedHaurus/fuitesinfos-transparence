@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**945** entrées ajoutées · **18** retirées · **1063** corrections individuelles · **17** révisions groupées (1160 fiches)
+**945** entrées ajoutées · **18** retirées · **1065** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `3a5184a223d58eab8d9bb51ba25fd00ca1ead9dcf4a3784d1ea0a6d610c8502a`
+Empreinte de tête : `f473dcc5943051a3aea61403da0ee4c97044213ae65359fc2609bfb6675c240a`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-24 (constaté)` — **Spendesk** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 6a222a1a2b20c13b → 3ae765a7b2b9a1c4)
+- `2026-12-24 (constaté)` — **Spendesk** (fiche du 2026-12-24) · Nature des données : retiré Historique de transactions
 - `2026-12-24 (constaté)` — **MaQuestionMedicale** (fiche du 2026-10-13) · Description publique réécrite — texte non reproduit (empreinte 30570115db42b0b5 → fcc5bd65ca76b519)
 - `2026-12-24` — **Groupe Isautier** (fiche du 2026-12-23) · **entrée ajoutée**
 - `2026-12-24` — **Emobility Shop** (fiche du 2026-12-23) · **entrée ajoutée**
