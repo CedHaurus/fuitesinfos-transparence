@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**929** entrées ajoutées · **18** retirées · **1061** corrections individuelles · **17** révisions groupées (1160 fiches)
+**936** entrées ajoutées · **18** retirées · **1061** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `85ee876606cb860622ccc43ae33657fed188377d417c01ad931279c123ac7da0`
+Empreinte de tête : `a37baf47f54b15598a788d43daacad846a4020b4afc36fe5eb386cf0fd050f7a`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,13 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-24` — **Spendesk** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-24` — **Majestic Shop** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-24` — **Kaliti** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-24` — **HelloFresh** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-24` — **Experience CRM** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-24` — **Espace Phone** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-24` — **Amendes.gouv.fr** (fiche du 2026-12-24) · **entrée ajoutée**
 - `2026-12-24 (constaté)` — **IKEA** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte 9e2c839f46f6c04b → 2be3ee885ed1ddd4)
 - `2026-12-24 (constaté)` — **Basware** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte 3b7a78cd521cccf6 → bcb2b7ce112c1daf)
 - `2026-12-24` — **Lambin** (fiche du 2026-12-24) · **entrée ajoutée**
