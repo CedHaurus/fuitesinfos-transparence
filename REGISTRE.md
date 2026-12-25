@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**950** entrées ajoutées · **18** retirées · **1072** corrections individuelles · **17** révisions groupées (1160 fiches)
+**950** entrées ajoutées · **18** retirées · **1074** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `a58d897c2ba3dd27456dedf1df38d7eeb377afeccb4e3b3c9855f1d3ae6c6cc0`
+Empreinte de tête : `b42b0e90eb4cf27339f37bb7067440ca16fa4cdca3c37397e5508b4ab65b1962`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-25 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 4d80d34dd62cc288 → 5e0fd00a1bda6249)
+- `2026-12-25 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Nature des données : ajouté Nom complet
 - `2026-12-25 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte 3626e449b5d4032d → 52814a588807dc7a)
 - `2026-12-25 (constaté)` — **Isoskèle** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte fbbe20ac335e6ebc → 0e6750bec3ac0850)
 - `2026-12-25 (constaté)` — **Isoskèle** (fiche du 2026-12-22) · Nature des données : ajouté Date de naissance, Identifiant interne
