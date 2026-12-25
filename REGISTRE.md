@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**947** entrées ajoutées · **18** retirées · **1067** corrections individuelles · **17** révisions groupées (1160 fiches)
+**950** entrées ajoutées · **18** retirées · **1072** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `a0dad88387f4b67f2638545eb84efb28c1ddde09d106e492567f0891597629e9`
+Empreinte de tête : `a58d897c2ba3dd27456dedf1df38d7eeb377afeccb4e3b3c9855f1d3ae6c6cc0`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,14 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-25 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte 3626e449b5d4032d → 52814a588807dc7a)
+- `2026-12-25 (constaté)` — **Isoskèle** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte fbbe20ac335e6ebc → 0e6750bec3ac0850)
+- `2026-12-25 (constaté)` — **Isoskèle** (fiche du 2026-12-22) · Nature des données : ajouté Date de naissance, Identifiant interne
+- `2026-12-25 (constaté)` — **Basware** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte bcb2b7ce112c1daf → b8d288e10d244b5e)
+- `2026-12-25 (constaté)` — **Basware** (fiche du 2026-12-22) · Nature des données : ajouté Coordonnées bancaires, Historique de commandes
+- `2026-12-25` — **My Little Box** (fiche du 2026-12-25) · **entrée ajoutée**
+- `2026-12-25` — **FlexiSpot** (fiche du 2026-12-25) · **entrée ajoutée**
+- `2026-12-25` — **Aéroports de la Côte d'Azur** (fiche du 2026-12-24) · **entrée ajoutée**
 - `2026-12-25` — **Ville de Lyon** (fiche du 2026-12-24) · **entrée ajoutée**
 - `2026-12-25` — **DiviaMobilités** (fiche du 2026-12-25) · **entrée ajoutée**
 - `2026-12-25` — **Almerys** (fiche du 2026-05-22) · Description publique réécrite — texte non reproduit (empreinte 5c6443bc25d9f7c3 → df83ec472ee73111)
