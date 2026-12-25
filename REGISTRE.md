@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**951** entrées ajoutées · **18** retirées · **1076** corrections individuelles · **17** révisions groupées (1160 fiches)
+**951** entrées ajoutées · **18** retirées · **1082** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `64a5bab15284c0bad24d8a82f372335bec1025989755a6e3d6bc33fb0cb8ccf7`
+Empreinte de tête : `a2860d0823bd4d70c41f869dc333da5fe5f21f4271dc1ec4387b8f0f47d8a5c7`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,12 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-25 (constaté)` — **Subtil Diamant** (fiche du 2026-11-22) · Volume concerné : (vide) → 85 100
+- `2026-12-25 (constaté)` — **Subtil Diamant** (fiche du 2026-11-22) · Description publique réécrite — texte non reproduit (empreinte 7c84110b8695572f → c8bdb950d8c26341)
+- `2026-12-25 (constaté)` — **Robot Advance** (fiche du 2026-11-21) · Volume concerné : (vide) → 117 800
+- `2026-12-25 (constaté)` — **Robot Advance** (fiche du 2026-11-21) · Description publique réécrite — texte non reproduit (empreinte 39191670b746b09c → 40f4491f7fe35808)
+- `2026-12-25 (constaté)` — **Bijouterie Salam** (fiche du 2026-12-19) · Volume concerné : (vide) → 19 700
+- `2026-12-25 (constaté)` — **Bijouterie Salam** (fiche du 2026-12-19) · Description publique réécrite — texte non reproduit (empreinte f00d564b1c0b0537 → fac8498da2907b70)
 - `2026-12-25 (constaté)` — **Arobases** (fiche du 2026-11-17) · Volume concerné : (vide) → 447 000
 - `2026-12-25 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 816f75cfdec2661c → f49c544ed9447b23)
 - `2026-12-25` — **GR Pneus** (fiche du 2026-12-25) · **entrée ajoutée**
