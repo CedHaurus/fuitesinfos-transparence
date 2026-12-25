@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**945** entrées ajoutées · **18** retirées · **1067** corrections individuelles · **17** révisions groupées (1160 fiches)
+**947** entrées ajoutées · **18** retirées · **1067** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `948d63751f42026ae4a9639144a3266f359e8fe08526af28df9184c5211dbf39`
+Empreinte de tête : `a0dad88387f4b67f2638545eb84efb28c1ddde09d106e492567f0891597629e9`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-25` — **Ville de Lyon** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-25` — **DiviaMobilités** (fiche du 2026-12-25) · **entrée ajoutée**
 - `2026-12-25` — **Almerys** (fiche du 2026-05-22) · Description publique réécrite — texte non reproduit (empreinte 5c6443bc25d9f7c3 → df83ec472ee73111)
 - `2026-12-25` — **Almerys** (fiche du 2026-05-22) · Nature des données : ajouté Données de mineurs ; retiré Champs libres, Documents, Données de santé, Identifiant interne
 - `2026-12-24 (constaté)` — **Spendesk** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 6a222a1a2b20c13b → 3ae765a7b2b9a1c4)
