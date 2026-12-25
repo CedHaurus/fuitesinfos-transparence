@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**950** entrées ajoutées · **18** retirées · **1074** corrections individuelles · **17** révisions groupées (1160 fiches)
+**951** entrées ajoutées · **18** retirées · **1076** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `b42b0e90eb4cf27339f37bb7067440ca16fa4cdca3c37397e5508b4ab65b1962`
+Empreinte de tête : `64a5bab15284c0bad24d8a82f372335bec1025989755a6e3d6bc33fb0cb8ccf7`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-25 (constaté)` — **Arobases** (fiche du 2026-11-17) · Volume concerné : (vide) → 447 000
+- `2026-12-25 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 816f75cfdec2661c → f49c544ed9447b23)
+- `2026-12-25` — **GR Pneus** (fiche du 2026-12-25) · **entrée ajoutée**
 - `2026-12-25 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 4d80d34dd62cc288 → 5e0fd00a1bda6249)
 - `2026-12-25 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Nature des données : ajouté Nom complet
 - `2026-12-25 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte 3626e449b5d4032d → 52814a588807dc7a)
