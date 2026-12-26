@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**958** entrées ajoutées · **18** retirées · **1109** corrections individuelles · **18** révisions groupées (1248 fiches)
+**958** entrées ajoutées · **18** retirées · **1118** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `be10485fc39424c649e5291252bf493341be85feb49cdfd85b251c6d58b7dd68`
+Empreinte de tête : `a1522343556d5d86b3e642576055a047f57180340c12a2b466a858980dbf7dcf`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,15 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-26 (constaté)` — **Thermomix Recipe World Forum** (fiche du 2025-01-30) · Description publique réécrite — texte non reproduit (empreinte 56728a06645a8da2 → 6baad8e1b2e0661c)
+- `2026-12-26 (constaté)` — **Thermomix Recipe World Forum** (fiche du 2025-01-30) · Nature des données : ajouté Date de naissance
+- `2026-12-26 (constaté)` — **Synbird** (fiche du 2025-11-18) · Volume concerné : 65 000 → (vide)
+- `2026-12-26 (constaté)` — **SDIS 30** (fiche du 2026-08-29) · Description publique réécrite — texte non reproduit (empreinte 8d10ff5946ee07d7 → e84521aebef2ec50)
+- `2026-12-26 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Description publique réécrite — texte non reproduit (empreinte b4d8db644ec3e97b → e79c022e6d0f53b4)
+- `2026-12-26 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Nature des données : retiré Adresse postale, Nom complet
+- `2026-12-26 (constaté)` — **Mutuelle des motards** (fiche du 2025-02-13) · Description publique réécrite — texte non reproduit (empreinte 419603428c04baad → fab8d88518ad956e)
+- `2026-12-26 (constaté)` — **Mutuelle des motards** (fiche du 2025-02-13) · Nature des données : retiré Adresse postale
+- `2026-12-26 (constaté)` — **MaSalleDeSport** (fiche du 2026-02-22) · Description publique réécrite — texte non reproduit (empreinte 803bb6cc2fab7534 → 136ff76541e7ce43)
 - `2026-12-26 (constaté)` — **ManoMano** (fiche du 2026-01-30) · Volume concerné : 37 800 000 → 38 000 000
 - `2026-12-26 (constaté)` — **Groupe GCA** (fiche du 2026-05-04) · Volume concerné : 67 000 → (vide)
 - `2026-12-26 (constaté)` — **EDF** (fiche du 2025-02-28) · Volume concerné : 5 000 → (vide)
