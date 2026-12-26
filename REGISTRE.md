@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**958** entrées ajoutées · **18** retirées · **1125** corrections individuelles · **18** révisions groupées (1248 fiches)
+**958** entrées ajoutées · **18** retirées · **1127** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `6a11db12bcaed5e73d6cb7e901ee5b7d26daceae02e54d979ca3ebcca7bdb6a3`
+Empreinte de tête : `831ece3a33b21b5755b8b69105a6aecfa4f54bdcc01a57c804d612949a7a6921`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-26 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Volume concerné : 12 000 000 → (vide)
+- `2026-12-26 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Description publique réécrite — texte non reproduit (empreinte e79c022e6d0f53b4 → f247d38ed08186a1)
 - `2026-12-26 (constaté)` — **Mairie de Saint-Aubin-d’Aubigné** (fiche du 2025-11-24) · Volume concerné : 3 200 → (vide)
 - `2026-12-26 (constaté)` — **Mairie de Chatou** (fiche du 2025-11-24) · Volume concerné : 8 500 → (vide)
 - `2026-12-26 (constaté)` — **Catwatchful** (fiche du 2025-06-09) · Description publique réécrite — texte non reproduit (empreinte 69d3e50808add390 → 0ee03112b55da8bf)
