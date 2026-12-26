@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**958** entrées ajoutées · **18** retirées · **1084** corrections individuelles · **17** révisions groupées (1160 fiches)
+**958** entrées ajoutées · **18** retirées · **1088** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `a0694c8054ac11d0a31a40bd09808eb6bc443b454a36e483abddfdb4440f3aeb`
+Empreinte de tête : `ebc7bd77ccabf133231f594e3672a4d14273f4b979aa00a76023c9d34a024d3e`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,10 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-26 (constaté)` — **e-Benefits Prévoyance** (fiche du 2026-07-12) · Description publique réécrite — texte non reproduit (empreinte ce6b7c81046999c3 → 5d157eb3eaf7d55c)
+- `2026-12-26 (constaté)` — **Fédération Française d’Athlétisme** (fiche du 2026-02-23) · Volume concerné : 4 585 013 → (vide)
+- `2026-12-26 (constaté)` — **Fédération Française d’Athlétisme** (fiche du 2026-02-14) · Description publique réécrite — texte non reproduit (empreinte 395abc1c91423418 → 680d0adc7a474175)
+- `2026-12-26 (constaté)` — **Fédération Française d’Athlétisme** (fiche du 2026-02-23) · Description publique réécrite — texte non reproduit (empreinte ae40337e698891a4 → 6aa48b2341c72770)
 - `2026-12-26` — **Documentissime** (fiche du 2026-12-26) · **entrée ajoutée**
 - `2026-12-26 (constaté)` — **Opper** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte 059d0fbb427d0375 → 71b3e54759c1906d)
 - `2026-12-26` — **Ville de La Ciotat** (fiche du 2026-12-25) · **entrée ajoutée**
