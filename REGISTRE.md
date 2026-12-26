@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**958** entrées ajoutées · **18** retirées · **1088** corrections individuelles · **17** révisions groupées (1160 fiches)
+**958** entrées ajoutées · **18** retirées · **1104** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `ebc7bd77ccabf133231f594e3672a4d14273f4b979aa00a76023c9d34a024d3e`
+Empreinte de tête : `cec9fb9fa3b5ca3414aa8bf6c8614efe4c395c79e8c27a10a4b5415e9be103cb`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,22 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-26 (constaté)` — **e-Benefits Prévoyance** (fiche du 2026-07-12) · Description publique réécrite — texte non reproduit (empreinte 5d157eb3eaf7d55c → 10575c189187aaaa)
+- `2026-12-26 (constaté)` — **VeryChic** (fiche du 2026-01-29) · Volume concerné : 900 000 → (vide)
+- `2026-12-26 (constaté)` — **Université de Lille** (fiche du 2025-12-29) · Volume concerné : 7 244 → (vide)
+- `2026-12-26 (constaté)` — **Substack** (fiche du 2026-02-03) · Volume concerné : 697 313 → (vide)
+- `2026-12-26 (constaté)` — **Service Départemental d’Incendie et de Secours de la Vienne (SDIS 86)** (fiche du 2025-02-19) · Volume concerné : 22 233 → (vide)
+- `2026-12-26 (constaté)` — **Oui Heberg** (fiche du 2025-11-10) · Volume concerné : 4 400 → (vide)
+- `2026-12-26 (constaté)` — **Oracle Cloud** (fiche du 2025-03-27) · Volume concerné : 6 000 000 → (vide)
+- `2026-12-26 (constaté)` — **Office français de l'immigration et de l'intégration (OFII)** (fiche du 2026-01-01) · Volume concerné : 2 100 000 → (vide)
+- `2026-12-26 (constaté)` — **Maxance** (fiche du 2026-02-09) · Volume concerné : 348 346 → (vide)
+- `2026-12-26 (constaté)` — **La Licra** (fiche du 2025-12-19) · Volume concerné : 194 → (vide)
+- `2026-12-26 (constaté)` — **Groupe Atalian** (fiche du 2026-02-09) · Volume concerné : 4 198 129 → (vide)
+- `2026-12-26 (constaté)` — **Fédération Française de Squash (FFSquash)** (fiche du 2026-01-07) · Volume concerné : 162 263 → (vide)
+- `2026-12-26 (constaté)` — **France Ventilation** (fiche du 2025-12-12) · Volume concerné : 8 500 → (vide)
+- `2026-12-26 (constaté)` — **France Travail** (fiche du 2025-10-29) · Volume concerné : 31 000 → (vide)
+- `2026-12-26 (constaté)` — **CLYO Systems** (fiche du 2025-12-30) · Volume concerné : 147 820 → (vide)
+- `2026-12-26 (constaté)` — **AFPPCD-IDF** (fiche du 2026-01-02) · Volume concerné : 24 000 → (vide)
 - `2026-12-26 (constaté)` — **e-Benefits Prévoyance** (fiche du 2026-07-12) · Description publique réécrite — texte non reproduit (empreinte ce6b7c81046999c3 → 5d157eb3eaf7d55c)
 - `2026-12-26 (constaté)` — **Fédération Française d’Athlétisme** (fiche du 2026-02-23) · Volume concerné : 4 585 013 → (vide)
 - `2026-12-26 (constaté)` — **Fédération Française d’Athlétisme** (fiche du 2026-02-14) · Description publique réécrite — texte non reproduit (empreinte 395abc1c91423418 → 680d0adc7a474175)
