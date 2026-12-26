@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**958** entrées ajoutées · **18** retirées · **1104** corrections individuelles · **17** révisions groupées (1160 fiches)
+**958** entrées ajoutées · **18** retirées · **1105** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `cec9fb9fa3b5ca3414aa8bf6c8614efe4c395c79e8c27a10a4b5415e9be103cb`
+Empreinte de tête : `d615f094c475eae13c1d5312881d6d0f42daf792f6f084e418c16bf1cadeea43`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-26 (constaté)` — **A-JUST** (fiche du 2026-12-20) · Description publique réécrite — texte non reproduit (empreinte df38da4c34aedbb8 → eeef97eaeed437b9)
 - `2026-12-26 (constaté)` — **e-Benefits Prévoyance** (fiche du 2026-07-12) · Description publique réécrite — texte non reproduit (empreinte 5d157eb3eaf7d55c → 10575c189187aaaa)
 - `2026-12-26 (constaté)` — **VeryChic** (fiche du 2026-01-29) · Volume concerné : 900 000 → (vide)
 - `2026-12-26 (constaté)` — **Université de Lille** (fiche du 2025-12-29) · Volume concerné : 7 244 → (vide)
