@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**951** entrées ajoutées · **18** retirées · **1083** corrections individuelles · **17** révisions groupées (1160 fiches)
+**957** entrées ajoutées · **18** retirées · **1084** corrections individuelles · **17** révisions groupées (1160 fiches)
 
-Empreinte de tête : `3c768c68ad3e50710b409049e709723a2c0816ff2e9d6d46d0bff527202e815d`
+Empreinte de tête : `81365d9087bf1262f8746af7e1e56e3971768f830ba7ea02f547e0a57d448747`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,13 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-26 (constaté)` — **Opper** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte 059d0fbb427d0375 → 71b3e54759c1906d)
+- `2026-12-26` — **Ville de La Ciotat** (fiche du 2026-12-25) · **entrée ajoutée**
+- `2026-12-26` — **Ville de Gravelines** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-26` — **Søstrene Grene** (fiche du 2026-12-25) · **entrée ajoutée**
+- `2026-12-26` — **Louvre Hotels Group** (fiche du 2026-12-26) · **entrée ajoutée**
+- `2026-12-26` — **L'Essor de la Gendarmerie** (fiche du 2026-12-25) · **entrée ajoutée**
+- `2026-12-26` — **Dayuse** (fiche du 2026-12-26) · **entrée ajoutée**
 - `2026-12-26` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte f49c544ed9447b23 → 067534f3d7ad458e)
 - `2026-12-25 (constaté)` — **Subtil Diamant** (fiche du 2026-11-22) · Volume concerné : (vide) → 85 100
 - `2026-12-25 (constaté)` — **Subtil Diamant** (fiche du 2026-11-22) · Description publique réécrite — texte non reproduit (empreinte 7c84110b8695572f → c8bdb950d8c26341)
