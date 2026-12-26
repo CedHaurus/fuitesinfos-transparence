@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**958** entrées ajoutées · **18** retirées · **1118** corrections individuelles · **18** révisions groupées (1248 fiches)
+**958** entrées ajoutées · **18** retirées · **1125** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `a1522343556d5d86b3e642576055a047f57180340c12a2b466a858980dbf7dcf`
+Empreinte de tête : `6a11db12bcaed5e73d6cb7e901ee5b7d26daceae02e54d979ca3ebcca7bdb6a3`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,13 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-26 (constaté)` — **Mairie de Saint-Aubin-d’Aubigné** (fiche du 2025-11-24) · Volume concerné : 3 200 → (vide)
+- `2026-12-26 (constaté)` — **Mairie de Chatou** (fiche du 2025-11-24) · Volume concerné : 8 500 → (vide)
+- `2026-12-26 (constaté)` — **Catwatchful** (fiche du 2025-06-09) · Description publique réécrite — texte non reproduit (empreinte 69d3e50808add390 → 0ee03112b55da8bf)
+- `2026-12-26 (constaté)` — **Catwatchful** (fiche du 2025-06-09) · Nature des données : retiré Adresse postale
+- `2026-12-26 (constaté)` — **ALIEN TXTBASE Stealer Logs** (fiche du 2025-02-15) · Volume concerné : 284 132 969 → (vide)
+- `2026-12-26 (constaté)` — **ALIEN TXTBASE Stealer Logs** (fiche du 2025-02-15) · Description publique réécrite — texte non reproduit (empreinte 3beba337f0a331e0 → 458771fac91d75fa)
+- `2026-12-26 (constaté)` — **ALIEN TXTBASE Stealer Logs** (fiche du 2025-02-15) · Nature des données : retiré Adresse postale
 - `2026-12-26 (constaté)` — **Thermomix Recipe World Forum** (fiche du 2025-01-30) · Description publique réécrite — texte non reproduit (empreinte 56728a06645a8da2 → 6baad8e1b2e0661c)
 - `2026-12-26 (constaté)` — **Thermomix Recipe World Forum** (fiche du 2025-01-30) · Nature des données : ajouté Date de naissance
 - `2026-12-26 (constaté)` — **Synbird** (fiche du 2025-11-18) · Volume concerné : 65 000 → (vide)
