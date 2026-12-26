@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**958** entrées ajoutées · **18** retirées · **1127** corrections individuelles · **18** révisions groupées (1248 fiches)
+**958** entrées ajoutées · **18** retirées · **1141** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `831ece3a33b21b5755b8b69105a6aecfa4f54bdcc01a57c804d612949a7a6921`
+Empreinte de tête : `f62eb25d7df4b5114ecbf40d9b21bd66232c012472db1e63f74b783360db1b33`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,20 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-26 (constaté)` — **Poltronesofà** (fiche du 2025-10-27) · Volume concerné : 450 000 → (vide)
+- `2026-12-26 (constaté)` — **Poltronesofà** (fiche du 2025-10-27) · Description publique réécrite — texte non reproduit (empreinte d349468f61feaa7d → 9c27901fa79b3686)
+- `2026-12-26 (constaté)` — **Ministère de l'Économie et des Finances** (fiche du 2026-02-18) · Description publique réécrite — texte non reproduit (empreinte 910ea64ce0c3f9ce → 1d86eac9d43092c2)
+- `2026-12-26 (constaté)` — **Ministère de l'Économie et des Finances** (fiche du 2026-02-18) · Nature des données : retiré Identifiant fiscal
+- `2026-12-26 (constaté)` — **MYM** (fiche du 2025-11-07) · Volume concerné : 5 000 000 → (vide)
+- `2026-12-26 (constaté)` — **MYM** (fiche du 2025-11-07) · Description publique réécrite — texte non reproduit (empreinte 82b4b5d608a422e2 → 76bf67dd2c37e845)
+- `2026-12-26 (constaté)` — **Laforêt** (fiche du 2025-03-13) · Volume concerné : 20 000 → (vide)
+- `2026-12-26 (constaté)` — **Laforêt** (fiche du 2025-03-13) · Description publique réécrite — texte non reproduit (empreinte 76ea86bd04cd46eb → 0f7237f6407f1da4)
+- `2026-12-26 (constaté)` — **Institut Polytechnique de Paris** (fiche du 2025-12-31) · Description publique réécrite — texte non reproduit (empreinte cce2808834bbb70e → f29135faa476428d)
+- `2026-12-26 (constaté)` — **Batterie de Portable** (fiche du 2025-12-28) · Volume concerné : 120 000 → (vide)
+- `2026-12-26 (constaté)` — **Batterie de Portable** (fiche du 2025-12-28) · Description publique réécrite — texte non reproduit (empreinte b210ed2539ac079f → 9b53a38731f39b9f)
+- `2026-12-26 (constaté)` — **Batterie de Portable** (fiche du 2025-12-28) · Nature des données : ajouté Adresse email
+- `2026-12-26 (constaté)` — **5àSec** (fiche du 2025-07-16) · Volume concerné : 1 200 000 → (vide)
+- `2026-12-26 (constaté)` — **5àSec** (fiche du 2025-07-16) · Description publique réécrite — texte non reproduit (empreinte 3bc900ef63371c77 → 859c6268499a7d1e)
 - `2026-12-26 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Volume concerné : 12 000 000 → (vide)
 - `2026-12-26 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Description publique réécrite — texte non reproduit (empreinte e79c022e6d0f53b4 → f247d38ed08186a1)
 - `2026-12-26 (constaté)` — **Mairie de Saint-Aubin-d’Aubigné** (fiche du 2025-11-24) · Volume concerné : 3 200 → (vide)
