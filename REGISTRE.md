@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**958** entrées ajoutées · **18** retirées · **1105** corrections individuelles · **17** révisions groupées (1160 fiches)
+**958** entrées ajoutées · **18** retirées · **1109** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `d615f094c475eae13c1d5312881d6d0f42daf792f6f084e418c16bf1cadeea43`
+Empreinte de tête : `be10485fc39424c649e5291252bf493341be85feb49cdfd85b251c6d58b7dd68`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,11 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-26 (constaté)` — **ManoMano** (fiche du 2026-01-30) · Volume concerné : 37 800 000 → 38 000 000
+- `2026-12-26 (constaté)` — **Groupe GCA** (fiche du 2026-05-04) · Volume concerné : 67 000 → (vide)
+- `2026-12-26 (constaté)` — **EDF** (fiche du 2025-02-28) · Volume concerné : 5 000 → (vide)
+- `2026-12-26 (constaté)` — **123casting** (fiche du 2025-12-22) · Volume concerné : 240 000 → (vide)
+- `2026-12-26 (constaté)` — **Révision groupée** · champ « Description publique » : 88 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
 - `2026-12-26 (constaté)` — **A-JUST** (fiche du 2026-12-20) · Description publique réécrite — texte non reproduit (empreinte df38da4c34aedbb8 → eeef97eaeed437b9)
 - `2026-12-26 (constaté)` — **e-Benefits Prévoyance** (fiche du 2026-07-12) · Description publique réécrite — texte non reproduit (empreinte 5d157eb3eaf7d55c → 10575c189187aaaa)
 - `2026-12-26 (constaté)` — **VeryChic** (fiche du 2026-01-29) · Volume concerné : 900 000 → (vide)
