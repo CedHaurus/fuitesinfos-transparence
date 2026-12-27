@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**965** entrées ajoutées · **18** retirées · **1173** corrections individuelles · **18** révisions groupées (1248 fiches)
+**966** entrées ajoutées · **18** retirées · **1173** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `daed60ae2d977244327967a312b40440e761d4e8445761f047a3c4e3269f43c6`
+Empreinte de tête : `5c3d6d38766c6d0c56e6710192ba0495e96ea1d44d2b692f048e822cd35b1a86`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27` — **Sephora** (fiche du 2026-12-27) · **entrée ajoutée**
 - `2026-12-27 (constaté)` — **La Mutuelle Communale** (fiche du 2026-10-26) · Volume concerné : (vide) → 64 500
 - `2026-12-27 (constaté)` — **La Mutuelle Communale** (fiche du 2026-10-26) · Description publique réécrite — texte non reproduit (empreinte 4f424f7208998179 → 10d047cee86eeb00)
 - `2026-12-27 (constaté)` — **La Mutuelle Communale** (fiche du 2026-10-26) · Nature des données : ajouté Champs libres, Données d'aide sociale, Identifiant de connexion, Mot de passe (haché)
