@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**964** entrées ajoutées · **18** retirées · **1170** corrections individuelles · **18** révisions groupées (1248 fiches)
+**965** entrées ajoutées · **18** retirées · **1170** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `d4d59f7180314bab490ad418cb367358814e5a2e1dfd11d45113034cb890d635`
+Empreinte de tête : `98db89b04adde45c3c4715331fe5ac2c92fb5511dafbf576d975a8f01f9ac232`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27` — **Manière De Voir** (fiche du 2026-12-24) · **entrée ajoutée**
 - `2026-12-27` — **Mistral AI** (fiche du 2026-12-24) · **entrée ajoutée**
 - `2026-12-27 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Volume concerné : (vide) → 12 000 000
 - `2026-12-27 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Description publique réécrite — texte non reproduit (empreinte f247d38ed08186a1 → 239e4798d3c185ce)
