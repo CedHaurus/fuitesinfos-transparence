@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**958** entrées ajoutées · **18** retirées · **1141** corrections individuelles · **18** révisions groupées (1248 fiches)
+**963** entrées ajoutées · **18** retirées · **1145** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `f62eb25d7df4b5114ecbf40d9b21bd66232c012472db1e63f74b783360db1b33`
+Empreinte de tête : `0bc8aefad3311f0c125ca7140497d7889390582cbb55728aa56d0f28a9d8198b`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,15 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27 (constaté)` — **Maileva** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte 89fde05240ffe92d → ac70553fba2cf262)
+- `2026-12-27 (constaté)` — **Infflux** (fiche du 2026-11-16) · Description publique réécrite — texte non reproduit (empreinte f5564d1c9ab46194 → 0d974678181a9388)
+- `2026-12-27 (constaté)` — **Infflux** (fiche du 2026-11-16) · Nature des données : ajouté Adresse email, Historique de commandes
+- `2026-12-27 (constaté)` — **CodinGame** (fiche du 2026-11-15) · Description publique réécrite — texte non reproduit (empreinte 51006831b64e600d → 3a8b693243d866b5)
+- `2026-12-26` — **Mr.Bricolage** (fiche du 2026-12-26) · **entrée ajoutée**
+- `2026-12-26` — **Millet** (fiche du 2026-12-26) · **entrée ajoutée**
+- `2026-12-26` — **La Poste Mobile** (fiche du 2026-12-26) · **entrée ajoutée**
+- `2026-12-26` — **Hôtel Le Quartier Bercy Square** (fiche du 2026-12-26) · **entrée ajoutée**
+- `2026-12-26` — **Hôtel Le Grand Tétras** (fiche du 2026-12-26) · **entrée ajoutée**
 - `2026-12-26 (constaté)` — **Poltronesofà** (fiche du 2025-10-27) · Volume concerné : 450 000 → (vide)
 - `2026-12-26 (constaté)` — **Poltronesofà** (fiche du 2025-10-27) · Description publique réécrite — texte non reproduit (empreinte d349468f61feaa7d → 9c27901fa79b3686)
 - `2026-12-26 (constaté)` — **Ministère de l'Économie et des Finances** (fiche du 2026-02-18) · Description publique réécrite — texte non reproduit (empreinte 910ea64ce0c3f9ce → 1d86eac9d43092c2)
