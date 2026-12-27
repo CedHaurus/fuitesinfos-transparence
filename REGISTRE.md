@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**966** entrées ajoutées · **18** retirées · **1185** corrections individuelles · **18** révisions groupées (1248 fiches)
+**969** entrées ajoutées · **18** retirées · **1185** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `450a510f0de89d1e1b258bd4c33aa1dd60e96504f0dc0a175f51e2c7d2e66456`
+Empreinte de tête : `24412426c170b22b2dc68dd111202eb015ebfa9a76cb5e2cc0cbe8a6be03f35e`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27` — **Sowell Hôtels & Résidences** (fiche du 2026-12-27) · **entrée ajoutée**
+- `2026-12-27` — **Savoir-faire et Découverte** (fiche du 2026-12-27) · **entrée ajoutée**
+- `2026-12-27` — **L'Assurance retraite** (fiche du 2024-09-13) · **entrée ajoutée**
 - `2026-12-27 (constaté)` — **Spendesk** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 3ae765a7b2b9a1c4 → e397d713db41334e)
 - `2026-12-27 (constaté)` — **Millet** (fiche du 2026-12-26) · Description publique réécrite — texte non reproduit (empreinte 254845bd51c89dfc → feca34b158306452)
 - `2026-12-27 (constaté)` — **MGEN** (fiche du 2026-12-23) · Description publique réécrite — texte non reproduit (empreinte 3ca5849b6371f03c → a4b0d4e5958c549e)
