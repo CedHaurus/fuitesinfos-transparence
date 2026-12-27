@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**970** entrées ajoutées · **18** retirées · **1195** corrections individuelles · **18** révisions groupées (1248 fiches)
+**970** entrées ajoutées · **18** retirées · **1199** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `7a933fdf24c8a47078281ac79a2a2ee5d5f4ef343acbc06bb9c507ff25fccff0`
+Empreinte de tête : `5ba202ea0ab4a3960239109d9f1b365072cba69121aa3d3e0ad09bc02548dc82`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,10 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27 (constaté)` — **Vietnam Airlines** (fiche du 2025-06-20) · Description publique réécrite — texte non reproduit (empreinte 51f63fc5aabeb400 → a0bfe5a918a64ec9)
+- `2026-12-27 (constaté)` — **Vietnam Airlines** (fiche du 2025-06-20) · Nature des données : retiré Adresse postale
+- `2026-12-27 (constaté)` — **Parashop** (fiche du 2025-12-17) · Description publique réécrite — texte non reproduit (empreinte c15bdd18ebbc7e1e → f0f3b33ebc7d656e)
+- `2026-12-27 (constaté)` — **Parashop** (fiche du 2025-12-17) · Nature des données : retiré Adresse postale
 - `2026-12-27` — **Grande Loge de France** (fiche du 2026-12-27) · **entrée ajoutée**
 - `2026-12-27 (constaté)` — **Ordre de la Rose-Croix A.M.O.R.C.** (fiche du 2026-12-21) · Statut : Revendiquée → Confirmée
 - `2026-12-27 (constaté)` — **Ordre de la Rose-Croix A.M.O.R.C.** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte 9b64c56c9c68f4d2 → acb9ef0835a9bf55)
