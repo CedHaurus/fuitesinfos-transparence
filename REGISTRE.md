@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**965** entrées ajoutées · **18** retirées · **1170** corrections individuelles · **18** révisions groupées (1248 fiches)
+**965** entrées ajoutées · **18** retirées · **1173** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `98db89b04adde45c3c4715331fe5ac2c92fb5511dafbf576d975a8f01f9ac232`
+Empreinte de tête : `daed60ae2d977244327967a312b40440e761d4e8445761f047a3c4e3269f43c6`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27 (constaté)` — **La Mutuelle Communale** (fiche du 2026-10-26) · Volume concerné : (vide) → 64 500
+- `2026-12-27 (constaté)` — **La Mutuelle Communale** (fiche du 2026-10-26) · Description publique réécrite — texte non reproduit (empreinte 4f424f7208998179 → 10d047cee86eeb00)
+- `2026-12-27 (constaté)` — **La Mutuelle Communale** (fiche du 2026-10-26) · Nature des données : ajouté Champs libres, Données d'aide sociale, Identifiant de connexion, Mot de passe (haché)
 - `2026-12-27` — **Manière De Voir** (fiche du 2026-12-24) · **entrée ajoutée**
 - `2026-12-27` — **Mistral AI** (fiche du 2026-12-24) · **entrée ajoutée**
 - `2026-12-27 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Volume concerné : (vide) → 12 000 000
