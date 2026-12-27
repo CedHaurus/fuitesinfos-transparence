@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**963** entrées ajoutées · **18** retirées · **1145** corrections individuelles · **18** révisions groupées (1248 fiches)
+**963** entrées ajoutées · **18** retirées · **1170** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `0bc8aefad3311f0c125ca7140497d7889390582cbb55728aa56d0f28a9d8198b`
+Empreinte de tête : `56a70cadf54f22b7ba50f1d4fa6d06b25e96ac96c2f84a9cf7beaf378dfbf3ac`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,31 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Volume concerné : (vide) → 12 000 000
+- `2026-12-27 (constaté)` — **Pornhub** (fiche du 2025-12-16) · Description publique réécrite — texte non reproduit (empreinte f247d38ed08186a1 → 239e4798d3c185ce)
+- `2026-12-27 (constaté)` — **Poltronesofà** (fiche du 2025-10-27) · Volume concerné : (vide) → 450 000
+- `2026-12-27 (constaté)` — **Poltronesofà** (fiche du 2025-10-27) · Description publique réécrite — texte non reproduit (empreinte 9c27901fa79b3686 → a7149c90fcdc466f)
+- `2026-12-27 (constaté)` — **Oui Heberg** (fiche du 2025-11-10) · Volume concerné : (vide) → 4 400
+- `2026-12-27 (constaté)` — **Oui Heberg** (fiche du 2025-11-10) · Description publique réécrite — texte non reproduit (empreinte d4c6e46984068c10 → a92ac2a517f96ef1)
+- `2026-12-27 (constaté)` — **Mairie de Saint-Aubin-d’Aubigné** (fiche du 2025-11-24) · Volume concerné : (vide) → 3 200
+- `2026-12-27 (constaté)` — **Mairie de Saint-Aubin-d’Aubigné** (fiche du 2025-11-24) · Description publique réécrite — texte non reproduit (empreinte 2fc9059ef36478d4 → bb04cd7ae95eb397)
+- `2026-12-27 (constaté)` — **Mairie de Chatou** (fiche du 2025-11-24) · Volume concerné : (vide) → 8 500
+- `2026-12-27 (constaté)` — **Mairie de Chatou** (fiche du 2025-11-24) · Description publique réécrite — texte non reproduit (empreinte 49172e16570e5e84 → 529f2c18e8d05426)
+- `2026-12-27 (constaté)` — **MYM** (fiche du 2025-11-07) · Volume concerné : (vide) → 5 000 000
+- `2026-12-27 (constaté)` — **MYM** (fiche du 2025-11-07) · Description publique réécrite — texte non reproduit (empreinte 76bf67dd2c37e845 → f5ff62a741340f3a)
+- `2026-12-27 (constaté)` — **Laforêt** (fiche du 2025-03-13) · Volume concerné : (vide) → 20 000
+- `2026-12-27 (constaté)` — **Laforêt** (fiche du 2025-03-13) · Description publique réécrite — texte non reproduit (empreinte 0f7237f6407f1da4 → dadb292c258340ac)
+- `2026-12-27 (constaté)` — **La Licra** (fiche du 2025-12-19) · Volume concerné : (vide) → 194
+- `2026-12-27 (constaté)` — **La Licra** (fiche du 2025-12-19) · Description publique réécrite — texte non reproduit (empreinte 27dd936f88e4c6f7 → 121b50dfaf9200c7)
+- `2026-12-27 (constaté)` — **Groupe GCA** (fiche du 2026-05-04) · Description publique réécrite — texte non reproduit (empreinte f5994be032197d94 → 859b06ada174fae5)
+- `2026-12-27 (constaté)` — **CLYO Systems** (fiche du 2025-12-30) · Volume concerné : (vide) → 147 820
+- `2026-12-27 (constaté)` — **CLYO Systems** (fiche du 2025-12-30) · Description publique réécrite — texte non reproduit (empreinte 5c2b7e36a67749f5 → 67281659c1d0e1fe)
+- `2026-12-27 (constaté)` — **Batterie de Portable** (fiche du 2025-12-28) · Volume concerné : (vide) → 120 000
+- `2026-12-27 (constaté)` — **Batterie de Portable** (fiche du 2025-12-28) · Description publique réécrite — texte non reproduit (empreinte 9b53a38731f39b9f → a3628fc7c55400d8)
+- `2026-12-27 (constaté)` — **5àSec** (fiche du 2025-07-16) · Volume concerné : (vide) → 1 200 000
+- `2026-12-27 (constaté)` — **5àSec** (fiche du 2025-07-16) · Description publique réécrite — texte non reproduit (empreinte 859c6268499a7d1e → f8dacfce94351d3b)
+- `2026-12-27 (constaté)` — **123casting** (fiche du 2025-12-22) · Volume concerné : (vide) → 240 000
+- `2026-12-27 (constaté)` — **123casting** (fiche du 2025-12-22) · Description publique réécrite — texte non reproduit (empreinte cc9c80c67bb22ed2 → 2f80472cc12fbac2)
 - `2026-12-27 (constaté)` — **Maileva** (fiche du 2026-10-09) · Description publique réécrite — texte non reproduit (empreinte 89fde05240ffe92d → ac70553fba2cf262)
 - `2026-12-27 (constaté)` — **Infflux** (fiche du 2026-11-16) · Description publique réécrite — texte non reproduit (empreinte f5564d1c9ab46194 → 0d974678181a9388)
 - `2026-12-27 (constaté)` — **Infflux** (fiche du 2026-11-16) · Nature des données : ajouté Adresse email, Historique de commandes
