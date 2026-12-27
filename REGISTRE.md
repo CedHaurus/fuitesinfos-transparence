@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**976** entrées ajoutées · **18** retirées · **1202** corrections individuelles · **18** révisions groupées (1248 fiches)
+**976** entrées ajoutées · **18** retirées · **1205** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `29c67a6cb30793e1c5b93b0640775ef7ca225529a6c1f4bef5014ec225b8aab4`
+Empreinte de tête : `8053e60ef12107664db7173cf64b7499eae216137585b07e323ba61b93ca9a7a`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27 (constaté)` — **Vietnam Airlines** (fiche du 2025-06-20) · Description publique réécrite — texte non reproduit (empreinte a0bfe5a918a64ec9 → b29a64636a836f38)
+- `2026-12-27 (constaté)` — **Parashop** (fiche du 2025-12-17) · Description publique réécrite — texte non reproduit (empreinte f0f3b33ebc7d656e → ed0ae8d73e9d819e)
+- `2026-12-27 (constaté)` — **Parashop** (fiche du 2025-12-17) · Nature des données : retiré Historique de commandes
 - `2026-12-27 (constaté)` — **Basware** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte b8d288e10d244b5e → 8b847b214ede642b)
 - `2026-12-27 (constaté)` — **Basware** (fiche du 2026-12-22) · Nature des données : ajouté Adresse email
 - `2026-12-27 (constaté)` — **Arobases** (fiche du 2026-11-17) · Description publique réécrite — texte non reproduit (empreinte 067534f3d7ad458e → ef39aeaea0987608)
