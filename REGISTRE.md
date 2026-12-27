@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**966** entrées ajoutées · **18** retirées · **1173** corrections individuelles · **18** révisions groupées (1248 fiches)
+**966** entrées ajoutées · **18** retirées · **1185** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `5c3d6d38766c6d0c56e6710192ba0495e96ea1d44d2b692f048e822cd35b1a86`
+Empreinte de tête : `450a510f0de89d1e1b258bd4c33aa1dd60e96504f0dc0a175f51e2c7d2e66456`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,18 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27 (constaté)` — **Spendesk** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 3ae765a7b2b9a1c4 → e397d713db41334e)
+- `2026-12-27 (constaté)` — **Millet** (fiche du 2026-12-26) · Description publique réécrite — texte non reproduit (empreinte 254845bd51c89dfc → feca34b158306452)
+- `2026-12-27 (constaté)` — **MGEN** (fiche du 2026-12-23) · Description publique réécrite — texte non reproduit (empreinte 3ca5849b6371f03c → a4b0d4e5958c549e)
+- `2026-12-27 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 5e0fd00a1bda6249 → 277bdda51eaa52c3)
+- `2026-12-27 (constaté)` — **Isoskèle** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte 0e6750bec3ac0850 → adb97d90b1577805)
+- `2026-12-27 (constaté)` — **Interhome** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte a007a670ab178997 → 02da6f6009023be9)
+- `2026-12-27 (constaté)` — **Hôtel Le Grand Tétras** (fiche du 2026-12-26) · Description publique réécrite — texte non reproduit (empreinte f6507fda82cb1f04 → b58f328806bb9406)
+- `2026-12-27 (constaté)` — **Heymondo** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 4549700252ca50e2 → 255e79defc92a4e4)
+- `2026-12-27 (constaté)` — **Emobility Shop** (fiche du 2026-12-23) · Description publique réécrite — texte non reproduit (empreinte 3e5e28bf8e26a8a9 → 29bf40839f14924f)
+- `2026-12-27 (constaté)` — **Cegid** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte 2645c860fa27ab4c → aa256378f5a8dffa)
+- `2026-12-27 (constaté)` — **Amendes.gouv.fr** (fiche du 2026-12-24) · Statut : Revendiquée → Confirmée
+- `2026-12-27 (constaté)` — **Amendes.gouv.fr** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte ead3863cf143a09c → 36aad578b692e7aa)
 - `2026-12-27` — **Sephora** (fiche du 2026-12-27) · **entrée ajoutée**
 - `2026-12-27 (constaté)` — **La Mutuelle Communale** (fiche du 2026-10-26) · Volume concerné : (vide) → 64 500
 - `2026-12-27 (constaté)` — **La Mutuelle Communale** (fiche du 2026-10-26) · Description publique réécrite — texte non reproduit (empreinte 4f424f7208998179 → 10d047cee86eeb00)
