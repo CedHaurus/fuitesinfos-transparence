@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**969** entrées ajoutées · **18** retirées · **1185** corrections individuelles · **18** révisions groupées (1248 fiches)
+**969** entrées ajoutées · **18** retirées · **1195** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `24412426c170b22b2dc68dd111202eb015ebfa9a76cb5e2cc0cbe8a6be03f35e`
+Empreinte de tête : `05a6af3c4b7c193de140ccd8a5121fea9968cde2ef07edb74a5489e1044ef8be`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,16 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-27 (constaté)` — **Ordre de la Rose-Croix A.M.O.R.C.** (fiche du 2026-12-21) · Statut : Revendiquée → Confirmée
+- `2026-12-27 (constaté)` — **Ordre de la Rose-Croix A.M.O.R.C.** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte 9b64c56c9c68f4d2 → acb9ef0835a9bf55)
+- `2026-12-27 (constaté)` — **Klark** (fiche du 2026-08-23) · Statut : Revendiquée → Confirmée
+- `2026-12-27 (constaté)` — **Klark** (fiche du 2026-08-23) · Description publique réécrite — texte non reproduit (empreinte 5b58c35cea7e0ae7 → e1c696fe05cc4153)
+- `2026-12-27 (constaté)` — **Jacquie et Michel** (fiche du 2026-12-17) · Statut : Revendiquée → Confirmée
+- `2026-12-27 (constaté)` — **Jacquie et Michel** (fiche du 2026-12-17) · Description publique réécrite — texte non reproduit (empreinte 45abf928f5404795 → 98fc2fa707901e88)
+- `2026-12-27 (constaté)` — **Follow Health** (fiche du 2026-07-07) · Statut : Revendiquée → Confirmée
+- `2026-12-27 (constaté)` — **Follow Health** (fiche du 2026-07-07) · Description publique réécrite — texte non reproduit (empreinte 4d2b86fd2398ed12 → c8d6c610aa83548f)
+- `2026-12-27 (constaté)` — **ADEMS** (fiche du 2026-11-09) · Statut : Revendiquée → Confirmée
+- `2026-12-27 (constaté)` — **ADEMS** (fiche du 2026-11-09) · Description publique réécrite — texte non reproduit (empreinte ed5d304ae0191959 → a04f5701afad7a9b)
 - `2026-12-27` — **Sowell Hôtels & Résidences** (fiche du 2026-12-27) · **entrée ajoutée**
 - `2026-12-27` — **Savoir-faire et Découverte** (fiche du 2026-12-27) · **entrée ajoutée**
 - `2026-12-27` — **L'Assurance retraite** (fiche du 2024-09-13) · **entrée ajoutée**
