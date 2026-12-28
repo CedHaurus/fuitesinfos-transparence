@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**981** entrées ajoutées · **18** retirées · **1210** corrections individuelles · **18** révisions groupées (1248 fiches)
+**982** entrées ajoutées · **18** retirées · **1210** corrections individuelles · **18** révisions groupées (1248 fiches)
 
-Empreinte de tête : `5fa1a3e3131a99ec08754ec0fe3f3822ce2551d88421880243fa51b4c0ce90b2`
+Empreinte de tête : `b0c075a29d86fbb99cd5ec652b55cc67300553cf96e2b8f2c7d32c8cdfdd92ac`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-28` — **Hôtel Gustave** (fiche du 2026-12-27) · **entrée ajoutée**
 - `2026-12-28 (constaté)` — **MonClub** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 2247f17e090252be → 60dda797818dfd2e)
 - `2026-12-28 (constaté)` — **Hôtel Le Quartier Bercy Square** (fiche du 2026-12-26) · Description publique réécrite — texte non reproduit (empreinte a3cf5486a5a204d4 → f0bb0b233a0ffe00)
 - `2026-12-28 (constaté)` — **Hôtel Le Grand Tétras** (fiche du 2026-12-26) · Description publique réécrite — texte non reproduit (empreinte b58f328806bb9406 → d058a8093a2082bb)
