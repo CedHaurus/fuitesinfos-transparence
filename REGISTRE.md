@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**982** entrées ajoutées · **18** retirées · **1213** corrections individuelles · **19** révisions groupées (1311 fiches)
+**983** entrées ajoutées · **18** retirées · **1213** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `65b255c2993e54f1a7e376ef8acfbac6888d26a640be5d57b6944e3b024b19d6`
+Empreinte de tête : `63eeafb3d704164cb5a9436ea0c9de7d42400317b0f04501beafecdf4487ed63`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-28` — **Cadastre.gouv.fr** (fiche du 2026-12-28) · **entrée ajoutée**
 - `2026-12-28 (constaté)` — **KRYS** (fiche du 2026-06-03) · Volume concerné : 203 446 → 206 960
 - `2026-12-28 (constaté)` — **KRYS** (fiche du 2026-06-03) · Description publique réécrite — texte non reproduit (empreinte bc2b3545c8f4768f → ddb276b6dbb0626c)
 - `2026-12-28 (constaté)` — **KRYS** (fiche du 2026-06-03) · Nature des données : ajouté Données de mineurs ; retiré Champs libres, Données professionnelles, Dossier médical
