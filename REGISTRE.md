@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**983** entrées ajoutées · **18** retirées · **1213** corrections individuelles · **19** révisions groupées (1311 fiches)
+**983** entrées ajoutées · **18** retirées · **1218** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `63eeafb3d704164cb5a9436ea0c9de7d42400317b0f04501beafecdf4487ed63`
+Empreinte de tête : `210dadc237849a6916525e188007e80926398d88e7561b5e7f7edaa7c5cac79e`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,11 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-28 (constaté)` — **MediaVacances** (fiche du 2026-05-18) · Description publique réécrite — texte non reproduit (empreinte fe7cbf9d9c6d1e10 → d65cf907b919fd56)
+- `2026-12-28 (constaté)` — **Hellfest** (fiche du 2026-06-21) · Description publique réécrite — texte non reproduit (empreinte 56aeaf897e97d213 → b9b76f2710c424fe)
+- `2026-12-28 (constaté)` — **Hellfest** (fiche du 2026-06-21) · Nature des données : ajouté Données de mineurs, Données de santé ; retiré Dossier médical
+- `2026-12-28 (constaté)` — **Fédération Française d'Équitation** (fiche du 2026-07-08) · Description publique réécrite — texte non reproduit (empreinte 72ec03242571300b → 7e236a87a7331414)
+- `2026-12-28 (constaté)` — **Fédération Française d'Équitation** (fiche du 2026-07-08) · Nature des données : ajouté Données de mineurs
 - `2026-12-28` — **Cadastre.gouv.fr** (fiche du 2026-12-28) · **entrée ajoutée**
 - `2026-12-28 (constaté)` — **KRYS** (fiche du 2026-06-03) · Volume concerné : 203 446 → 206 960
 - `2026-12-28 (constaté)` — **KRYS** (fiche du 2026-06-03) · Description publique réécrite — texte non reproduit (empreinte bc2b3545c8f4768f → ddb276b6dbb0626c)
