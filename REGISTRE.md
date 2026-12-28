@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**982** entrées ajoutées · **18** retirées · **1210** corrections individuelles · **19** révisions groupées (1311 fiches)
+**982** entrées ajoutées · **18** retirées · **1213** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `c97e9b6e89ea19c6f8ecee22dc293e2e5a510b62df8dc24540578b820e5fb6b4`
+Empreinte de tête : `65b255c2993e54f1a7e376ef8acfbac6888d26a640be5d57b6944e3b024b19d6`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-28 (constaté)` — **KRYS** (fiche du 2026-06-03) · Volume concerné : 203 446 → 206 960
+- `2026-12-28 (constaté)` — **KRYS** (fiche du 2026-06-03) · Description publique réécrite — texte non reproduit (empreinte bc2b3545c8f4768f → ddb276b6dbb0626c)
+- `2026-12-28 (constaté)` — **KRYS** (fiche du 2026-06-03) · Nature des données : ajouté Données de mineurs ; retiré Champs libres, Données professionnelles, Dossier médical
 - `2026-12-28 (constaté)` — **Révision groupée** · champ « Description publique » : 63 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
 - `2026-12-28` — **Hôtel Gustave** (fiche du 2026-12-27) · **entrée ajoutée**
 - `2026-12-28 (constaté)` — **MonClub** (fiche du 2026-12-10) · Description publique réécrite — texte non reproduit (empreinte 2247f17e090252be → 60dda797818dfd2e)
