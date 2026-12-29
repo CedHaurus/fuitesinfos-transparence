@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**983** entrées ajoutées · **18** retirées · **1219** corrections individuelles · **19** révisions groupées (1311 fiches)
+**988** entrées ajoutées · **18** retirées · **1221** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `77b24db19a0f910c98d68c924371bd6fcf87fb2d53c1e78552b44287691d7fbf`
+Empreinte de tête : `9b344fb877be28b9833a2028e179bf0fbbaef713497f8629063179d8b85551b9`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,13 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-29 (constaté)` — **Basware** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte 8b847b214ede642b → fa3f7d2d473873b4)
+- `2026-12-29 (constaté)` — **Basware** (fiche du 2026-12-22) · Nature des données : ajouté Nom complet
+- `2026-12-28` — **Vision Intérim** (fiche du 2026-12-28) · **entrée ajoutée**
+- `2026-12-28` — **Simulassur** (fiche du 2026-12-28) · **entrée ajoutée**
+- `2026-12-28` — **Magnolia.fr** (fiche du 2026-12-28) · **entrée ajoutée**
+- `2026-12-28` — **Le Temps** (fiche du 2026-12-28) · **entrée ajoutée**
+- `2026-12-28` — **Campus France** (fiche du 2026-12-28) · **entrée ajoutée**
 - `2026-12-28 (constaté)` — **Ayomi** (fiche du 2026-02-24) · Description publique réécrite — texte non reproduit (empreinte 3af4dad5b42015f6 → 908c0aff3c4183e3)
 - `2026-12-28 (constaté)` — **MediaVacances** (fiche du 2026-05-18) · Description publique réécrite — texte non reproduit (empreinte fe7cbf9d9c6d1e10 → d65cf907b919fd56)
 - `2026-12-28 (constaté)` — **Hellfest** (fiche du 2026-06-21) · Description publique réécrite — texte non reproduit (empreinte 56aeaf897e97d213 → b9b76f2710c424fe)
