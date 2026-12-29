@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**989** entrées ajoutées · **18** retirées · **1221** corrections individuelles · **19** révisions groupées (1311 fiches)
+**992** entrées ajoutées · **18** retirées · **1224** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `e1aec30f401288fc21efff3f8c92476d8a09ead7aa9f63c7d30f8a9626c182c9`
+Empreinte de tête : `cc95ab13a7949b9a303c58368f3ae8c0017587b63ed5da4ca9a601dfe319b618`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,12 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-29 (constaté)` — **Grande Loge de France** (fiche du 2026-12-27) · Statut : Revendiquée → Confirmée
+- `2026-12-29 (constaté)` — **Grande Loge de France** (fiche du 2026-12-27) · Description publique réécrite — texte non reproduit (empreinte c7c315e4e750e308 → fbdbcab57adc1e73)
+- `2026-12-29 (constaté)` — **Grande Loge de France** (fiche du 2026-12-27) · Nature des données : ajouté Numéro de téléphone
+- `2026-12-29` — **Onefield** (fiche du 2026-12-27) · **entrée ajoutée**
+- `2026-12-29` — **Happy-Compta** (fiche du 2026-12-29) · **entrée ajoutée**
+- `2026-12-29` — **Au Fil d'Emma** (fiche du 2026-12-29) · **entrée ajoutée**
 - `2026-12-29` — **Neoteem** (fiche du 2026-12-28) · **entrée ajoutée**
 - `2026-12-29 (constaté)` — **Basware** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte 8b847b214ede642b → fa3f7d2d473873b4)
 - `2026-12-29 (constaté)` — **Basware** (fiche du 2026-12-22) · Nature des données : ajouté Nom complet
