@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**988** entrées ajoutées · **18** retirées · **1221** corrections individuelles · **19** révisions groupées (1311 fiches)
+**989** entrées ajoutées · **18** retirées · **1221** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `9b344fb877be28b9833a2028e179bf0fbbaef713497f8629063179d8b85551b9`
+Empreinte de tête : `e1aec30f401288fc21efff3f8c92476d8a09ead7aa9f63c7d30f8a9626c182c9`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-29` — **Neoteem** (fiche du 2026-12-28) · **entrée ajoutée**
 - `2026-12-29 (constaté)` — **Basware** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte 8b847b214ede642b → fa3f7d2d473873b4)
 - `2026-12-29 (constaté)` — **Basware** (fiche du 2026-12-22) · Nature des données : ajouté Nom complet
 - `2026-12-28` — **Vision Intérim** (fiche du 2026-12-28) · **entrée ajoutée**
