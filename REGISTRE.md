@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**992** entrées ajoutées · **18** retirées · **1224** corrections individuelles · **19** révisions groupées (1311 fiches)
+**994** entrées ajoutées · **18** retirées · **1225** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `cc95ab13a7949b9a303c58368f3ae8c0017587b63ed5da4ca9a601dfe319b618`
+Empreinte de tête : `5e2e359ce9f8e52523ab2b817c43f3bb593e6211b9270648456acdb8f8a6f4c9`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-29 (constaté)` — **Isoskèle** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte adb97d90b1577805 → f32f3dcacd419213)
+- `2026-12-29` — **DentMaster** (fiche du 2026-12-28) · **entrée ajoutée**
+- `2026-12-29` — **Canal+** (fiche du 2026-12-29) · **entrée ajoutée**
 - `2026-12-29 (constaté)` — **Grande Loge de France** (fiche du 2026-12-27) · Statut : Revendiquée → Confirmée
 - `2026-12-29 (constaté)` — **Grande Loge de France** (fiche du 2026-12-27) · Description publique réécrite — texte non reproduit (empreinte c7c315e4e750e308 → fbdbcab57adc1e73)
 - `2026-12-29 (constaté)` — **Grande Loge de France** (fiche du 2026-12-27) · Nature des données : ajouté Numéro de téléphone
