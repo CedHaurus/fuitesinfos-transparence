@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1004** entrées ajoutées · **18** retirées · **1241** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1008** entrées ajoutées · **18** retirées · **1241** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `d4d422c384c1d7e4766fbd6215b95dbb523a40d741cf3baade9d1a0569dafd19`
+Empreinte de tête : `002ecda47bb544de413c91786198c009ed64409ecd4209cf19f169407643dabe`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,10 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30` — **SYNLAB France** (fiche du 2026-12-29) · **entrée ajoutée**
+- `2026-12-30` — **Point.P** (fiche du 2026-12-11) · **entrée ajoutée**
+- `2026-12-30` — **Darrois Villey Maillot Brochier** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-30` — **Cegedim** (fiche du 2026-12-12) · **entrée ajoutée**
 - `2026-12-30 (constaté)` — **Ville de Yerres** (fiche du 2026-12-27) · Description publique réécrite — texte non reproduit (empreinte 8d1ea0ebc69b6a02 → c78eb72bae73b4c7)
 - `2026-12-30 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte 744a05fb7c720094 → e447654d7a4b5419)
 - `2026-12-30 (constaté)` — **La Déferlante** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte e9cd9ce566e303e2 → c6d20e5d3aa75871)
