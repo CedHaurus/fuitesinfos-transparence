@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1018** entrées ajoutées · **18** retirées · **1266** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1018** entrées ajoutées · **18** retirées · **1268** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `de7ef0768498aa1f599795e4759244076baf3152a93671bdcfc9395a9a995c29`
+Empreinte de tête : `51b589094343207991969e76cfd9dde160aae5c03d9369253e148da6aaf8b1c0`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Malakoff Humanis** (fiche du 2026-10-17) · Nature des données : ajouté Identifiant professionnel de santé (RPPS)
+- `2026-12-30 (constaté)` — **INTER-ETAB** (fiche du 2026-10-16) · Nature des données : ajouté Données d'aide sociale
 - `2026-12-30 (constaté)` — **Ville de La Ciotat** (fiche du 2026-12-25) · Statut : Revendiquée → Confirmée
 - `2026-12-30 (constaté)` — **Ville de La Ciotat** (fiche du 2026-12-25) · Description publique réécrite — texte non reproduit (empreinte 1587b0d7f9f3c6bb → 8f6ebdf380a5c4f4)
 - `2026-12-30 (constaté)` — **Mouvement Européen - France** (fiche du 2026-12-21) · Statut : Revendiquée → Confirmée
