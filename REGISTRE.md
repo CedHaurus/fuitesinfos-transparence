@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1015** entrées ajoutées · **18** retirées · **1242** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1015** entrées ajoutées · **18** retirées · **1251** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `575e4e3e3b3b211a6e98ebfae9c1316fd8beede8c0ce22977b5c18434ea3587e`
+Empreinte de tête : `9c784a4c8c469f3729debb128061499fc371add97a3938296a35496435b31384`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,15 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Saint-Étienne Métropole** (fiche du 2026-04-29) · Nature des données : ajouté Mot de passe ; retiré Mot de passe (haché)
+- `2026-12-30 (constaté)` — **Pharmacie de la Cigogne** (fiche du 2026-10-31) · Nature des données : ajouté Dossier d'assurance
+- `2026-12-30 (constaté)` — **MGEL** (fiche du 2026-09-12) · Nature des données : ajouté IBAN
+- `2026-12-30 (constaté)` — **Les Embruns d’Oléron** (fiche du 2026-05-24) · Nature des données : retiré Immatriculation de véhicule
+- `2026-12-30 (constaté)` — **Klark** (fiche du 2026-08-23) · Nature des données : retiré BIC, Carte de paiement
+- `2026-12-30 (constaté)` — **Imagerie Clinique Yvette** (fiche du 2026-04-16) · Nature des données : retiré Jeton d'authentification
+- `2026-12-30 (constaté)` — **Faco Paris** (fiche du 2026-05-01) · Nature des données : retiré Jeton d'authentification
+- `2026-12-30 (constaté)` — **CHU de Bordeaux** (fiche du 2026-11-30) · Nature des données : ajouté Adresse email, Numéro de téléphone
+- `2026-12-30 (constaté)` — **Asten Santé** (fiche du 2026-02-05) · Nature des données : retiré Jeton d'authentification
 - `2026-12-30 (constaté)` — **Mistral AI** (fiche du 2026-12-24) · Nature des données : retiré Contenu de messages, Documents
 - `2026-12-30` — **Neoness** (fiche du 2026-12-30) · **entrée ajoutée**
 - `2026-12-30` — **Keepcool** (fiche du 2025-07-17) · **entrée ajoutée**
