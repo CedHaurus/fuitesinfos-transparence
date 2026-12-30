@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1004** entrées ajoutées · **18** retirées · **1232** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1004** entrées ajoutées · **18** retirées · **1233** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `26298d8a0925c0fb258df1581d0a1908513e59d3ebacb31ed3bef676a37d9aa2`
+Empreinte de tête : `1b301ba53973f54dbcdc18db50059ae717aa96325605e4ed6a3d9be1a78e32e9`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Monoprix** (fiche du 2026-12-29) · Description publique réécrite — texte non reproduit (empreinte 89b0c007be721cdd → 4d24aa8f55cb9161)
 - `2026-12-30 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 277bdda51eaa52c3 → 1c3bd0aec7392e13)
 - `2026-12-30 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Nature des données : ajouté Jeton d'authentification
 - `2026-12-30 (constaté)` — **Eudonet** (fiche du 2026-12-23) · Description publique réécrite — texte non reproduit (empreinte 8107d698e552856f → 97cd251972031f6f)
