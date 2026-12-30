@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1025** entrées ajoutées · **18** retirées · **1280** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1025** entrées ajoutées · **18** retirées · **1285** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `be1269b7b6967a500f160b0ed34858a2ccbca9d4d71dc0a03497df37affb0067`
+Empreinte de tête : `f71573ef9e2973ac66207e1c089ac82d7cad9807c872d57cde41d2450d0c1438`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,11 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Resaclick** (fiche du 2026-07-27) · Statut : Revendiquée → Confirmée
+- `2026-12-30 (constaté)` — **Resaclick** (fiche du 2026-07-27) · Description publique réécrite — texte non reproduit (empreinte 0843bc04f04752d7 → 29ea07d2dabcd065)
+- `2026-12-30 (constaté)` — **Ledil Immobilier** (fiche du 2026-04-21) · Description publique réécrite — texte non reproduit (empreinte 3f9804216d3bfc9b → 8106a91c64e1170b)
+- `2026-12-30 (constaté)` — **Déclic Services** (fiche du 2026-08-22) · Description publique réécrite — texte non reproduit (empreinte 4796fcc8c8f24be7 → 621c7ed2d208211a)
+- `2026-12-30 (constaté)` — **Brouillon de culture** (fiche du 2026-03-04) · Description publique réécrite — texte non reproduit (empreinte 0afcfa56faf825a2 → 4b5693e189f3d577)
 - `2026-12-30 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte 52814a588807dc7a → da4432386536ffd6)
 - `2026-12-30 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte e447654d7a4b5419 → c98712b006b6c32c)
 - `2026-12-30` — **École de Navigation Française** (fiche du 2026-12-30) · **entrée ajoutée**
