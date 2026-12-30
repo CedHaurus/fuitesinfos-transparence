@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**994** entrées ajoutées · **18** retirées · **1225** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1004** entrées ajoutées · **18** retirées · **1232** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `5e2e359ce9f8e52523ab2b817c43f3bb593e6211b9270648456acdb8f8a6f4c9`
+Empreinte de tête : `26298d8a0925c0fb258df1581d0a1908513e59d3ebacb31ed3bef676a37d9aa2`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,23 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 277bdda51eaa52c3 → 1c3bd0aec7392e13)
+- `2026-12-30 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Nature des données : ajouté Jeton d'authentification
+- `2026-12-30 (constaté)` — **Eudonet** (fiche du 2026-12-23) · Description publique réécrite — texte non reproduit (empreinte 8107d698e552856f → 97cd251972031f6f)
+- `2026-12-30 (constaté)` — **Eudonet** (fiche du 2026-12-23) · Nature des données : ajouté Adresse email, Nom complet, Numéro de téléphone, Ticket de support
+- `2026-12-30 (constaté)` — **Cadastre.gouv.fr** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte bf1607fc0d068bb7 → 83fb61158d36dc78)
+- `2026-12-30 (constaté)` — **Cadastre.gouv.fr** (fiche du 2026-12-28) · Nature des données : ajouté Adresse email, Adresse postale, Civilité, Code postal, Date de naissance, Données de mineurs, Données professionnelles, Historique de commandes, Historique de transactions, Identifiant de connexion, Identifiant interne, Mot de passe (haché), Pays, Situation familiale, Ville
+- `2026-12-30 (constaté)` — **Auto-Planning** (fiche du 2026-10-28) · Description publique réécrite — texte non reproduit (empreinte f3a1a493d8e053a7 → d20fae039ee05fd9)
+- `2026-12-29` — **Virtual Regatta** (fiche du 2026-12-29) · **entrée ajoutée**
+- `2026-12-29` — **Oneytrust** (fiche du 2026-12-28) · **entrée ajoutée**
+- `2026-12-29` — **Monoprix** (fiche du 2026-12-29) · **entrée ajoutée**
+- `2026-12-29` — **KDDI France** (fiche du 2026-12-28) · **entrée ajoutée**
+- `2026-12-29` — **Hôtel Lodge In Paris 13** (fiche du 2026-12-28) · **entrée ajoutée**
+- `2026-12-29` — **Hôtel Diva Opéra** (fiche du 2026-12-29) · **entrée ajoutée**
+- `2026-12-29` — **CROUS** (fiche du 2026-12-23) · **entrée ajoutée**
+- `2026-12-29` — **Alumni INSA Lyon** (fiche du 2026-12-29) · **entrée ajoutée**
+- `2026-12-29` — **Abo-Online** (fiche du 2026-12-29) · **entrée ajoutée**
+- `2026-12-29` — **37 Lodge** (fiche du 2026-12-28) · **entrée ajoutée**
 - `2026-12-29 (constaté)` — **Isoskèle** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte adb97d90b1577805 → f32f3dcacd419213)
 - `2026-12-29` — **DentMaster** (fiche du 2026-12-28) · **entrée ajoutée**
 - `2026-12-29` — **Canal+** (fiche du 2026-12-29) · **entrée ajoutée**
