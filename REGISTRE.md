@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1018** entrées ajoutées · **18** retirées · **1277** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1018** entrées ajoutées · **18** retirées · **1278** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `ff2239e2b35aeb583706e599e8158cc9ca045f7dd39b825f3fef044ff38336f6`
+Empreinte de tête : `846121647b9ab8aafeea2c1f7a685aaa7929366a30f1f8ca97d6190f58606a18`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Backpower** (fiche du 2026-09-23) · Nature des données : ajouté Mot de passe
 - `2026-12-30 (constaté)` — **O’Tacos** (fiche du 2026-10-16) · Statut : Revendiquée → Confirmée
 - `2026-12-30 (constaté)` — **O’Tacos** (fiche du 2026-10-16) · Description publique réécrite — texte non reproduit (empreinte feda3a68ad489446 → 25fe7980857e51f9)
 - `2026-12-30 (constaté)` — **La Boîte Immo** (fiche du 2026-05-12) · Statut : Revendiquée → Confirmée
