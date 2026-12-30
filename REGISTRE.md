@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1018** entrées ajoutées · **18** retirées · **1268** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1018** entrées ajoutées · **18** retirées · **1271** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `51b589094343207991969e76cfd9dde160aae5c03d9369253e148da6aaf8b1c0`
+Empreinte de tête : `6ec20ea3868c573803e18be3cb823e3c75373e1880cb418d49622830f7efc80d`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Jinko** (fiche du 2026-09-07) · Nature des données : ajouté Jeton d'authentification
+- `2026-12-30 (constaté)` — **Accent Rouge** (fiche du 2026-09-04) · Description publique réécrite — texte non reproduit (empreinte b9fb43692783f231 → 2c8cd58a4f7f1bca)
+- `2026-12-30 (constaté)` — **Accent Rouge** (fiche du 2026-09-04) · Nature des données : ajouté Adresse IP
 - `2026-12-30 (constaté)` — **Malakoff Humanis** (fiche du 2026-10-17) · Nature des données : ajouté Identifiant professionnel de santé (RPPS)
 - `2026-12-30 (constaté)` — **INTER-ETAB** (fiche du 2026-10-16) · Nature des données : ajouté Données d'aide sociale
 - `2026-12-30 (constaté)` — **Ville de La Ciotat** (fiche du 2026-12-25) · Statut : Revendiquée → Confirmée
