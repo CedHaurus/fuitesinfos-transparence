@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1015** entrées ajoutées · **18** retirées · **1241** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1015** entrées ajoutées · **18** retirées · **1242** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `477f78b66734f4d7bd5b1c1ac444d6f7c41af74e35cbe2ab8d6b8db01c1d2c62`
+Empreinte de tête : `575e4e3e3b3b211a6e98ebfae9c1316fd8beede8c0ce22977b5c18434ea3587e`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Mistral AI** (fiche du 2026-12-24) · Nature des données : retiré Contenu de messages, Documents
 - `2026-12-30` — **Neoness** (fiche du 2026-12-30) · **entrée ajoutée**
 - `2026-12-30` — **Keepcool** (fiche du 2025-07-17) · **entrée ajoutée**
 - `2026-12-30` — **Keepcool** (fiche du 2026-12-30) · **entrée ajoutée**
