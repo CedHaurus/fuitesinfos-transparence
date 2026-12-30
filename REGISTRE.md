@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1012** entrées ajoutées · **18** retirées · **1241** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1015** entrées ajoutées · **18** retirées · **1241** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `60c67fb63f2df99fc18a05c8980bfbacaa4a4bffee8292ded74f80aab0fc1596`
+Empreinte de tête : `477f78b66734f4d7bd5b1c1ac444d6f7c41af74e35cbe2ab8d6b8db01c1d2c62`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30` — **Neoness** (fiche du 2026-12-30) · **entrée ajoutée**
+- `2026-12-30` — **Keepcool** (fiche du 2025-07-17) · **entrée ajoutée**
+- `2026-12-30` — **Keepcool** (fiche du 2026-12-30) · **entrée ajoutée**
 - `2026-12-30` — **iAdvize** (fiche du 2026-12-27) · **entrée ajoutée**
 - `2026-12-30` — **Gouvernement de la Nouvelle-Calédonie** (fiche du 2026-12-30) · **entrée ajoutée**
 - `2026-12-30` — **Fédération Française de Pétanque et Jeu Provençal (FFPJP)** (fiche du 2026-12-29) · **entrée ajoutée**
