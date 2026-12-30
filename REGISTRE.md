@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1018** entrées ajoutées · **18** retirées · **1271** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1018** entrées ajoutées · **18** retirées · **1277** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `6ec20ea3868c573803e18be3cb823e3c75373e1880cb418d49622830f7efc80d`
+Empreinte de tête : `ff2239e2b35aeb583706e599e8158cc9ca045f7dd39b825f3fef044ff38336f6`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,12 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **O’Tacos** (fiche du 2026-10-16) · Statut : Revendiquée → Confirmée
+- `2026-12-30 (constaté)` — **O’Tacos** (fiche du 2026-10-16) · Description publique réécrite — texte non reproduit (empreinte feda3a68ad489446 → 25fe7980857e51f9)
+- `2026-12-30 (constaté)` — **La Boîte Immo** (fiche du 2026-05-12) · Statut : Revendiquée → Confirmée
+- `2026-12-30 (constaté)` — **La Boîte Immo** (fiche du 2026-05-12) · Description publique réécrite — texte non reproduit (empreinte 90810afcdb559905 → 2065aed31304d19a)
+- `2026-12-30 (constaté)` — **BumFot** (fiche du 2026-09-07) · Statut : Revendiquée → Confirmée
+- `2026-12-30 (constaté)` — **BumFot** (fiche du 2026-09-07) · Description publique réécrite — texte non reproduit (empreinte 2f6bb08affd56ca5 → 6aba07747f6d3edb)
 - `2026-12-30 (constaté)` — **Jinko** (fiche du 2026-09-07) · Nature des données : ajouté Jeton d'authentification
 - `2026-12-30 (constaté)` — **Accent Rouge** (fiche du 2026-09-04) · Description publique réécrite — texte non reproduit (empreinte b9fb43692783f231 → 2c8cd58a4f7f1bca)
 - `2026-12-30 (constaté)` — **Accent Rouge** (fiche du 2026-09-04) · Nature des données : ajouté Adresse IP
