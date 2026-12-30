@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1015** entrées ajoutées · **18** retirées · **1251** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1016** entrées ajoutées · **18** retirées · **1251** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `9c784a4c8c469f3729debb128061499fc371add97a3938296a35496435b31384`
+Empreinte de tête : `cb9012fa12f9ff4229768e193f0c8a93055494fe7a30ec5235c7fa4c0a4aa7e5`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30` — **Ultra Premium Direct** (fiche du 2026-12-30) · **entrée ajoutée**
 - `2026-12-30 (constaté)` — **Saint-Étienne Métropole** (fiche du 2026-04-29) · Nature des données : ajouté Mot de passe ; retiré Mot de passe (haché)
 - `2026-12-30 (constaté)` — **Pharmacie de la Cigogne** (fiche du 2026-10-31) · Nature des données : ajouté Dossier d'assurance
 - `2026-12-30 (constaté)` — **MGEL** (fiche du 2026-09-12) · Nature des données : ajouté IBAN
