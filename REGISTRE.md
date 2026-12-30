@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1016** entrées ajoutées · **18** retirées · **1251** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1016** entrées ajoutées · **18** retirées · **1252** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `cb9012fa12f9ff4229768e193f0c8a93055494fe7a30ec5235c7fa4c0a4aa7e5`
+Empreinte de tête : `37fbcb6b00d59e48559a6f16bb90ecc852ac95965e327159cb9cb1133365f744`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Mistral AI** (fiche du 2026-12-24) · Nature des données : ajouté Contenu de messages, Documents
 - `2026-12-30` — **Ultra Premium Direct** (fiche du 2026-12-30) · **entrée ajoutée**
 - `2026-12-30 (constaté)` — **Saint-Étienne Métropole** (fiche du 2026-04-29) · Nature des données : ajouté Mot de passe ; retiré Mot de passe (haché)
 - `2026-12-30 (constaté)` — **Pharmacie de la Cigogne** (fiche du 2026-10-31) · Nature des données : ajouté Dossier d'assurance
