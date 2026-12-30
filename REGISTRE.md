@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1018** entrées ajoutées · **18** retirées · **1278** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1025** entrées ajoutées · **18** retirées · **1280** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `846121647b9ab8aafeea2c1f7a685aaa7929366a30f1f8ca97d6190f58606a18`
+Empreinte de tête : `be1269b7b6967a500f160b0ed34858a2ccbca9d4d71dc0a03497df37affb0067`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,15 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte 52814a588807dc7a → da4432386536ffd6)
+- `2026-12-30 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte e447654d7a4b5419 → c98712b006b6c32c)
+- `2026-12-30` — **École de Navigation Française** (fiche du 2026-12-30) · **entrée ajoutée**
+- `2026-12-30` — **Ville de Paris** (fiche du 2026-12-30) · **entrée ajoutée**
+- `2026-12-30` — **Timhotel Le Louvre** (fiche du 2026-12-30) · **entrée ajoutée**
+- `2026-12-30` — **Pixmania** (fiche du 2026-12-24) · **entrée ajoutée**
+- `2026-12-30` — **Libertic** (fiche du 2026-12-30) · **entrée ajoutée**
+- `2026-12-30` — **Ekobutiks** (fiche du 2026-12-30) · **entrée ajoutée**
+- `2026-12-30` — **Bert Enchères** (fiche du 2026-12-30) · **entrée ajoutée**
 - `2026-12-30 (constaté)` — **Backpower** (fiche du 2026-09-23) · Nature des données : ajouté Mot de passe
 - `2026-12-30 (constaté)` — **O’Tacos** (fiche du 2026-10-16) · Statut : Revendiquée → Confirmée
 - `2026-12-30 (constaté)` — **O’Tacos** (fiche du 2026-10-16) · Description publique réécrite — texte non reproduit (empreinte feda3a68ad489446 → 25fe7980857e51f9)
