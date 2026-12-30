@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1017** entrées ajoutées · **18** retirées · **1260** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1018** entrées ajoutées · **18** retirées · **1266** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `98abefd946e6f04d5ff197e7bf6f7121dc313f5bfb1424b966f504aac902c9be`
+Empreinte de tête : `de7ef0768498aa1f599795e4759244076baf3152a93671bdcfc9395a9a995c29`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,12 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Ville de La Ciotat** (fiche du 2026-12-25) · Statut : Revendiquée → Confirmée
+- `2026-12-30 (constaté)` — **Ville de La Ciotat** (fiche du 2026-12-25) · Description publique réécrite — texte non reproduit (empreinte 1587b0d7f9f3c6bb → 8f6ebdf380a5c4f4)
+- `2026-12-30 (constaté)` — **Mouvement Européen - France** (fiche du 2026-12-21) · Statut : Revendiquée → Confirmée
+- `2026-12-30 (constaté)` — **Mouvement Européen - France** (fiche du 2026-12-21) · Description publique réécrite — texte non reproduit (empreinte dc468856cdcd431d → 58d23453f7f27da4)
+- `2026-12-30 (constaté)` — **Lycée Jean Moulin de Béziers** (fiche du 2026-12-18) · Description publique réécrite — texte non reproduit (empreinte 96cc7ba7d0caee5a → 442def4cd85ede20)
+- `2026-12-30 (constaté)` — **Grand Orient de France** (fiche du 2026-12-17) · Description publique réécrite — texte non reproduit (empreinte 9664b0279d1d329d → 3bb022b7416dce2c)
 - `2026-12-30 (constaté)` — **ANPS (Association Nationale des Premiers Secours)** (fiche du 2026-01-30) · Description publique réécrite — texte non reproduit (empreinte 984eae5347366557 → ca25e8836e2fc8de)
 - `2026-12-30 (constaté)` — **ANPS (Association Nationale des Premiers Secours)** (fiche du 2026-01-30) · Nature des données : ajouté Données de santé
 - `2026-12-30 (constaté)` — **Les Embruns d’Oléron** (fiche du 2026-05-24) · Description publique réécrite — texte non reproduit (empreinte 8ac5b1f72c4afdc2 → ff09ec5525b5a7df)
@@ -421,6 +427,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 - `2026-12-22` — **CominGaïa** (fiche du 2026-11-28) · Statut : Revendiquée → Confirmée
 - `2026-12-22` — **CominGaïa** (fiche du 2026-11-28) · Description publique réécrite — texte non reproduit (empreinte 05199deb30857baa → 1d3af0a1342d0434)
 - `2026-12-22` — **CominGaïa** (fiche du 2026-11-28) · Nature des données : ajouté Carte de paiement, Civilité, Date de naissance, Historique de commandes, Mot de passe (haché), Rôle ou droits d'accès, SIRET
+- `2026-12-21` — **Julhiet Sterwen** (fiche du 2026-12-21) · **entrée ajoutée**
 - `2026-12-21` — **Star's Music** (fiche du 2026-12-21) · **entrée ajoutée**
 - `2026-12-21` — **Ordre de la Rose-Croix A.M.O.R.C.** (fiche du 2026-12-21) · **entrée ajoutée**
 - `2026-12-21` — **Le Point** (fiche du 2026-12-21) · **entrée ajoutée**
