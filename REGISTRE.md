@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1016** entrées ajoutées · **18** retirées · **1255** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1017** entrées ajoutées · **18** retirées · **1255** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `2a8b54bc2a9590188dc95b9a35450cf542211607cd22fbcc2075dc386d60016c`
+Empreinte de tête : `dfeaa2d95f5a58fcd130492b3e318bf63d42c81d02e8017797e5c2a3f4163801`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30` — **iPaidThat** (fiche du 2026-12-30) · **entrée ajoutée**
 - `2026-12-30 (constaté)` — **BLG** (fiche du 2026-08-08) · Nature des données : retiré Jeton d'authentification
 - `2026-12-30 (constaté)` — **Agence Nationale de la Cohésion des Territoires (ANCT)** (fiche du 2026-03-04) · Description publique réécrite — texte non reproduit (empreinte 90802dc138df7f2f → 9bd12cf2464d4305)
 - `2026-12-30 (constaté)` — **Agence Nationale de la Cohésion des Territoires (ANCT)** (fiche du 2026-03-04) · Nature des données : retiré Identifiant de connexion, Mot de passe
