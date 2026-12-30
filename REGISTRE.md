@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1004** entrées ajoutées · **18** retirées · **1233** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1004** entrées ajoutées · **18** retirées · **1241** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `1b301ba53973f54dbcdc18db50059ae717aa96325605e4ed6a3d9be1a78e32e9`
+Empreinte de tête : `d4d422c384c1d7e4766fbd6215b95dbb523a40d741cf3baade9d1a0569dafd19`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,14 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30 (constaté)` — **Ville de Yerres** (fiche du 2026-12-27) · Description publique réécrite — texte non reproduit (empreinte 8d1ea0ebc69b6a02 → c78eb72bae73b4c7)
+- `2026-12-30 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte 744a05fb7c720094 → e447654d7a4b5419)
+- `2026-12-30 (constaté)` — **La Déferlante** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte e9cd9ce566e303e2 → c6d20e5d3aa75871)
+- `2026-12-30 (constaté)` — **L'Assurance retraite** (fiche du 2024-09-13) · Description publique réécrite — texte non reproduit (empreinte b486adc19b7e1c27 → f2c8cb1e10461e3b)
+- `2026-12-30 (constaté)` — **KDDI France** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte 17615dcbcc5ef9ce → 76913c2971b42ce3)
+- `2026-12-30 (constaté)` — **Grande Loge de France** (fiche du 2026-12-27) · Description publique réécrite — texte non reproduit (empreinte fbdbcab57adc1e73 → e8967c5b7d2cde84)
+- `2026-12-30 (constaté)` — **Campus France** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte 356eeb09c5bbe27b → 5874d668d30f7eac)
+- `2026-12-30 (constaté)` — **Cadastre.gouv.fr** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte 83fb61158d36dc78 → e64572f39aba9540)
 - `2026-12-30 (constaté)` — **Monoprix** (fiche du 2026-12-29) · Description publique réécrite — texte non reproduit (empreinte 89b0c007be721cdd → 4d24aa8f55cb9161)
 - `2026-12-30 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Description publique réécrite — texte non reproduit (empreinte 277bdda51eaa52c3 → 1c3bd0aec7392e13)
 - `2026-12-30 (constaté)` — **Kaliti** (fiche du 2026-12-24) · Nature des données : ajouté Jeton d'authentification
