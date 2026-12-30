@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1008** entrées ajoutées · **18** retirées · **1241** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1012** entrées ajoutées · **18** retirées · **1241** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `002ecda47bb544de413c91786198c009ed64409ecd4209cf19f169407643dabe`
+Empreinte de tête : `60c67fb63f2df99fc18a05c8980bfbacaa4a4bffee8292ded74f80aab0fc1596`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,10 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-30` — **iAdvize** (fiche du 2026-12-27) · **entrée ajoutée**
+- `2026-12-30` — **Gouvernement de la Nouvelle-Calédonie** (fiche du 2026-12-30) · **entrée ajoutée**
+- `2026-12-30` — **Fédération Française de Pétanque et Jeu Provençal (FFPJP)** (fiche du 2026-12-29) · **entrée ajoutée**
+- `2026-12-30` — **Assemblée nationale** (fiche du 2026-12-30) · **entrée ajoutée**
 - `2026-12-30` — **SYNLAB France** (fiche du 2026-12-29) · **entrée ajoutée**
 - `2026-12-30` — **Point.P** (fiche du 2026-12-11) · **entrée ajoutée**
 - `2026-12-30` — **Darrois Villey Maillot Brochier** (fiche du 2026-12-24) · **entrée ajoutée**
