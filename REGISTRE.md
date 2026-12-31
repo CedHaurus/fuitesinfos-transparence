@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1026** entrées ajoutées · **18** retirées · **1390** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1026** entrées ajoutées · **18** retirées · **1393** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `b87de637280a8e99e03c18d2c525cd76e1853d55594c78fc3dc0e48c08f1a38c`
+Empreinte de tête : `27f17e476447843845a6efbe6b4787ed3a8728d47095102e1abd4c1f09229915`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **Banque Alimentaire** (fiche du 2026-03-04) · Volume concerné : 1 462 485 → 1 320 581
+- `2026-12-31 (constaté)` — **Banque Alimentaire** (fiche du 2026-03-04) · Description publique réécrite — texte non reproduit (empreinte a2977438a2d1e49c → 697c694e18597440)
+- `2026-12-31 (constaté)` — **Banque Alimentaire** (fiche du 2026-03-04) · Nature des données : ajouté Code postal, Données de handicap, Données de santé, Rendez-vous, Ville, Âge
 - `2026-12-31` — **Parcoursup** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2026-12-31 (constaté)` — **TAJ (Traitement d’antécédents judiciaires)** (fiche du 2026-03-06) · Nature des données : retiré Antécédents judiciaires
 - `2026-12-31 (constaté)` — **Syma Mobile** (fiche du 2026-01-20) · Volume concerné : 117 963 → 113 831
