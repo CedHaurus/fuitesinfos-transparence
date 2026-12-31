@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1034** entrées ajoutées · **18** retirées · **1484** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1035** entrées ajoutées · **18** retirées · **1484** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `4b05ffa975dd7b80a63746379dd71755f0dcc5b0d440cd7087aedc4a67e84022`
+Empreinte de tête : `a11224edb5a862b0b71d10607c61c8583c4637ed50ae134f78afc4c7cda90d42`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31` — **Grande Loge Nationale Française** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2026-12-31 (constaté)` — **RTL Group** (fiche du 2026-02-18) · Description publique réécrite — texte non reproduit (empreinte 7bae3be148bc1b1d → 6cc2e8b81cd38489)
 - `2026-12-31 (constaté)` — **Immo-pop** (fiche du 2026-02-08) · Description publique réécrite — texte non reproduit (empreinte 065c6434c4fd1c7e → 8c52335dffa8d717)
 - `2026-12-31 (constaté)` — **Fédération Nationale des Sapeurs-Pompiers de France (FNSPF)** (fiche du 2026-01-22) · Description publique réécrite — texte non reproduit (empreinte 7eafa5096997d571 → b3e4cf943bea622f)
