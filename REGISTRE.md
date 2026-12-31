@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1025** entrées ajoutées · **18** retirées · **1324** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1025** entrées ajoutées · **18** retirées · **1345** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `c102e7bac3f74677d7cacaba5955039babddd20edee103f24186aaa6acaae801`
+Empreinte de tête : `92e35036b9a52885a6ea1fb34e89d8841da15d0f57a32e8493f69e8b59d6f1f6`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,27 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **SDIS 40** (fiche du 2026-07-24) · Volume concerné : 240 → 1 792
+- `2026-12-31 (constaté)` — **SDIS 40** (fiche du 2026-07-24) · Description publique réécrite — texte non reproduit (empreinte d33e2beaa8ea2752 → c5c14990eede21ee)
+- `2026-12-31 (constaté)` — **SDIS 40** (fiche du 2026-07-24) · Nature des données : ajouté Date de naissance, Lieu de naissance
+- `2026-12-31 (constaté)` — **Public.A** (fiche du 2026-08-12) · Description publique réécrite — texte non reproduit (empreinte 6c5a633a0f6c463b → 31173f963100bdc3)
+- `2026-12-31 (constaté)` — **PPA Business School** (fiche du 2026-07-10) · Nature des données : ajouté Lieu de naissance
+- `2026-12-31 (constaté)` — **Moove** (fiche du 2026-07-09) · Nature des données : ajouté Montant
+- `2026-12-31 (constaté)` — **MVision** (fiche du 2026-08-06) · Description publique réécrite — texte non reproduit (empreinte 7c34607816529608 → c8c19e3c034a89ca)
+- `2026-12-31 (constaté)` — **Lycée Jeanne Delanoue** (fiche du 2026-07-20) · Nature des données : ajouté Données de mineurs
+- `2026-12-31 (constaté)` — **Loutz** (fiche du 2026-08-11) · Description publique réécrite — texte non reproduit (empreinte cbc41a2711ee91a3 → ef9d780a96f97ec1)
+- `2026-12-31 (constaté)` — **Lidl** (fiche du 2026-07-10) · Description publique réécrite — texte non reproduit (empreinte 8f7dd229355db816 → 77a8b36d27126522)
+- `2026-12-31 (constaté)` — **Immobilière Tariot** (fiche du 2026-07-22) · Description publique réécrite — texte non reproduit (empreinte 40858f0b7ac2e265 → 567a0b246381a151)
+- `2026-12-31 (constaté)` — **Groupe T2MC** (fiche du 2026-08-01) · Description publique réécrite — texte non reproduit (empreinte 916167f24c79f5ce → 8e3dd1fd0ba5414b)
+- `2026-12-31 (constaté)` — **Fédération Française Handisport** (fiche du 2026-07-09) · Nature des données : ajouté Lieu de naissance
+- `2026-12-31 (constaté)` — **FCSF (Fédération des Centres Sociaux et Socioculturels de France)** (fiche du 2026-07-16) · Description publique réécrite — texte non reproduit (empreinte 39bab24b0432e1a4 → fbeca829d60d99ee)
+- `2026-12-31 (constaté)` — **FCSF (Fédération des Centres Sociaux et Socioculturels de France)** (fiche du 2026-07-16) · Nature des données : retiré BIC, IBAN
+- `2026-12-31 (constaté)` — **Croq' Vacances** (fiche du 2026-07-15) · Nature des données : ajouté IBAN
+- `2026-12-31 (constaté)` — **Centre Hospitalier de Perpignan** (fiche du 2026-07-19) · Description publique réécrite — texte non reproduit (empreinte 48f53962741228fe → 724e8f5552a6ce5e)
+- `2026-12-31 (constaté)` — **Bebeboutik** (fiche du 2026-07-10) · Nature des données : ajouté Jeton d'authentification, Mot de passe
+- `2026-12-31 (constaté)` — **Alpissimmo** (fiche du 2026-07-24) · Nature des données : ajouté Adresse IP, Clé d'accès ou d'API, Mot de passe
+- `2026-12-31 (constaté)` — **Alaxione** (fiche du 2026-08-19) · Description publique réécrite — texte non reproduit (empreinte bf5bd64956d052e6 → b53dbe55c02eb6a9)
+- `2026-12-31 (constaté)` — **Aide à Dom 74** (fiche du 2026-07-22) · Nature des données : ajouté Clé d'accès ou d'API, Mot de passe ; retiré Adresse IP
 - `2026-12-31 (constaté)` — **Système national d'observation de la sécurité en montagne (SNOSM)** (fiche du 2026-07-09) · Volume concerné : 139 128 → 532 497
 - `2026-12-31 (constaté)` — **Système national d'observation de la sécurité en montagne (SNOSM)** (fiche du 2026-07-09) · Description publique réécrite — texte non reproduit (empreinte ea8bf852b7024c57 → 26a6ca27ed3b1c73)
 - `2026-12-31 (constaté)` — **Système national d'observation de la sécurité en montagne (SNOSM)** (fiche du 2026-07-09) · Nature des données : ajouté Lieu de naissance
