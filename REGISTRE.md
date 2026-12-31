@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1027** entrées ajoutées · **18** retirées · **1416** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1027** entrées ajoutées · **18** retirées · **1417** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `7e7edef5858b2dc51581c814b3a2ac77c31b05df6a7a5e0f0fc59af04bbffbca`
+Empreinte de tête : `52c61ec000447a7e61c20945459c7a926d307954dcd5e164d8811c784d740787`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte be8624356ff30e95 → d73eb1283212ebc9)
 - `2026-12-31 (constaté)` — **Wazari** (fiche du 2026-04-23) · Description publique réécrite — texte non reproduit (empreinte 84471654916f8fd4 → 09cddc0baf5b9182)
 - `2026-12-31 (constaté)` — **Wazari** (fiche du 2026-04-23) · Nature des données : retiré Documents
 - `2026-12-31 (constaté)` — **Saint-Étienne Métropole** (fiche du 2026-04-29) · Description publique réécrite — texte non reproduit (empreinte 33d4897083130612 → 9f568a93b03a2fb4)
