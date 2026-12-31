@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1034** entrées ajoutées · **18** retirées · **1443** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1034** entrées ajoutées · **18** retirées · **1453** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `d28fec1a54bb1c592f642a766fec5abf5df1e3552cc2155d05e80c99621a80cd`
+Empreinte de tête : `a353ad9cf477a2ae6e7648a8e9ea628909adbffc51884b6bcf39cfc35bf4877e`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,16 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **Fédération Nationale des Chasseurs (FNC)** (fiche du 2026-01-22) · Nature des données : ajouté Données de mineurs
+- `2026-12-31 (constaté)` — **Fédération Française de Natation (FFN)** (fiche du 2025-12-23) · Volume concerné : 2 863 587 → 1 965 335
+- `2026-12-31 (constaté)` — **Fédération Française de Natation (FFN)** (fiche du 2025-12-23) · Description publique réécrite — texte non reproduit (empreinte b72e31a53ec1efc1 → b6f1d0183d2c0426)
+- `2026-12-31 (constaté)` — **Fédération Française de Judo** (fiche du 2026-02-12) · Nature des données : ajouté Données de mineurs
+- `2026-12-31 (constaté)` — **Fédération Française de Golf (ffgolf)** (fiche du 2026-01-22) · Volume concerné : 450 000 → (vide)
+- `2026-12-31 (constaté)` — **Fédération Française de Basket-Ball** (fiche du 2026-04-17) · Volume concerné : 2 700 000 → 2 568 109
+- `2026-12-31 (constaté)` — **Fédération Française de Basket-Ball** (fiche du 2026-04-17) · Description publique réécrite — texte non reproduit (empreinte 34f57a8623339063 → 14d83c40fcf809d8)
+- `2026-12-31 (constaté)` — **FranceVerif.fr** (fiche du 2026-04-11) · Description publique réécrite — texte non reproduit (empreinte 74959109fe99c4b6 → e792af94bebf12dd)
+- `2026-12-31 (constaté)` — **Cegedim** (fiche du 2026-02-26) · Description publique réécrite — texte non reproduit (empreinte 8b91a5a12fd88835 → 2eeec8a6ffaaec33)
+- `2026-12-31 (constaté)` — **Cegedim** (fiche du 2026-02-26) · Nature des données : ajouté Date de naissance
 - `2026-12-31` — **Service (useservice.app)** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2026-12-31` — **Jeunes sapeurs-pompiers de Suippes** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2026-12-31` — **Fitness Park** (fiche du 2026-12-31) · **entrée ajoutée**
