@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1034** entrées ajoutées · **18** retirées · **1453** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1034** entrées ajoutées · **18** retirées · **1480** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `a353ad9cf477a2ae6e7648a8e9ea628909adbffc51884b6bcf39cfc35bf4877e`
+Empreinte de tête : `e83ac1034b3cf2e0dee73f93b22ad8586d7fb68ce5c9bc014489996ba870b1ad`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,33 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **RTL Group** (fiche du 2026-02-18) · Volume concerné : 27 000 → 26 971
+- `2026-12-31 (constaté)` — **RTL Group** (fiche du 2026-02-18) · Description publique réécrite — texte non reproduit (empreinte 56d306dfa1a3058c → 7bae3be148bc1b1d)
+- `2026-12-31 (constaté)` — **RTL Group** (fiche du 2026-02-18) · Nature des données : ajouté Identifiant interne
+- `2026-12-31 (constaté)` — **Médecins Remplaçants** (fiche du 2026-01-31) · Volume concerné : 23 535 → 23 534
+- `2026-12-31 (constaté)` — **Médecins Remplaçants** (fiche du 2026-01-31) · Description publique réécrite — texte non reproduit (empreinte 6adfc1970c0a48fd → 15d180facbadccf7)
+- `2026-12-31 (constaté)` — **Mutuelle des motards** (fiche du 2025-02-13) · Volume concerné : 1 300 000 → 769 097
+- `2026-12-31 (constaté)` — **Mutuelle des motards** (fiche du 2025-02-13) · Description publique réécrite — texte non reproduit (empreinte fab8d88518ad956e → 8abb420016ba1c58)
+- `2026-12-31 (constaté)` — **Mutuelle des motards** (fiche du 2025-02-13) · Nature des données : ajouté Code postal, Identifiant interne
+- `2026-12-31 (constaté)` — **Medoucine** (fiche du 2026-03-12) · Volume concerné : 813 866 → (vide)
+- `2026-12-31 (constaté)` — **Medoucine** (fiche du 2026-03-12) · Nature des données : retiré Historique de commandes
+- `2026-12-31 (constaté)` — **MediaVacances** (fiche du 2026-05-18) · Description publique réécrite — texte non reproduit (empreinte d65cf907b919fd56 → 018b5c99d329fd2b)
+- `2026-12-31 (constaté)` — **MediaVacances** (fiche du 2026-05-18) · Nature des données : ajouté Adresse email, Numéro de téléphone
+- `2026-12-31 (constaté)` — **Immo-pop** (fiche du 2026-02-08) · Volume concerné : 28 000 → 27 933
+- `2026-12-31 (constaté)` — **Immo-pop** (fiche du 2026-02-08) · Description publique réécrite — texte non reproduit (empreinte 5d738b1f2403be5d → 065c6434c4fd1c7e)
+- `2026-12-31 (constaté)` — **Immo-pop** (fiche du 2026-02-08) · Nature des données : retiré Identifiant interne
+- `2026-12-31 (constaté)` — **HelloWork** (fiche du 2025-12-27) · Volume concerné : 2 800 000 → (vide)
+- `2026-12-31 (constaté)` — **HelloWork** (fiche du 2025-12-27) · Description publique réécrite — texte non reproduit (empreinte 99d5ea65ac951615 → dcfbc121682b5b0c)
+- `2026-12-31 (constaté)` — **HelloWork** (fiche du 2025-12-27) · Nature des données : ajouté Champs libres, Identifiant interne ; retiré Adresse postale
+- `2026-12-31 (constaté)` — **Fédération Nationale des Sapeurs-Pompiers de France (FNSPF)** (fiche du 2026-01-22) · Volume concerné : 822 499 → (vide)
+- `2026-12-31 (constaté)` — **Chez Switch** (fiche du 2026-02-13) · Volume concerné : 19 313 → 13 648
+- `2026-12-31 (constaté)` — **Chez Switch** (fiche du 2026-02-13) · Description publique réécrite — texte non reproduit (empreinte 76b65381067e1894 → ff58286f251c65bf)
+- `2026-12-31 (constaté)` — **Chez Switch** (fiche du 2026-02-13) · Nature des données : ajouté Mot de passe (haché) ; retiré Mot de passe, Pays
+- `2026-12-31 (constaté)` — **Cegedim** (fiche du 2026-02-26) · Nature des données : ajouté Civilité
+- `2026-12-31 (constaté)` — **CNRS** (fiche du 2025-12-29) · Description publique réécrite — texte non reproduit (empreinte 8eca06f79b8bdf53 → 8546bca42d189bf3)
+- `2026-12-31 (constaté)` — **BreachForums** (fiche du 2026-01-10) · Volume concerné : 324 400 → 323 985
+- `2026-12-31 (constaté)` — **BreachForums** (fiche du 2026-01-10) · Description publique réécrite — texte non reproduit (empreinte 719db3572fcea4b1 → a11183ce1af5b972)
+- `2026-12-31 (constaté)` — **BreachForums** (fiche du 2026-01-10) · Nature des données : ajouté Adresse IP, Date de naissance, Jeton d'authentification ; retiré Adresse postale, Mot de passe, Nom complet
 - `2026-12-31 (constaté)` — **Fédération Nationale des Chasseurs (FNC)** (fiche du 2026-01-22) · Nature des données : ajouté Données de mineurs
 - `2026-12-31 (constaté)` — **Fédération Française de Natation (FFN)** (fiche du 2025-12-23) · Volume concerné : 2 863 587 → 1 965 335
 - `2026-12-31 (constaté)` — **Fédération Française de Natation (FFN)** (fiche du 2025-12-23) · Description publique réécrite — texte non reproduit (empreinte b72e31a53ec1efc1 → b6f1d0183d2c0426)
