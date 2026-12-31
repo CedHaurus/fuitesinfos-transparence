@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1025** entrées ajoutées · **18** retirées · **1345** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1025** entrées ajoutées · **18** retirées · **1390** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `92e35036b9a52885a6ea1fb34e89d8841da15d0f57a32e8493f69e8b59d6f1f6`
+Empreinte de tête : `328aa10c80030d395155fadb8379896959d3e29b95ac798707fc8c9c4a68bd4b`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,51 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **TAJ (Traitement d’antécédents judiciaires)** (fiche du 2026-03-06) · Nature des données : retiré Antécédents judiciaires
+- `2026-12-31 (constaté)` — **Syma Mobile** (fiche du 2026-01-20) · Volume concerné : 117 963 → 113 831
+- `2026-12-31 (constaté)` — **Syma Mobile** (fiche du 2026-01-20) · Description publique réécrite — texte non reproduit (empreinte 15617f6754c5d33c → ab25e9027c643b1d)
+- `2026-12-31 (constaté)` — **Syma Mobile** (fiche du 2026-01-20) · Nature des données : ajouté Pièce d'identité
+- `2026-12-31 (constaté)` — **Reseau.site** (fiche du 2026-01-29) · Description publique réécrite — texte non reproduit (empreinte ce419fcf4fb97a9f → b660ad5ba3290821)
+- `2026-12-31 (constaté)` — **Reseau.site** (fiche du 2026-01-29) · Nature des données : ajouté Mot de passe ; retiré Carte de paiement, Données d'appareil
+- `2026-12-31 (constaté)` — **Paris à cœur ouvert** (fiche du 2026-01-09) · Volume concerné : 616 → 448
+- `2026-12-31 (constaté)` — **Paris à cœur ouvert** (fiche du 2026-01-09) · Description publique réécrite — texte non reproduit (empreinte b2a9eff2b5c1226f → 7e43d8b86e1f9dcd)
+- `2026-12-31 (constaté)` — **Paris à cœur ouvert** (fiche du 2026-01-09) · Nature des données : ajouté Adresse IP, Adresse email, Numéro de téléphone
+- `2026-12-31 (constaté)` — **Groupe Fondasol** (fiche du 2026-01-15) · Volume concerné : 888 → 885
+- `2026-12-31 (constaté)` — **Groupe Fondasol** (fiche du 2026-01-15) · Description publique réécrite — texte non reproduit (empreinte 235ee8c02142b399 → 176efab71c8bb183)
+- `2026-12-31 (constaté)` — **Groupe Fondasol** (fiche du 2026-01-15) · Nature des données : retiré Adresse postale, Jeton d'authentification, Mot de passe, Secret de double authentification
+- `2026-12-31 (constaté)` — **Fédération Sportive et Culturelle de France** (fiche du 2025-01-30) · Volume concerné : (vide) → 1 469 571
+- `2026-12-31 (constaté)` — **Fédération Sportive et Culturelle de France** (fiche du 2025-01-30) · Description publique réécrite — texte non reproduit (empreinte 8fa529cbbe8b1ee5 → dc13fec483d9254f)
+- `2026-12-31 (constaté)` — **Fédération Sportive et Culturelle de France** (fiche du 2025-01-30) · Nature des données : ajouté Adresse email, Numéro de téléphone
+- `2026-12-31 (constaté)` — **Fédération Française d’ULM (FFPLUM)** (fiche du 2026-01-06) · Volume concerné : (vide) → 77 800
+- `2026-12-31 (constaté)` — **Fédération Française d’ULM (FFPLUM)** (fiche du 2026-01-06) · Description publique réécrite — texte non reproduit (empreinte c273f7c3cb1c5f51 → 8c7f5d019664a858)
+- `2026-12-31 (constaté)` — **Fédération Française d’ULM (FFPLUM)** (fiche du 2026-01-06) · Nature des données : ajouté Données de mineurs
+- `2026-12-31 (constaté)` — **Fédération Française de Volley (FFVolley)** (fiche du 2026-01-23) · Volume concerné : 316 731 → 325 469
+- `2026-12-31 (constaté)` — **Fédération Française de Volley (FFVolley)** (fiche du 2026-01-23) · Description publique réécrite — texte non reproduit (empreinte f7bb03b1faf69fd4 → 295808182e59bb18)
+- `2026-12-31 (constaté)` — **Fédération Française de Kick Boxing (FFKMDA)** (fiche du 2025-12-26) · Volume concerné : 361 321 → 366 511
+- `2026-12-31 (constaté)` — **Fédération Française de Kick Boxing (FFKMDA)** (fiche du 2025-12-26) · Description publique réécrite — texte non reproduit (empreinte cdf4e57eaf40a519 → bf0b85e516acf1b6)
+- `2026-12-31 (constaté)` — **Fédération Française de Kick Boxing (FFKMDA)** (fiche du 2025-12-26) · Nature des données : retiré Pays
+- `2026-12-31 (constaté)` — **Fédération Française de Handball (FFHandball)** (fiche du 2025-12-05) · Volume concerné : 500 000 → 2 668 033
+- `2026-12-31 (constaté)` — **Fédération Française de Handball (FFHandball)** (fiche du 2025-12-05) · Description publique réécrite — texte non reproduit (empreinte 19739279f8302991 → 6e6e1c8c4ad8cc76)
+- `2026-12-31 (constaté)` — **Coriolis Télécom** (fiche du 2026-01-25) · Volume concerné : 508 276 → 435 529
+- `2026-12-31 (constaté)` — **Coriolis Télécom** (fiche du 2026-01-25) · Description publique réécrite — texte non reproduit (empreinte 77d524c4d1c6a1e9 → f0d9b2a01d5461b9)
+- `2026-12-31 (constaté)` — **Ciffreo Bona** (fiche du 2026-02-10) · Volume concerné : 70 000 → 73 534
+- `2026-12-31 (constaté)` — **Ciffreo Bona** (fiche du 2026-02-10) · Description publique réécrite — texte non reproduit (empreinte fe9284f7fbcdb822 → af511c7c2dd84e46)
+- `2026-12-31 (constaté)` — **Ciffreo Bona** (fiche du 2026-02-10) · Nature des données : ajouté Données professionnelles ; retiré Historique de transactions
+- `2026-12-31 (constaté)` — **CLYO Systems** (fiche du 2025-12-30) · Description publique réécrite — texte non reproduit (empreinte 67281659c1d0e1fe → 8a4640d3560f36ab)
+- `2026-12-31 (constaté)` — **CLYO Systems** (fiche du 2025-12-30) · Nature des données : ajouté Identifiant interne, Jeton d'authentification ; retiré Adresse postale
+- `2026-12-31 (constaté)` — **Asten Santé** (fiche du 2026-02-05) · Volume concerné : 7 665 → 7 464
+- `2026-12-31 (constaté)` — **Asten Santé** (fiche du 2026-02-05) · Description publique réécrite — texte non reproduit (empreinte 2cbbf086bc8d4b23 → b46dae38f326038d)
+- `2026-12-31 (constaté)` — **Asten Santé** (fiche du 2026-02-05) · Nature des données : ajouté Données de mineurs
+- `2026-12-31 (constaté)` — **Allegro Musique** (fiche du 2025-12-28) · Volume concerné : 45 000 → 142 449
+- `2026-12-31 (constaté)` — **Allegro Musique** (fiche du 2025-12-28) · Description publique réécrite — texte non reproduit (empreinte 0d1bb693575d9e0d → 64530b71b0a7bcd8)
+- `2026-12-31 (constaté)` — **Allegro Musique** (fiche du 2025-12-28) · Nature des données : ajouté Date de naissance
+- `2026-12-31 (constaté)` — **AVEA Vacances** (fiche du 2026-05-23) · Description publique réécrite — texte non reproduit (empreinte dbe1347fc2d27fe6 → 3e932ca0c3e83070)
+- `2026-12-31 (constaté)` — **AVEA Vacances** (fiche du 2026-05-23) · Nature des données : ajouté IBAN
+- `2026-12-31 (constaté)` — **AFPPCD-IDF** (fiche du 2026-01-02) · Volume concerné : (vide) → 10 589
+- `2026-12-31 (constaté)` — **AFPPCD-IDF** (fiche du 2026-01-02) · Description publique réécrite — texte non reproduit (empreinte 8fd07a615b03d603 → 90cc1d72e49210c4)
+- `2026-12-31 (constaté)` — **AFPPCD-IDF** (fiche du 2026-01-02) · Nature des données : retiré Pays
+- `2026-12-31 (constaté)` — **123casting** (fiche du 2025-12-22) · Description publique réécrite — texte non reproduit (empreinte 2f80472cc12fbac2 → 1e5195fce8f24a9c)
+- `2026-12-31 (constaté)` — **123casting** (fiche du 2025-12-22) · Nature des données : ajouté Données de mineurs, Données sensibles, Mot de passe, Numéro de sécurité sociale ; retiré Carte de paiement
 - `2026-12-31 (constaté)` — **SDIS 40** (fiche du 2026-07-24) · Volume concerné : 240 → 1 792
 - `2026-12-31 (constaté)` — **SDIS 40** (fiche du 2026-07-24) · Description publique réécrite — texte non reproduit (empreinte d33e2beaa8ea2752 → c5c14990eede21ee)
 - `2026-12-31 (constaté)` — **SDIS 40** (fiche du 2026-07-24) · Nature des données : ajouté Date de naissance, Lieu de naissance
