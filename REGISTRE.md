@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1027** entrées ajoutées · **18** retirées · **1427** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1031** entrées ajoutées · **18** retirées · **1431** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `392058b1c7629d544db2736b02cc06b091fbf3d2afaac34850541f07940da11f`
+Empreinte de tête : `5ffa080a346bbd5d310987ba592b59330985206e1a0bf37a2fc2987152fb9586`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,14 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **iPaidThat** (fiche du 2026-12-30) · Description publique réécrite — texte non reproduit (empreinte 143d3ee390d1b33e → dcd59173e9eed212)
+- `2026-12-31 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte da4432386536ffd6 → 6a069c5e3a4616f5)
+- `2026-12-31 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte d73eb1283212ebc9 → 3879a3f9dea3ebda)
+- `2026-12-31 (constaté)` — **Flatchr** (fiche du 2026-11-18) · Description publique réécrite — texte non reproduit (empreinte 8409e9373a8c634e → 60fe018266e11010)
+- `2026-12-31` — **Ville de Rochefort** (fiche du 2026-12-30) · **entrée ajoutée**
+- `2026-12-31` — **Ixina France** (fiche du 2026-12-29) · **entrée ajoutée**
+- `2026-12-31` — **Galeries Lafayette** (fiche du 2026-12-31) · **entrée ajoutée**
+- `2026-12-31` — **Alptis Assurances** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2026-12-31 (constaté)` — **École Nationale de la Sécurité (E.N.S.)** (fiche du 2025-02-28) · Volume concerné : 29 103 → 28 739
 - `2026-12-31 (constaté)` — **Université de Lille** (fiche du 2025-12-29) · Volume concerné : (vide) → 2 380
 - `2026-12-31 (constaté)` — **Pickup** (fiche du 2025-12-20) · Volume concerné : 860 000 → 595 795
