@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1025** entrées ajoutées · **18** retirées · **1314** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1025** entrées ajoutées · **18** retirées · **1316** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `91a75cbe023c827c7a5d2954b6e493dd683b2034bbd278dea3d2e5549160399b`
+Empreinte de tête : `6a3a92f55c8e0041c4b64d7627508e47f5b4dfd6bbd5e3d80e1d26b9c7b5feaa`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **TakTikimmo** (fiche du 2026-06-17) · Description publique réécrite — texte non reproduit (empreinte 20c284fd38e606aa → 31aefbf8a2a749e1)
+- `2026-12-31 (constaté)` — **EnVisite.net** (fiche du 2026-05-28) · Description publique réécrite — texte non reproduit (empreinte f113811f01b5fc37 → d724a06738c5fb13)
 - `2026-12-31 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte c98712b006b6c32c → be8624356ff30e95)
 - `2026-12-31 (constaté)` — **Voxaly** (fiche du 2026-08-03) · Nature des données : ajouté Cookie de session, Jeton d'authentification
 - `2026-12-31 (constaté)` — **SARL Chupin** (fiche du 2026-08-13) · Description publique réécrite — texte non reproduit (empreinte dbdc598c56776306 → 4d7730ab0f6a4ef5)
