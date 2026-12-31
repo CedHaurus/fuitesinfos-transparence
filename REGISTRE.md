@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1031** entrées ajoutées · **18** retirées · **1443** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1034** entrées ajoutées · **18** retirées · **1443** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `dc020cbc0075f0d6800853bbf66e40a9a1b3ea975c05b96efa84f1d32b7de290`
+Empreinte de tête : `d28fec1a54bb1c592f642a766fec5abf5df1e3552cc2155d05e80c99621a80cd`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,9 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31` — **Service (useservice.app)** (fiche du 2026-12-31) · **entrée ajoutée**
+- `2026-12-31` — **Jeunes sapeurs-pompiers de Suippes** (fiche du 2026-12-31) · **entrée ajoutée**
+- `2026-12-31` — **Fitness Park** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2026-12-31 (constaté)` — **Rennes Métropole** (fiche du 2026-06-09) · Description publique réécrite — texte non reproduit (empreinte c59f8f3d70f652d6 → 7d2c2fb5a3314c86)
 - `2026-12-31 (constaté)` — **Rennes Métropole** (fiche du 2026-06-09) · Nature des données : ajouté Données sensibles ; retiré Photos
 - `2026-12-31 (constaté)` — **Loxam** (fiche du 2026-02-04) · Volume concerné : 828 000 → (vide)
