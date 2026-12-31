@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1031** entrées ajoutées · **18** retirées · **1431** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1031** entrées ajoutées · **18** retirées · **1443** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `5ffa080a346bbd5d310987ba592b59330985206e1a0bf37a2fc2987152fb9586`
+Empreinte de tête : `dc020cbc0075f0d6800853bbf66e40a9a1b3ea975c05b96efa84f1d32b7de290`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,18 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **Rennes Métropole** (fiche du 2026-06-09) · Description publique réécrite — texte non reproduit (empreinte c59f8f3d70f652d6 → 7d2c2fb5a3314c86)
+- `2026-12-31 (constaté)` — **Rennes Métropole** (fiche du 2026-06-09) · Nature des données : ajouté Données sensibles ; retiré Photos
+- `2026-12-31 (constaté)` — **Loxam** (fiche du 2026-02-04) · Volume concerné : 828 000 → (vide)
+- `2026-12-31 (constaté)` — **Loxam** (fiche du 2026-02-04) · Description publique réécrite — texte non reproduit (empreinte 01367d31d1684412 → ebecf97b063a2080)
+- `2026-12-31 (constaté)` — **Fédération Française du Sport Automobile** (fiche du 2026-02-24) · Description publique réécrite — texte non reproduit (empreinte 0e6041d78173ea8a → bbb077dab85d71c4)
+- `2026-12-31 (constaté)` — **Fédération Française du Sport Automobile** (fiche du 2026-02-24) · Nature des données : retiré Données de santé, Numéro de permis ou de licence
+- `2026-12-31 (constaté)` — **Filair** (fiche du 2026-04-16) · Nature des données : retiré Données de mineurs
+- `2026-12-31 (constaté)` — **Family Cinema** (fiche du 2026-02-05) · Nature des données : retiré Numéro de sécurité sociale
+- `2026-12-31 (constaté)` — **Euronature** (fiche du 2026-01-09) · Description publique réécrite — texte non reproduit (empreinte 699093b778c8668c → cc1708da622418bd)
+- `2026-12-31 (constaté)` — **Euronature** (fiche du 2026-01-09) · Nature des données : ajouté Mot de passe
+- `2026-12-31 (constaté)` — **Dream Up** (fiche du 2026-01-04) · Description publique réécrite — texte non reproduit (empreinte 9ad247d2c01663e2 → 1c441a007f9e29f1)
+- `2026-12-31 (constaté)` — **Digital Avocat** (fiche du 2026-06-04) · Nature des données : retiré Jeton d'authentification
 - `2026-12-31 (constaté)` — **iPaidThat** (fiche du 2026-12-30) · Description publique réécrite — texte non reproduit (empreinte 143d3ee390d1b33e → dcd59173e9eed212)
 - `2026-12-31 (constaté)` — **e-Liberty** (fiche du 2026-12-09) · Description publique réécrite — texte non reproduit (empreinte da4432386536ffd6 → 6a069c5e3a4616f5)
 - `2026-12-31 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte d73eb1283212ebc9 → 3879a3f9dea3ebda)
