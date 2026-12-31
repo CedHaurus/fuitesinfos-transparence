@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1025** entrées ajoutées · **18** retirées · **1285** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1025** entrées ajoutées · **18** retirées · **1313** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `f71573ef9e2973ac66207e1c089ac82d7cad9807c872d57cde41d2450d0c1438`
+Empreinte de tête : `1cf4da10508f13ce2aed42866ad5e3feb4ff5d5ca2a478be543bc75aa19757b4`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,34 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **Voxaly** (fiche du 2026-08-03) · Nature des données : ajouté Cookie de session, Jeton d'authentification
+- `2026-12-31 (constaté)` — **SARL Chupin** (fiche du 2026-08-13) · Description publique réécrite — texte non reproduit (empreinte dbdc598c56776306 → 4d7730ab0f6a4ef5)
+- `2026-12-31 (constaté)` — **SARL Chupin** (fiche du 2026-08-13) · Nature des données : ajouté IBAN
+- `2026-12-31 (constaté)` — **Public.A** (fiche du 2026-08-12) · Nature des données : ajouté Date de naissance
+- `2026-12-31 (constaté)` — **Perlefinance.fr** (fiche du 2026-08-12) · Description publique réécrite — texte non reproduit (empreinte 87dd52e708b45a8c → 43fa025819990e3c)
+- `2026-12-31 (constaté)` — **Perlefinance.fr** (fiche du 2026-08-12) · Nature des données : ajouté Clé d'accès ou d'API
+- `2026-12-31 (constaté)` — **Mutuelle Générale de Prévoyance** (fiche du 2026-08-07) · Description publique réécrite — texte non reproduit (empreinte e62ad7fa6a9a2512 → 5141cd77295ba1a0)
+- `2026-12-31 (constaté)` — **Mutuelle Générale de Prévoyance** (fiche du 2026-08-07) · Nature des données : ajouté Numéro de sécurité sociale
+- `2026-12-31 (constaté)` — **Maintenance WP** (fiche du 2026-08-12) · Description publique réécrite — texte non reproduit (empreinte 85a4ead43021c3f8 → 7e86a834347259e5)
+- `2026-12-31 (constaté)` — **Maintenance WP** (fiche du 2026-08-12) · Nature des données : ajouté Adresse IP, Adresse postale, Carte de paiement, Coordonnées bancaires
+- `2026-12-31 (constaté)` — **MVision** (fiche du 2026-08-06) · Nature des données : ajouté Situation familiale
+- `2026-12-31 (constaté)` — **Loutz** (fiche du 2026-08-11) · Description publique réécrite — texte non reproduit (empreinte a3de975758a05de5 → cbc41a2711ee91a3)
+- `2026-12-31 (constaté)` — **Loutz** (fiche du 2026-08-11) · Nature des données : ajouté Adresse postale, Mot de passe
+- `2026-12-31 (constaté)` — **Leroch Distribution** (fiche du 2026-08-11) · Description publique réécrite — texte non reproduit (empreinte cdb83bfd78c61d9a → 6e2d40d95c0e9d19)
+- `2026-12-31 (constaté)` — **Leroch Distribution** (fiche du 2026-08-11) · Nature des données : ajouté IBAN
+- `2026-12-31 (constaté)` — **Journaux.fr** (fiche du 2026-08-27) · Description publique réécrite — texte non reproduit (empreinte a31571e6f2279e96 → 0e924096b37ebebf)
+- `2026-12-31 (constaté)` — **Journaux.fr** (fiche du 2026-08-27) · Nature des données : ajouté Numéro de téléphone
+- `2026-12-31 (constaté)` — **Groupe T2MC** (fiche du 2026-08-01) · Nature des données : ajouté Immatriculation de véhicule, Numéro de permis ou de licence
+- `2026-12-31 (constaté)` — **Groupe Cloué** (fiche du 2026-08-10) · Description publique réécrite — texte non reproduit (empreinte 3d036bc7e1aec872 → 6902bbdecf2a7b75)
+- `2026-12-31 (constaté)` — **Groupe Cloué** (fiche du 2026-08-10) · Nature des données : ajouté Pièce d'identité
+- `2026-12-31 (constaté)` — **For Intérieur** (fiche du 2026-08-12) · Volume concerné : 827 → 1 651
+- `2026-12-31 (constaté)` — **For Intérieur** (fiche du 2026-08-12) · Description publique réécrite — texte non reproduit (empreinte cd3350974411e96d → 72eb9de4ee56396c)
+- `2026-12-31 (constaté)` — **For Intérieur** (fiche du 2026-08-12) · Nature des données : ajouté Contenu de messages
+- `2026-12-31 (constaté)` — **Fondation Pomme** (fiche du 2026-08-07) · Description publique réécrite — texte non reproduit (empreinte e0cb9ac517ce81e0 → 4b093f1d742ce381)
+- `2026-12-31 (constaté)` — **Fondation Pomme** (fiche du 2026-08-07) · Nature des données : ajouté Numéro de sécurité sociale
+- `2026-12-31 (constaté)` — **Comptoir de location (CDL)** (fiche du 2026-08-26) · Description publique réécrite — texte non reproduit (empreinte 91993388feaf2ecf → 11f07cfe7271d7c0)
+- `2026-12-31 (constaté)` — **Atlantic Café** (fiche du 2026-08-12) · Nature des données : ajouté Adresse IP, Clé d'accès ou d'API, Cookie de session, Jeton d'authentification
+- `2026-12-31 (constaté)` — **Alaxione** (fiche du 2026-08-19) · Nature des données : ajouté Mot de passe (haché)
 - `2026-12-30 (constaté)` — **Resaclick** (fiche du 2026-07-27) · Statut : Revendiquée → Confirmée
 - `2026-12-30 (constaté)` — **Resaclick** (fiche du 2026-07-27) · Description publique réécrite — texte non reproduit (empreinte 0843bc04f04752d7 → 29ea07d2dabcd065)
 - `2026-12-30 (constaté)` — **Ledil Immobilier** (fiche du 2026-04-21) · Description publique réécrite — texte non reproduit (empreinte 3f9804216d3bfc9b → 8106a91c64e1170b)
