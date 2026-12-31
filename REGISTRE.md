@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1034** entrées ajoutées · **18** retirées · **1480** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1034** entrées ajoutées · **18** retirées · **1484** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `e83ac1034b3cf2e0dee73f93b22ad8586d7fb68ce5c9bc014489996ba870b1ad`
+Empreinte de tête : `4b05ffa975dd7b80a63746379dd71755f0dcc5b0d440cd7087aedc4a67e84022`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,10 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **RTL Group** (fiche du 2026-02-18) · Description publique réécrite — texte non reproduit (empreinte 7bae3be148bc1b1d → 6cc2e8b81cd38489)
+- `2026-12-31 (constaté)` — **Immo-pop** (fiche du 2026-02-08) · Description publique réécrite — texte non reproduit (empreinte 065c6434c4fd1c7e → 8c52335dffa8d717)
+- `2026-12-31 (constaté)` — **Fédération Nationale des Sapeurs-Pompiers de France (FNSPF)** (fiche du 2026-01-22) · Description publique réécrite — texte non reproduit (empreinte 7eafa5096997d571 → b3e4cf943bea622f)
+- `2026-12-31 (constaté)` — **Chez Switch** (fiche du 2026-02-13) · Description publique réécrite — texte non reproduit (empreinte ff58286f251c65bf → de9b4a04246ac1fc)
 - `2026-12-31 (constaté)` — **RTL Group** (fiche du 2026-02-18) · Volume concerné : 27 000 → 26 971
 - `2026-12-31 (constaté)` — **RTL Group** (fiche du 2026-02-18) · Description publique réécrite — texte non reproduit (empreinte 56d306dfa1a3058c → 7bae3be148bc1b1d)
 - `2026-12-31 (constaté)` — **RTL Group** (fiche du 2026-02-18) · Nature des données : ajouté Identifiant interne
