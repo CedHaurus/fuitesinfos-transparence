@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1026** entrées ajoutées · **18** retirées · **1393** corrections individuelles · **19** révisions groupées (1311 fiches)
+**1027** entrées ajoutées · **18** retirées · **1416** corrections individuelles · **19** révisions groupées (1311 fiches)
 
-Empreinte de tête : `27f17e476447843845a6efbe6b4787ed3a8728d47095102e1abd4c1f09229915`
+Empreinte de tête : `7e7edef5858b2dc51581c814b3a2ac77c31b05df6a7a5e0f0fc59af04bbffbca`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,30 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Décembre 2026
 
+- `2026-12-31 (constaté)` — **Wazari** (fiche du 2026-04-23) · Description publique réécrite — texte non reproduit (empreinte 84471654916f8fd4 → 09cddc0baf5b9182)
+- `2026-12-31 (constaté)` — **Wazari** (fiche du 2026-04-23) · Nature des données : retiré Documents
+- `2026-12-31 (constaté)` — **Saint-Étienne Métropole** (fiche du 2026-04-29) · Description publique réécrite — texte non reproduit (empreinte 33d4897083130612 → 9f568a93b03a2fb4)
+- `2026-12-31 (constaté)` — **Saint-Étienne Métropole** (fiche du 2026-04-29) · Nature des données : retiré Identifiant de connexion, Identifiant utilisateur, Mot de passe
+- `2026-12-31 (constaté)` — **Ramsay Santé** (fiche du 2025-07-07) · Volume concerné : 126 000 → 524 867
+- `2026-12-31 (constaté)` — **Ramsay Santé** (fiche du 2025-07-07) · Description publique réécrite — texte non reproduit (empreinte 1f9ad08bb8597bd4 → e928e2c64489e2cc)
+- `2026-12-31 (constaté)` — **Protexia France** (fiche du 2026-02-05) · Description publique réécrite — texte non reproduit (empreinte 6565952ed93b1ade → 585eb94a0a3ce9bb)
+- `2026-12-31 (constaté)` — **Protexia France** (fiche du 2026-02-05) · Nature des données : ajouté Adresse postale, Date de naissance, Identifiant interne ; retiré Documents, Données d'appareil, Jeton d'authentification
+- `2026-12-31 (constaté)` — **Propriétés Privées** (fiche du 2026-06-09) · Description publique réécrite — texte non reproduit (empreinte 3ee069170c8285c0 → 61f745c4f225ef0a)
+- `2026-12-31 (constaté)` — **Propriétés Privées** (fiche du 2026-06-09) · Nature des données : ajouté Carte de paiement
+- `2026-12-31 (constaté)` — **Pacha Tours** (fiche du 2026-06-30) · Description publique réécrite — texte non reproduit (empreinte 9a8e03e1a9bfaf4e → 256cb335d85eb938)
+- `2026-12-31 (constaté)` — **Ordoclic** (fiche du 2026-03-07) · Description publique réécrite — texte non reproduit (empreinte 611f56a811475883 → 74715d9598bbb7a4)
+- `2026-12-31 (constaté)` — **Ordoclic** (fiche du 2026-03-07) · Nature des données : retiré Identifiant professionnel de santé (RPPS)
+- `2026-12-31 (constaté)` — **MyPiscine** (fiche du 2026-04-28) · Description publique réécrite — texte non reproduit (empreinte 6955f81f94883612 → 8875e01d6dd34de6)
+- `2026-12-31 (constaté)` — **Le Figaro Immobilier** (fiche du 2026-05-28) · Description publique réécrite — texte non reproduit (empreinte e8946ea926203939 → 32497a51691fd748)
+- `2026-12-31 (constaté)` — **JeVeuxAider.gouv.fr** (fiche du 2026-06-15) · Description publique réécrite — texte non reproduit (empreinte cbf67c33f7e15158 → db78f9459047c593)
+- `2026-12-31 (constaté)` — **JeVeuxAider.gouv.fr** (fiche du 2026-06-15) · Nature des données : ajouté Données d'aide sociale
+- `2026-12-31 (constaté)` — **IDmerit** (fiche du 2026-02-21) · Description publique réécrite — texte non reproduit (empreinte 521e3ecd7581876e → 561d19669cf6e4cc)
+- `2026-12-31 (constaté)` — **Boutique du Combat** (fiche du 2026-02-16) · Description publique réécrite — texte non reproduit (empreinte ca16a8baf0223bf9 → 620c3e49f5d959b5)
+- `2026-12-31 (constaté)` — **Bodyhit** (fiche du 2026-04-23) · Description publique réécrite — texte non reproduit (empreinte bc076b2a6ca30580 → aac22af53151d111)
+- `2026-12-31 (constaté)` — **Aïkan** (fiche du 2026-02-09) · Description publique réécrite — texte non reproduit (empreinte 46e1b6c6359ae628 → f94fc84617404675)
+- `2026-12-31 (constaté)` — **Asten Santé** (fiche du 2026-02-05) · Description publique réécrite — texte non reproduit (empreinte b46dae38f326038d → 241ef4ba3b11c916)
+- `2026-12-31 (constaté)` — **ACOPA Immobilier** (fiche du 2026-06-21) · Description publique réécrite — texte non reproduit (empreinte f81c82862af36e62 → 76bc9b0808afb216)
+- `2026-12-31` — **France Titres (ANTS)** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2026-12-31 (constaté)` — **Banque Alimentaire** (fiche du 2026-03-04) · Volume concerné : 1 462 485 → 1 320 581
 - `2026-12-31 (constaté)` — **Banque Alimentaire** (fiche du 2026-03-04) · Description publique réécrite — texte non reproduit (empreinte a2977438a2d1e49c → 697c694e18597440)
 - `2026-12-31 (constaté)` — **Banque Alimentaire** (fiche du 2026-03-04) · Nature des données : ajouté Code postal, Données de handicap, Données de santé, Rendez-vous, Ville, Âge
