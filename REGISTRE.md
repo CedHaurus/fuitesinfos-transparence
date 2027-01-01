@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1038** entrées ajoutées · **18** retirées · **1486** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1039** entrées ajoutées · **18** retirées · **1487** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `424679eaf18e0ff02d5776cd1e0a8c46c52652c69b56639e81ef3639828348a8`
+Empreinte de tête : `277240068f6959dcfad16a8dad98f6ff6949b649283d4dd624c61e42453acb12`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Janvier 2027
 
+- `2027-01-01 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte 3879a3f9dea3ebda → 245ebe33a2f2d88b)
+- `2027-01-01` — **Skello** (fiche du 2027-01-01) · **entrée ajoutée**
 - `2027-01-01 (constaté)` — **École de Navigation Française** (fiche du 2026-12-30) · Description publique réécrite — texte non reproduit (empreinte c0f58e3f1b4d61cd → ec9c9a0c59a84451)
 - `2027-01-01` — **ShopWeDo** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2027-01-01 (constaté)` — **Basware** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte fa3f7d2d473873b4 → 2ae46f1d39eb60c0)
