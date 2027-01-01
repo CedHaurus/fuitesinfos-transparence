@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1035** entrées ajoutées · **18** retirées · **1484** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1036** entrées ajoutées · **18** retirées · **1484** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `a11224edb5a862b0b71d10607c61c8583c4637ed50ae134f78afc4c7cda90d42`
+Empreinte de tête : `194b5d3bb3966d4ebf986c373bb673686be9d81bef90aee1095a7d0f787e83c1`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -12,6 +12,10 @@ Empreinte de tête : `a11224edb5a862b0b71d10607c61c8583c4637ed50ae134f78afc4c7cd
 Les changements sont classés du plus récent au plus ancien. La portée exacte de ce registre et ses limites sont décrites dans le [README](README.md).
 
 ---
+
+## Janvier 2027
+
+- `2027-01-01` — **Plaud** (fiche du 2026-12-31) · **entrée ajoutée**
 
 ## Décembre 2026
 
