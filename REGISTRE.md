@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1036** entrées ajoutées · **18** retirées · **1484** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1037** entrées ajoutées · **18** retirées · **1485** corrections individuelles · **21** révisions groupées (1372 fiches)
 
-Empreinte de tête : `194b5d3bb3966d4ebf986c373bb673686be9d81bef90aee1095a7d0f787e83c1`
+Empreinte de tête : `84b88151d3867ca4d43a3db9dbb1dc1fb8b30a14acd0dbeb8e95660440ac9642`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,8 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Janvier 2027
 
+- `2027-01-01 (constaté)` — **Basware** (fiche du 2026-12-22) · Description publique réécrite — texte non reproduit (empreinte fa3f7d2d473873b4 → 2ae46f1d39eb60c0)
+- `2027-01-01` — **Kumulus Vape** (fiche du 2027-01-01) · **entrée ajoutée**
 - `2027-01-01` — **Plaud** (fiche du 2026-12-31) · **entrée ajoutée**
 
 ## Décembre 2026
