@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1043** entrées ajoutées · **18** retirées · **1493** corrections individuelles · **22** révisions groupées (1414 fiches)
+**1044** entrées ajoutées · **18** retirées · **1493** corrections individuelles · **22** révisions groupées (1414 fiches)
 
-Empreinte de tête : `e37e10bd04f0df4d9300701d7a720eb4695b77d3a7fe3516a1f98661e5c0bc4c`
+Empreinte de tête : `140edbfe821d321a2a5b940f868a7c5c5c655383bfbfcd3391ad6e53772fc484`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,7 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Janvier 2027
 
+- `2027-01-01` — **Accor** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2027-01-01` — **Up Kalidea** (fiche du 2027-01-01) · **entrée ajoutée**
 - `2027-01-01` — **Tick&Shop** (fiche du 2027-01-01) · **entrée ajoutée**
 - `2027-01-01` — **IMT Nord Europe Alumni** (fiche du 2026-12-31) · **entrée ajoutée**
