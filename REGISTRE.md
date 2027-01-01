@@ -2,9 +2,9 @@
 
 Période couverte : du 2026-07-05 à aujourd'hui.
 
-**1039** entrées ajoutées · **18** retirées · **1487** corrections individuelles · **21** révisions groupées (1372 fiches)
+**1040** entrées ajoutées · **18** retirées · **1493** corrections individuelles · **22** révisions groupées (1414 fiches)
 
-Empreinte de tête : `277240068f6959dcfad16a8dad98f6ff6949b649283d4dd624c61e42453acb12`
+Empreinte de tête : `53c10ef247c8ee0cbc41791278b211fada5bdd6866d5922272f7c7758f6148db`
 
 > **18 entrée(s) retirée(s) depuis le début de cette période.**
 > Répartition par motif : 11 doublon ou regroupement de fiches · 3 retrait sur demande, sans erreur constatée · 2 erreur de notre part · 2 information devenue inexacte. Chaque retrait est détaillé ci-dessous.
@@ -15,6 +15,14 @@ Les changements sont classés du plus récent au plus ancien. La portée exacte 
 
 ## Janvier 2027
 
+- `2027-01-01 (constaté)` — **Fédération Française de la Montagne et de l’Escalade (FFME)** (fiche du 2026-01-08) · Volume concerné : 561 502 → (vide)
+- `2027-01-01 (constaté)` — **Fédération Française de Football Américain (FFFA)** (fiche du 2026-01-08) · Volume concerné : 200 415 → (vide)
+- `2027-01-01 (constaté)` — **Fédération Française de Canoë-Kayak (FFCK)** (fiche du 2026-01-07) · Volume concerné : 393 374 → (vide)
+- `2027-01-01 (constaté)` — **Fédération Française de Bridge (FFB)** (fiche du 2026-01-08) · Volume concerné : 262 925 → (vide)
+- `2027-01-01 (constaté)` — **Carte Avantages Jeunes** (fiche du 2026-01-08) · Volume concerné : 282 906 → (vide)
+- `2027-01-01 (constaté)` — **Airsoft-Entrepot** (fiche du 2026-03-21) · Volume concerné : 363 000 → (vide)
+- `2027-01-01 (constaté)` — **Révision groupée** · champ « Nature des données » : 42 fiches modifiées dans le même lot (détail par fiche dans `registre.jsonl`)
+- `2027-01-01` — **Hôtel La Manufacture** (fiche du 2026-12-31) · **entrée ajoutée**
 - `2027-01-01 (constaté)` — **Neoteem** (fiche du 2026-12-28) · Description publique réécrite — texte non reproduit (empreinte 3879a3f9dea3ebda → 245ebe33a2f2d88b)
 - `2027-01-01` — **Skello** (fiche du 2027-01-01) · **entrée ajoutée**
 - `2027-01-01 (constaté)` — **École de Navigation Française** (fiche du 2026-12-30) · Description publique réécrite — texte non reproduit (empreinte c0f58e3f1b4d61cd → ec9c9a0c59a84451)
